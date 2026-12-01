@@ -1,0 +1,12 @@
+quantity,original_25epoch,rerun_published_rank,rerun_exact_rank
+IID Asymmetric CQR coverage (%),83.24,81.97,81.93
+IID Balanced Engine CQR coverage (%),91.67,93.05,91.28
+DS-A Asymmetric CQR coverage (%),73.13,73.57,73.57
+DS-A Balanced Engine CQR coverage (%),90.21,91.04,86.78
+DS-B Asymmetric CQR coverage (%),75.97,76.34,76.28
+DS-B Balanced Engine CQR coverage (%),90.63,91.81,91.44
+DS-A point RMSE (cycles),24.869,24.1,24.1
+DS-B point RMSE (cycles),23.999,24.88,24.88
+DS-A Balanced engines >= 80% (of 38),26,30,25
+DS-B Balanced engines >= 80% (of 38),27,31,31
+Engines below 80% under both shifts,"9: 17,105,120,156,181,184,194,240,245","17, 156, 184, 194, 240","17, 39, 156, 184, 194, 240"

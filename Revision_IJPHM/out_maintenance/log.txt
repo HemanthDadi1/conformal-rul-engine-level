@@ -1,0 +1,90 @@
+                                  correction  failures  failure_rate  wasted_life  wasted_sd
+protocol h  method                                                                          
+DS-A     0  Asymmetric CQR (80%)        1.47      17.6          0.46         9.65       8.09
+            Balanced Engine CQR        12.50       0.2          0.01        31.24      14.50
+            Raw quantiles               0.00      25.8          0.68         4.85       3.11
+            Window CQR (80%)            1.83      17.4          0.46        11.68      10.45
+            Window CQR (90%)            9.95       0.6          0.02        26.87      13.07
+            Window CQR (95%)           20.54       0.2          0.01        41.88      12.66
+         10 Asymmetric CQR (80%)        1.47       0.2          0.01        30.15      10.19
+            Balanced Engine CQR        12.50       0.2          0.01        44.35      11.15
+            Raw quantiles               0.00       0.6          0.02        27.75       8.22
+            Window CQR (80%)            1.83       0.2          0.01        30.14      10.97
+            Window CQR (90%)            9.95       0.2          0.01        41.35      11.48
+            Window CQR (95%)           20.54       0.0          0.00        52.97       9.94
+         20 Asymmetric CQR (80%)        1.47       0.2          0.01        43.62       8.86
+            Balanced Engine CQR        12.50       0.0          0.00        56.21       7.94
+            Raw quantiles               0.00       0.2          0.01        42.08       7.85
+            Window CQR (80%)            1.83       0.2          0.01        43.55       9.37
+            Window CQR (90%)            9.95       0.2          0.01        52.52       7.82
+            Window CQR (95%)           20.54       0.0          0.00        65.91       7.85
+DS-B     0  Asymmetric CQR (80%)        1.37      10.8          0.28         8.77       3.22
+            Balanced Engine CQR        14.65       0.0          0.00        30.16       7.24
+            Raw quantiles               0.00      16.4          0.43         6.07       1.80
+            Window CQR (80%)            1.49       8.6          0.23        10.29       4.47
+            Window CQR (90%)           10.95       0.2          0.01        24.78       7.49
+            Window CQR (95%)           21.41       0.0          0.00        37.51       6.08
+         10 Asymmetric CQR (80%)        1.37       0.2          0.01        25.16       5.14
+            Balanced Engine CQR        14.65       0.0          0.00        41.69       7.25
+            Raw quantiles               0.00       0.2          0.01        23.36       5.84
+            Window CQR (80%)            1.49       0.2          0.01        25.54       6.40
+            Window CQR (90%)           10.95       0.0          0.00        36.68       5.58
+            Window CQR (95%)           21.41       0.0          0.00        52.48       7.24
+         20 Asymmetric CQR (80%)        1.37       0.0          0.00        38.08       4.26
+            Balanced Engine CQR        14.65       0.0          0.00        57.51       9.33
+            Raw quantiles               0.00       0.0          0.00        35.99       5.10
+            Window CQR (80%)            1.49       0.0          0.00        37.77       4.60
+            Window CQR (90%)           10.95       0.0          0.00        51.27       5.40
+            Window CQR (95%)           21.41       0.0          0.00        68.99       6.80
+IID      0  Asymmetric CQR (80%)        5.12       0.4          0.02        19.98       4.95
+            Balanced Engine CQR        18.11       0.0          0.00        43.67      14.84
+            Raw quantiles               0.00      10.0          0.42         8.17       2.81
+            Window CQR (80%)            6.85       0.0          0.00        23.21       9.01
+            Window CQR (90%)           17.54       0.0          0.00        42.39      16.59
+            Window CQR (95%)           29.48       0.0          0.00        68.97      16.38
+         10 Asymmetric CQR (80%)        5.12       0.0          0.00        37.99      10.32
+            Balanced Engine CQR        18.11       0.0          0.00        64.30      13.78
+            Raw quantiles               0.00       0.0          0.00        28.20       5.96
+            Window CQR (80%)            6.85       0.0          0.00        41.30      15.99
+            Window CQR (90%)           17.54       0.0          0.00        63.17      17.84
+            Window CQR (95%)           29.48       0.0          0.00        83.80      15.58
+         20 Asymmetric CQR (80%)        5.12       0.0          0.00        57.42      13.44
+            Balanced Engine CQR        18.11       0.0          0.00        82.32      13.77
+            Raw quantiles               0.00       0.0          0.00        46.31      12.58
+            Window CQR (80%)            6.85       0.0          0.00        61.28      16.05
+            Window CQR (90%)           17.54       0.0          0.00        82.19      15.77
+            Window CQR (95%)           29.48       0.0          0.00        97.13      14.76
+
+Failures at h = 0 on persistent engines (share):
+                               sum  count
+protocol method                          
+DS-A     Asymmetric CQR (80%)   22     88
+         Balanced Engine CQR     1      1
+         Raw quantiles          24    129
+         Window CQR (80%)       21     87
+         Window CQR (90%)        2      3
+         Window CQR (95%)        1      1
+DS-B     Asymmetric CQR (80%)   11     54
+         Raw quantiles          16     82
+         Window CQR (80%)       12     43
+         Window CQR (90%)        0      1
+IID      Asymmetric CQR (80%)    0      2
+         Raw quantiles           6     50
+IID: Spearman(z_within, mid-life bias) = -0.76 (p = 1.8e-05), engines with |z| >= 1.1: 9 of 24
+DS-A: Spearman(z_within, mid-life bias) = -0.84 (p = 3.0e-11), engines with |z| >= 1.1: 16 of 38
+DS-B: Spearman(z_within, mid-life bias) = -0.79 (p = 2.9e-09), engines with |z| >= 1.1: 16 of 38
+protocol  unit  cluster  life  z_within  mid_bias
+     IID   184        1   379      1.17     -45.2
+     IID   247        1   211     -1.12      61.3
+    DS-A    17        0   151     -1.20      65.6
+    DS-A   105        0   170     -0.83      53.7
+    DS-A   115        0   131     -1.59      55.1
+    DS-A   156        0   139     -1.43      54.1
+    DS-A   184        1   379      1.17     -51.8
+    DS-A   240        0   149     -1.24      61.2
+    DS-B    17        0   151     -1.20      60.3
+    DS-B    39        1   202     -1.24      62.8
+    DS-B   156        0   139     -1.43      69.3
+    DS-B   184        1   379      1.17     -54.4
+    DS-B   240        0   149     -1.24      63.0
+cluster sizes and life: {'count': {0: 31, 1: 17}, 'mean': {0: 207.0, 1: 317.0}, 'std': {0: 62.0, 1: 91.0}}

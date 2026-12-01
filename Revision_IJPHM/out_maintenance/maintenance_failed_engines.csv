@@ -1,0 +1,556 @@
+protocol,seed,method,h,engine
+IID,42,Raw quantiles,0,8
+IID,42,Raw quantiles,0,23
+IID,42,Raw quantiles,0,24
+IID,42,Raw quantiles,0,29
+IID,42,Raw quantiles,0,40
+IID,42,Raw quantiles,0,49
+IID,123,Raw quantiles,0,19
+IID,123,Raw quantiles,0,24
+IID,123,Raw quantiles,0,29
+IID,123,Raw quantiles,0,33
+IID,123,Raw quantiles,0,37
+IID,123,Raw quantiles,0,43
+IID,123,Raw quantiles,0,49
+IID,123,Asymmetric CQR (80%),0,24
+IID,456,Raw quantiles,0,2
+IID,456,Raw quantiles,0,6
+IID,456,Raw quantiles,0,8
+IID,456,Raw quantiles,0,21
+IID,456,Raw quantiles,0,22
+IID,456,Raw quantiles,0,24
+IID,456,Raw quantiles,0,30
+IID,456,Raw quantiles,0,33
+IID,456,Raw quantiles,0,38
+IID,456,Raw quantiles,0,49
+IID,789,Raw quantiles,0,1
+IID,789,Raw quantiles,0,2
+IID,789,Raw quantiles,0,3
+IID,789,Raw quantiles,0,6
+IID,789,Raw quantiles,0,8
+IID,789,Raw quantiles,0,11
+IID,789,Raw quantiles,0,12
+IID,789,Raw quantiles,0,21
+IID,789,Raw quantiles,0,22
+IID,789,Raw quantiles,0,23
+IID,789,Raw quantiles,0,24
+IID,789,Raw quantiles,0,29
+IID,789,Raw quantiles,0,30
+IID,789,Raw quantiles,0,33
+IID,789,Raw quantiles,0,36
+IID,789,Raw quantiles,0,38
+IID,789,Raw quantiles,0,39
+IID,789,Raw quantiles,0,40
+IID,789,Raw quantiles,0,43
+IID,789,Raw quantiles,0,49
+IID,789,Asymmetric CQR (80%),0,40
+IID,1000,Raw quantiles,0,12
+IID,1000,Raw quantiles,0,19
+IID,1000,Raw quantiles,0,21
+IID,1000,Raw quantiles,0,23
+IID,1000,Raw quantiles,0,29
+IID,1000,Raw quantiles,0,30
+IID,1000,Raw quantiles,0,49
+DS-A,42,Raw quantiles,0,17
+DS-A,42,Raw quantiles,0,25
+DS-A,42,Raw quantiles,0,26
+DS-A,42,Raw quantiles,0,31
+DS-A,42,Raw quantiles,0,34
+DS-A,42,Raw quantiles,0,39
+DS-A,42,Raw quantiles,0,46
+DS-A,42,Raw quantiles,0,70
+DS-A,42,Raw quantiles,0,85
+DS-A,42,Raw quantiles,0,105
+DS-A,42,Raw quantiles,0,109
+DS-A,42,Raw quantiles,0,112
+DS-A,42,Raw quantiles,0,113
+DS-A,42,Raw quantiles,0,115
+DS-A,42,Raw quantiles,0,118
+DS-A,42,Raw quantiles,0,119
+DS-A,42,Raw quantiles,0,120
+DS-A,42,Raw quantiles,0,126
+DS-A,42,Raw quantiles,0,138
+DS-A,42,Raw quantiles,0,156
+DS-A,42,Raw quantiles,0,159
+DS-A,42,Raw quantiles,0,160
+DS-A,42,Raw quantiles,0,163
+DS-A,42,Raw quantiles,0,168
+DS-A,42,Raw quantiles,0,181
+DS-A,42,Raw quantiles,0,191
+DS-A,42,Raw quantiles,0,194
+DS-A,42,Raw quantiles,0,200
+DS-A,42,Raw quantiles,0,201
+DS-A,42,Raw quantiles,0,202
+DS-A,42,Raw quantiles,0,217
+DS-A,42,Raw quantiles,0,234
+DS-A,42,Raw quantiles,0,237
+DS-A,42,Raw quantiles,0,240
+DS-A,42,Raw quantiles,0,245
+DS-A,42,Asymmetric CQR (80%),0,17
+DS-A,42,Asymmetric CQR (80%),0,25
+DS-A,42,Asymmetric CQR (80%),0,26
+DS-A,42,Asymmetric CQR (80%),0,31
+DS-A,42,Asymmetric CQR (80%),0,39
+DS-A,42,Asymmetric CQR (80%),0,70
+DS-A,42,Asymmetric CQR (80%),0,85
+DS-A,42,Asymmetric CQR (80%),0,105
+DS-A,42,Asymmetric CQR (80%),0,113
+DS-A,42,Asymmetric CQR (80%),0,115
+DS-A,42,Asymmetric CQR (80%),0,119
+DS-A,42,Asymmetric CQR (80%),0,120
+DS-A,42,Asymmetric CQR (80%),0,138
+DS-A,42,Asymmetric CQR (80%),0,156
+DS-A,42,Asymmetric CQR (80%),0,160
+DS-A,42,Asymmetric CQR (80%),0,168
+DS-A,42,Asymmetric CQR (80%),0,181
+DS-A,42,Asymmetric CQR (80%),0,194
+DS-A,42,Asymmetric CQR (80%),0,200
+DS-A,42,Asymmetric CQR (80%),0,234
+DS-A,42,Asymmetric CQR (80%),0,237
+DS-A,42,Asymmetric CQR (80%),0,240
+DS-A,42,Asymmetric CQR (80%),0,245
+DS-A,42,Window CQR (80%),0,17
+DS-A,42,Window CQR (80%),0,25
+DS-A,42,Window CQR (80%),0,26
+DS-A,42,Window CQR (80%),0,31
+DS-A,42,Window CQR (80%),0,34
+DS-A,42,Window CQR (80%),0,39
+DS-A,42,Window CQR (80%),0,46
+DS-A,42,Window CQR (80%),0,70
+DS-A,42,Window CQR (80%),0,85
+DS-A,42,Window CQR (80%),0,105
+DS-A,42,Window CQR (80%),0,109
+DS-A,42,Window CQR (80%),0,112
+DS-A,42,Window CQR (80%),0,113
+DS-A,42,Window CQR (80%),0,115
+DS-A,42,Window CQR (80%),0,118
+DS-A,42,Window CQR (80%),0,119
+DS-A,42,Window CQR (80%),0,120
+DS-A,42,Window CQR (80%),0,126
+DS-A,42,Window CQR (80%),0,138
+DS-A,42,Window CQR (80%),0,156
+DS-A,42,Window CQR (80%),0,159
+DS-A,42,Window CQR (80%),0,160
+DS-A,42,Window CQR (80%),0,163
+DS-A,42,Window CQR (80%),0,168
+DS-A,42,Window CQR (80%),0,181
+DS-A,42,Window CQR (80%),0,191
+DS-A,42,Window CQR (80%),0,194
+DS-A,42,Window CQR (80%),0,200
+DS-A,42,Window CQR (80%),0,201
+DS-A,42,Window CQR (80%),0,202
+DS-A,42,Window CQR (80%),0,217
+DS-A,42,Window CQR (80%),0,234
+DS-A,42,Window CQR (80%),0,237
+DS-A,42,Window CQR (80%),0,240
+DS-A,42,Window CQR (80%),0,245
+DS-A,42,Window CQR (90%),0,115
+DS-A,42,Window CQR (90%),0,237
+DS-A,123,Raw quantiles,0,17
+DS-A,123,Raw quantiles,0,25
+DS-A,123,Raw quantiles,0,31
+DS-A,123,Raw quantiles,0,34
+DS-A,123,Raw quantiles,0,39
+DS-A,123,Raw quantiles,0,70
+DS-A,123,Raw quantiles,0,105
+DS-A,123,Raw quantiles,0,113
+DS-A,123,Raw quantiles,0,119
+DS-A,123,Raw quantiles,0,126
+DS-A,123,Raw quantiles,0,138
+DS-A,123,Raw quantiles,0,159
+DS-A,123,Raw quantiles,0,160
+DS-A,123,Raw quantiles,0,168
+DS-A,123,Raw quantiles,0,194
+DS-A,123,Raw quantiles,0,200
+DS-A,123,Raw quantiles,0,202
+DS-A,123,Raw quantiles,0,237
+DS-A,123,Raw quantiles,0,240
+DS-A,123,Raw quantiles,0,245
+DS-A,123,Asymmetric CQR (80%),0,25
+DS-A,123,Asymmetric CQR (80%),0,39
+DS-A,123,Asymmetric CQR (80%),0,105
+DS-A,123,Asymmetric CQR (80%),0,126
+DS-A,123,Asymmetric CQR (80%),0,159
+DS-A,123,Asymmetric CQR (80%),0,237
+DS-A,123,Asymmetric CQR (80%),0,240
+DS-A,123,Window CQR (80%),0,17
+DS-A,123,Window CQR (80%),0,25
+DS-A,123,Window CQR (80%),0,39
+DS-A,123,Window CQR (80%),0,70
+DS-A,123,Window CQR (80%),0,105
+DS-A,123,Window CQR (80%),0,113
+DS-A,123,Window CQR (80%),0,126
+DS-A,123,Window CQR (80%),0,138
+DS-A,123,Window CQR (80%),0,159
+DS-A,123,Window CQR (80%),0,160
+DS-A,123,Window CQR (80%),0,194
+DS-A,123,Window CQR (80%),0,200
+DS-A,123,Window CQR (80%),0,202
+DS-A,123,Window CQR (80%),0,237
+DS-A,123,Window CQR (80%),0,240
+DS-A,123,Window CQR (80%),0,245
+DS-A,456,Raw quantiles,0,17
+DS-A,456,Raw quantiles,0,25
+DS-A,456,Raw quantiles,0,26
+DS-A,456,Raw quantiles,0,31
+DS-A,456,Raw quantiles,0,39
+DS-A,456,Raw quantiles,0,70
+DS-A,456,Raw quantiles,0,105
+DS-A,456,Raw quantiles,0,113
+DS-A,456,Raw quantiles,0,115
+DS-A,456,Raw quantiles,0,120
+DS-A,456,Raw quantiles,0,126
+DS-A,456,Raw quantiles,0,138
+DS-A,456,Raw quantiles,0,156
+DS-A,456,Raw quantiles,0,159
+DS-A,456,Raw quantiles,0,160
+DS-A,456,Raw quantiles,0,181
+DS-A,456,Raw quantiles,0,194
+DS-A,456,Raw quantiles,0,200
+DS-A,456,Raw quantiles,0,234
+DS-A,456,Raw quantiles,0,240
+DS-A,456,Raw quantiles,0,245
+DS-A,456,Raw quantiles,10,17
+DS-A,456,Asymmetric CQR (80%),0,17
+DS-A,456,Asymmetric CQR (80%),0,25
+DS-A,456,Asymmetric CQR (80%),0,26
+DS-A,456,Asymmetric CQR (80%),0,39
+DS-A,456,Asymmetric CQR (80%),0,70
+DS-A,456,Asymmetric CQR (80%),0,105
+DS-A,456,Asymmetric CQR (80%),0,113
+DS-A,456,Asymmetric CQR (80%),0,115
+DS-A,456,Asymmetric CQR (80%),0,120
+DS-A,456,Asymmetric CQR (80%),0,138
+DS-A,456,Asymmetric CQR (80%),0,156
+DS-A,456,Asymmetric CQR (80%),0,159
+DS-A,456,Asymmetric CQR (80%),0,160
+DS-A,456,Asymmetric CQR (80%),0,181
+DS-A,456,Asymmetric CQR (80%),0,194
+DS-A,456,Asymmetric CQR (80%),0,234
+DS-A,456,Asymmetric CQR (80%),0,240
+DS-A,456,Asymmetric CQR (80%),0,245
+DS-A,456,Window CQR (80%),0,17
+DS-A,456,Window CQR (80%),0,25
+DS-A,456,Window CQR (80%),0,39
+DS-A,456,Window CQR (80%),0,70
+DS-A,456,Window CQR (80%),0,105
+DS-A,456,Window CQR (80%),0,113
+DS-A,456,Window CQR (80%),0,115
+DS-A,456,Window CQR (80%),0,120
+DS-A,456,Window CQR (80%),0,138
+DS-A,456,Window CQR (80%),0,156
+DS-A,456,Window CQR (80%),0,159
+DS-A,456,Window CQR (80%),0,160
+DS-A,456,Window CQR (80%),0,181
+DS-A,456,Window CQR (80%),0,194
+DS-A,456,Window CQR (80%),0,234
+DS-A,456,Window CQR (80%),0,240
+DS-A,456,Window CQR (80%),0,245
+DS-A,789,Raw quantiles,0,17
+DS-A,789,Raw quantiles,0,25
+DS-A,789,Raw quantiles,0,26
+DS-A,789,Raw quantiles,0,31
+DS-A,789,Raw quantiles,0,34
+DS-A,789,Raw quantiles,0,39
+DS-A,789,Raw quantiles,0,46
+DS-A,789,Raw quantiles,0,70
+DS-A,789,Raw quantiles,0,85
+DS-A,789,Raw quantiles,0,105
+DS-A,789,Raw quantiles,0,112
+DS-A,789,Raw quantiles,0,113
+DS-A,789,Raw quantiles,0,115
+DS-A,789,Raw quantiles,0,118
+DS-A,789,Raw quantiles,0,119
+DS-A,789,Raw quantiles,0,120
+DS-A,789,Raw quantiles,0,126
+DS-A,789,Raw quantiles,0,138
+DS-A,789,Raw quantiles,0,140
+DS-A,789,Raw quantiles,0,156
+DS-A,789,Raw quantiles,0,159
+DS-A,789,Raw quantiles,0,160
+DS-A,789,Raw quantiles,0,163
+DS-A,789,Raw quantiles,0,168
+DS-A,789,Raw quantiles,0,181
+DS-A,789,Raw quantiles,0,184
+DS-A,789,Raw quantiles,0,191
+DS-A,789,Raw quantiles,0,194
+DS-A,789,Raw quantiles,0,200
+DS-A,789,Raw quantiles,0,201
+DS-A,789,Raw quantiles,0,217
+DS-A,789,Raw quantiles,0,234
+DS-A,789,Raw quantiles,0,237
+DS-A,789,Raw quantiles,0,240
+DS-A,789,Raw quantiles,0,245
+DS-A,789,Raw quantiles,10,17
+DS-A,789,Raw quantiles,10,115
+DS-A,789,Raw quantiles,20,17
+DS-A,789,Asymmetric CQR (80%),0,17
+DS-A,789,Asymmetric CQR (80%),0,115
+DS-A,789,Asymmetric CQR (80%),0,120
+DS-A,789,Asymmetric CQR (80%),0,156
+DS-A,789,Asymmetric CQR (80%),0,181
+DS-A,789,Asymmetric CQR (80%),0,234
+DS-A,789,Asymmetric CQR (80%),0,240
+DS-A,789,Asymmetric CQR (80%),10,17
+DS-A,789,Asymmetric CQR (80%),20,17
+DS-A,789,Window CQR (80%),0,17
+DS-A,789,Window CQR (80%),0,115
+DS-A,789,Window CQR (80%),0,120
+DS-A,789,Window CQR (80%),0,156
+DS-A,789,Window CQR (80%),0,181
+DS-A,789,Window CQR (80%),0,240
+DS-A,789,Window CQR (80%),10,17
+DS-A,789,Window CQR (80%),20,17
+DS-A,789,Balanced Engine CQR,0,17
+DS-A,789,Balanced Engine CQR,10,17
+DS-A,789,Window CQR (90%),0,17
+DS-A,789,Window CQR (90%),10,17
+DS-A,789,Window CQR (90%),20,17
+DS-A,789,Window CQR (95%),0,17
+DS-A,1000,Raw quantiles,0,17
+DS-A,1000,Raw quantiles,0,25
+DS-A,1000,Raw quantiles,0,39
+DS-A,1000,Raw quantiles,0,46
+DS-A,1000,Raw quantiles,0,105
+DS-A,1000,Raw quantiles,0,109
+DS-A,1000,Raw quantiles,0,113
+DS-A,1000,Raw quantiles,0,115
+DS-A,1000,Raw quantiles,0,120
+DS-A,1000,Raw quantiles,0,126
+DS-A,1000,Raw quantiles,0,133
+DS-A,1000,Raw quantiles,0,138
+DS-A,1000,Raw quantiles,0,156
+DS-A,1000,Raw quantiles,0,159
+DS-A,1000,Raw quantiles,0,163
+DS-A,1000,Raw quantiles,0,194
+DS-A,1000,Raw quantiles,0,202
+DS-A,1000,Raw quantiles,0,240
+DS-A,1000,Asymmetric CQR (80%),0,17
+DS-A,1000,Asymmetric CQR (80%),0,25
+DS-A,1000,Asymmetric CQR (80%),0,31
+DS-A,1000,Asymmetric CQR (80%),0,34
+DS-A,1000,Asymmetric CQR (80%),0,39
+DS-A,1000,Asymmetric CQR (80%),0,46
+DS-A,1000,Asymmetric CQR (80%),0,70
+DS-A,1000,Asymmetric CQR (80%),0,85
+DS-A,1000,Asymmetric CQR (80%),0,105
+DS-A,1000,Asymmetric CQR (80%),0,109
+DS-A,1000,Asymmetric CQR (80%),0,112
+DS-A,1000,Asymmetric CQR (80%),0,113
+DS-A,1000,Asymmetric CQR (80%),0,115
+DS-A,1000,Asymmetric CQR (80%),0,118
+DS-A,1000,Asymmetric CQR (80%),0,120
+DS-A,1000,Asymmetric CQR (80%),0,126
+DS-A,1000,Asymmetric CQR (80%),0,133
+DS-A,1000,Asymmetric CQR (80%),0,138
+DS-A,1000,Asymmetric CQR (80%),0,156
+DS-A,1000,Asymmetric CQR (80%),0,159
+DS-A,1000,Asymmetric CQR (80%),0,160
+DS-A,1000,Asymmetric CQR (80%),0,163
+DS-A,1000,Asymmetric CQR (80%),0,168
+DS-A,1000,Asymmetric CQR (80%),0,181
+DS-A,1000,Asymmetric CQR (80%),0,184
+DS-A,1000,Asymmetric CQR (80%),0,191
+DS-A,1000,Asymmetric CQR (80%),0,194
+DS-A,1000,Asymmetric CQR (80%),0,200
+DS-A,1000,Asymmetric CQR (80%),0,202
+DS-A,1000,Asymmetric CQR (80%),0,234
+DS-A,1000,Asymmetric CQR (80%),0,237
+DS-A,1000,Asymmetric CQR (80%),0,240
+DS-A,1000,Asymmetric CQR (80%),0,245
+DS-A,1000,Window CQR (80%),0,17
+DS-A,1000,Window CQR (80%),0,25
+DS-A,1000,Window CQR (80%),0,39
+DS-A,1000,Window CQR (80%),0,113
+DS-A,1000,Window CQR (80%),0,115
+DS-A,1000,Window CQR (80%),0,120
+DS-A,1000,Window CQR (80%),0,126
+DS-A,1000,Window CQR (80%),0,133
+DS-A,1000,Window CQR (80%),0,156
+DS-A,1000,Window CQR (80%),0,159
+DS-A,1000,Window CQR (80%),0,194
+DS-A,1000,Window CQR (80%),0,202
+DS-A,1000,Window CQR (80%),0,240
+DS-B,42,Raw quantiles,0,17
+DS-B,42,Raw quantiles,0,25
+DS-B,42,Raw quantiles,0,34
+DS-B,42,Raw quantiles,0,39
+DS-B,42,Raw quantiles,0,46
+DS-B,42,Raw quantiles,0,70
+DS-B,42,Raw quantiles,0,85
+DS-B,42,Raw quantiles,0,105
+DS-B,42,Raw quantiles,0,112
+DS-B,42,Raw quantiles,0,113
+DS-B,42,Raw quantiles,0,119
+DS-B,42,Raw quantiles,0,120
+DS-B,42,Raw quantiles,0,126
+DS-B,42,Raw quantiles,0,156
+DS-B,42,Raw quantiles,0,159
+DS-B,42,Raw quantiles,0,160
+DS-B,42,Raw quantiles,0,168
+DS-B,42,Raw quantiles,0,201
+DS-B,42,Raw quantiles,0,237
+DS-B,42,Raw quantiles,0,240
+DS-B,42,Raw quantiles,10,160
+DS-B,42,Asymmetric CQR (80%),0,113
+DS-B,42,Asymmetric CQR (80%),0,126
+DS-B,42,Asymmetric CQR (80%),0,156
+DS-B,42,Asymmetric CQR (80%),0,160
+DS-B,42,Asymmetric CQR (80%),0,168
+DS-B,42,Asymmetric CQR (80%),0,240
+DS-B,42,Asymmetric CQR (80%),10,160
+DS-B,42,Window CQR (80%),0,34
+DS-B,42,Window CQR (80%),0,39
+DS-B,42,Window CQR (80%),0,46
+DS-B,42,Window CQR (80%),0,70
+DS-B,42,Window CQR (80%),0,113
+DS-B,42,Window CQR (80%),0,120
+DS-B,42,Window CQR (80%),0,126
+DS-B,42,Window CQR (80%),0,156
+DS-B,42,Window CQR (80%),0,159
+DS-B,42,Window CQR (80%),0,160
+DS-B,42,Window CQR (80%),0,168
+DS-B,42,Window CQR (80%),0,237
+DS-B,42,Window CQR (80%),0,240
+DS-B,42,Window CQR (80%),10,160
+DS-B,42,Window CQR (90%),0,160
+DS-B,123,Raw quantiles,0,31
+DS-B,123,Raw quantiles,0,46
+DS-B,123,Raw quantiles,0,70
+DS-B,123,Raw quantiles,0,113
+DS-B,123,Raw quantiles,0,156
+DS-B,123,Raw quantiles,0,181
+DS-B,123,Raw quantiles,0,194
+DS-B,123,Raw quantiles,0,200
+DS-B,123,Raw quantiles,0,240
+DS-B,123,Asymmetric CQR (80%),0,31
+DS-B,123,Asymmetric CQR (80%),0,70
+DS-B,123,Asymmetric CQR (80%),0,113
+DS-B,123,Asymmetric CQR (80%),0,156
+DS-B,123,Asymmetric CQR (80%),0,181
+DS-B,123,Asymmetric CQR (80%),0,200
+DS-B,123,Asymmetric CQR (80%),0,240
+DS-B,123,Window CQR (80%),0,113
+DS-B,123,Window CQR (80%),0,181
+DS-B,123,Window CQR (80%),0,240
+DS-B,456,Raw quantiles,0,17
+DS-B,456,Raw quantiles,0,31
+DS-B,456,Raw quantiles,0,34
+DS-B,456,Raw quantiles,0,39
+DS-B,456,Raw quantiles,0,46
+DS-B,456,Raw quantiles,0,105
+DS-B,456,Raw quantiles,0,113
+DS-B,456,Raw quantiles,0,115
+DS-B,456,Raw quantiles,0,126
+DS-B,456,Raw quantiles,0,133
+DS-B,456,Raw quantiles,0,138
+DS-B,456,Raw quantiles,0,156
+DS-B,456,Raw quantiles,0,159
+DS-B,456,Raw quantiles,0,168
+DS-B,456,Raw quantiles,0,194
+DS-B,456,Raw quantiles,0,217
+DS-B,456,Raw quantiles,0,234
+DS-B,456,Raw quantiles,0,237
+DS-B,456,Raw quantiles,0,240
+DS-B,456,Raw quantiles,0,245
+DS-B,456,Asymmetric CQR (80%),0,17
+DS-B,456,Asymmetric CQR (80%),0,39
+DS-B,456,Asymmetric CQR (80%),0,105
+DS-B,456,Asymmetric CQR (80%),0,115
+DS-B,456,Asymmetric CQR (80%),0,126
+DS-B,456,Asymmetric CQR (80%),0,133
+DS-B,456,Asymmetric CQR (80%),0,138
+DS-B,456,Asymmetric CQR (80%),0,156
+DS-B,456,Asymmetric CQR (80%),0,159
+DS-B,456,Asymmetric CQR (80%),0,168
+DS-B,456,Asymmetric CQR (80%),0,194
+DS-B,456,Asymmetric CQR (80%),0,234
+DS-B,456,Asymmetric CQR (80%),0,237
+DS-B,456,Asymmetric CQR (80%),0,240
+DS-B,456,Window CQR (80%),0,17
+DS-B,456,Window CQR (80%),0,39
+DS-B,456,Window CQR (80%),0,115
+DS-B,456,Window CQR (80%),0,126
+DS-B,456,Window CQR (80%),0,156
+DS-B,456,Window CQR (80%),0,194
+DS-B,456,Window CQR (80%),0,234
+DS-B,456,Window CQR (80%),0,240
+DS-B,789,Raw quantiles,0,17
+DS-B,789,Raw quantiles,0,34
+DS-B,789,Raw quantiles,0,39
+DS-B,789,Raw quantiles,0,46
+DS-B,789,Raw quantiles,0,70
+DS-B,789,Raw quantiles,0,85
+DS-B,789,Raw quantiles,0,105
+DS-B,789,Raw quantiles,0,112
+DS-B,789,Raw quantiles,0,115
+DS-B,789,Raw quantiles,0,120
+DS-B,789,Raw quantiles,0,133
+DS-B,789,Raw quantiles,0,140
+DS-B,789,Raw quantiles,0,159
+DS-B,789,Raw quantiles,0,163
+DS-B,789,Raw quantiles,0,181
+DS-B,789,Raw quantiles,0,194
+DS-B,789,Raw quantiles,0,200
+DS-B,789,Raw quantiles,0,234
+DS-B,789,Raw quantiles,0,237
+DS-B,789,Raw quantiles,0,240
+DS-B,789,Asymmetric CQR (80%),0,17
+DS-B,789,Asymmetric CQR (80%),0,25
+DS-B,789,Asymmetric CQR (80%),0,31
+DS-B,789,Asymmetric CQR (80%),0,34
+DS-B,789,Asymmetric CQR (80%),0,39
+DS-B,789,Asymmetric CQR (80%),0,46
+DS-B,789,Asymmetric CQR (80%),0,70
+DS-B,789,Asymmetric CQR (80%),0,85
+DS-B,789,Asymmetric CQR (80%),0,105
+DS-B,789,Asymmetric CQR (80%),0,112
+DS-B,789,Asymmetric CQR (80%),0,113
+DS-B,789,Asymmetric CQR (80%),0,115
+DS-B,789,Asymmetric CQR (80%),0,120
+DS-B,789,Asymmetric CQR (80%),0,126
+DS-B,789,Asymmetric CQR (80%),0,133
+DS-B,789,Asymmetric CQR (80%),0,140
+DS-B,789,Asymmetric CQR (80%),0,159
+DS-B,789,Asymmetric CQR (80%),0,163
+DS-B,789,Asymmetric CQR (80%),0,181
+DS-B,789,Asymmetric CQR (80%),0,191
+DS-B,789,Asymmetric CQR (80%),0,194
+DS-B,789,Asymmetric CQR (80%),0,200
+DS-B,789,Asymmetric CQR (80%),0,217
+DS-B,789,Asymmetric CQR (80%),0,234
+DS-B,789,Asymmetric CQR (80%),0,237
+DS-B,789,Asymmetric CQR (80%),0,240
+DS-B,789,Window CQR (80%),0,17
+DS-B,789,Window CQR (80%),0,39
+DS-B,789,Window CQR (80%),0,70
+DS-B,789,Window CQR (80%),0,112
+DS-B,789,Window CQR (80%),0,115
+DS-B,789,Window CQR (80%),0,120
+DS-B,789,Window CQR (80%),0,133
+DS-B,789,Window CQR (80%),0,159
+DS-B,789,Window CQR (80%),0,163
+DS-B,789,Window CQR (80%),0,181
+DS-B,789,Window CQR (80%),0,200
+DS-B,789,Window CQR (80%),0,234
+DS-B,789,Window CQR (80%),0,237
+DS-B,789,Window CQR (80%),0,240
+DS-B,1000,Raw quantiles,0,17
+DS-B,1000,Raw quantiles,0,26
+DS-B,1000,Raw quantiles,0,31
+DS-B,1000,Raw quantiles,0,39
+DS-B,1000,Raw quantiles,0,70
+DS-B,1000,Raw quantiles,0,113
+DS-B,1000,Raw quantiles,0,115
+DS-B,1000,Raw quantiles,0,126
+DS-B,1000,Raw quantiles,0,133
+DS-B,1000,Raw quantiles,0,160
+DS-B,1000,Raw quantiles,0,163
+DS-B,1000,Raw quantiles,0,237
+DS-B,1000,Raw quantiles,0,240
+DS-B,1000,Asymmetric CQR (80%),0,237
+DS-B,1000,Window CQR (80%),0,17
+DS-B,1000,Window CQR (80%),0,70
+DS-B,1000,Window CQR (80%),0,126
+DS-B,1000,Window CQR (80%),0,160
+DS-B,1000,Window CQR (80%),0,237

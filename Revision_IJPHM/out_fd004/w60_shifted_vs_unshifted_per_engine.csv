@@ -1,0 +1,3041 @@
+condition,test,window,seed,method,engine,coverage
+DS-A,shifted,30,42,Asymmetric CQR,17,10.526315789473683
+DS-A,shifted,30,42,Asymmetric CQR,25,13.636363636363635
+DS-A,shifted,30,42,Asymmetric CQR,26,72.0
+DS-A,shifted,30,42,Asymmetric CQR,31,78.04878048780488
+DS-A,shifted,30,42,Asymmetric CQR,34,72.91666666666666
+DS-A,shifted,30,42,Asymmetric CQR,39,45.94594594594595
+DS-A,shifted,30,42,Asymmetric CQR,46,95.77464788732394
+DS-A,shifted,30,42,Asymmetric CQR,70,39.39393939393939
+DS-A,shifted,30,42,Asymmetric CQR,85,56.896551724137936
+DS-A,shifted,30,42,Asymmetric CQR,105,29.411764705882355
+DS-A,shifted,30,42,Asymmetric CQR,109,100.0
+DS-A,shifted,30,42,Asymmetric CQR,112,76.05633802816901
+DS-A,shifted,30,42,Asymmetric CQR,113,100.0
+DS-A,shifted,30,42,Asymmetric CQR,115,9.523809523809524
+DS-A,shifted,30,42,Asymmetric CQR,118,79.03225806451613
+DS-A,shifted,30,42,Asymmetric CQR,119,91.17647058823529
+DS-A,shifted,30,42,Asymmetric CQR,120,53.84615384615385
+DS-A,shifted,30,42,Asymmetric CQR,126,97.01492537313433
+DS-A,shifted,30,42,Asymmetric CQR,133,97.2972972972973
+DS-A,shifted,30,42,Asymmetric CQR,138,81.57894736842105
+DS-A,shifted,30,42,Asymmetric CQR,140,82.14285714285714
+DS-A,shifted,30,42,Asymmetric CQR,156,10.0
+DS-A,shifted,30,42,Asymmetric CQR,159,68.51851851851852
+DS-A,shifted,30,42,Asymmetric CQR,160,79.41176470588235
+DS-A,shifted,30,42,Asymmetric CQR,163,65.51724137931035
+DS-A,shifted,30,42,Asymmetric CQR,168,94.73684210526315
+DS-A,shifted,30,42,Asymmetric CQR,181,33.33333333333333
+DS-A,shifted,30,42,Asymmetric CQR,184,44.927536231884055
+DS-A,shifted,30,42,Asymmetric CQR,191,98.27586206896551
+DS-A,shifted,30,42,Asymmetric CQR,194,31.818181818181817
+DS-A,shifted,30,42,Asymmetric CQR,200,55.10204081632652
+DS-A,shifted,30,42,Asymmetric CQR,201,56.33802816901409
+DS-A,shifted,30,42,Asymmetric CQR,202,81.08108108108108
+DS-A,shifted,30,42,Asymmetric CQR,217,93.93939393939394
+DS-A,shifted,30,42,Asymmetric CQR,234,73.68421052631578
+DS-A,shifted,30,42,Asymmetric CQR,237,81.57894736842105
+DS-A,shifted,30,42,Asymmetric CQR,240,17.391304347826086
+DS-A,shifted,30,42,Asymmetric CQR,245,45.0
+DS-A,shifted,30,42,Balanced Engine CQR,17,26.31578947368421
+DS-A,shifted,30,42,Balanced Engine CQR,25,68.18181818181817
+DS-A,shifted,30,42,Balanced Engine CQR,26,88.0
+DS-A,shifted,30,42,Balanced Engine CQR,31,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,34,91.66666666666666
+DS-A,shifted,30,42,Balanced Engine CQR,39,72.97297297297297
+DS-A,shifted,30,42,Balanced Engine CQR,46,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,70,69.6969696969697
+DS-A,shifted,30,42,Balanced Engine CQR,85,81.03448275862068
+DS-A,shifted,30,42,Balanced Engine CQR,105,55.88235294117647
+DS-A,shifted,30,42,Balanced Engine CQR,109,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,112,97.1830985915493
+DS-A,shifted,30,42,Balanced Engine CQR,113,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,115,28.57142857142857
+DS-A,shifted,30,42,Balanced Engine CQR,118,91.93548387096774
+DS-A,shifted,30,42,Balanced Engine CQR,119,97.05882352941177
+DS-A,shifted,30,42,Balanced Engine CQR,120,76.92307692307693
+DS-A,shifted,30,42,Balanced Engine CQR,126,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,133,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,138,94.73684210526315
+DS-A,shifted,30,42,Balanced Engine CQR,140,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,156,40.0
+DS-A,shifted,30,42,Balanced Engine CQR,159,87.03703703703704
+DS-A,shifted,30,42,Balanced Engine CQR,160,91.17647058823529
+DS-A,shifted,30,42,Balanced Engine CQR,163,81.03448275862068
+DS-A,shifted,30,42,Balanced Engine CQR,168,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,181,44.44444444444444
+DS-A,shifted,30,42,Balanced Engine CQR,184,57.971014492753625
+DS-A,shifted,30,42,Balanced Engine CQR,191,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,194,59.09090909090909
+DS-A,shifted,30,42,Balanced Engine CQR,200,71.42857142857143
+DS-A,shifted,30,42,Balanced Engine CQR,201,83.09859154929578
+DS-A,shifted,30,42,Balanced Engine CQR,202,86.48648648648648
+DS-A,shifted,30,42,Balanced Engine CQR,217,100.0
+DS-A,shifted,30,42,Balanced Engine CQR,234,86.8421052631579
+DS-A,shifted,30,42,Balanced Engine CQR,237,97.36842105263158
+DS-A,shifted,30,42,Balanced Engine CQR,240,30.434782608695656
+DS-A,shifted,30,42,Balanced Engine CQR,245,52.5
+DS-A,shifted,30,123,Asymmetric CQR,17,10.526315789473683
+DS-A,shifted,30,123,Asymmetric CQR,25,31.818181818181817
+DS-A,shifted,30,123,Asymmetric CQR,26,57.99999999999999
+DS-A,shifted,30,123,Asymmetric CQR,31,90.2439024390244
+DS-A,shifted,30,123,Asymmetric CQR,34,60.416666666666664
+DS-A,shifted,30,123,Asymmetric CQR,39,43.24324324324324
+DS-A,shifted,30,123,Asymmetric CQR,46,98.59154929577466
+DS-A,shifted,30,123,Asymmetric CQR,70,60.60606060606061
+DS-A,shifted,30,123,Asymmetric CQR,85,39.6551724137931
+DS-A,shifted,30,123,Asymmetric CQR,105,35.294117647058826
+DS-A,shifted,30,123,Asymmetric CQR,109,93.22033898305084
+DS-A,shifted,30,123,Asymmetric CQR,112,83.09859154929578
+DS-A,shifted,30,123,Asymmetric CQR,113,100.0
+DS-A,shifted,30,123,Asymmetric CQR,115,42.857142857142854
+DS-A,shifted,30,123,Asymmetric CQR,118,60.483870967741936
+DS-A,shifted,30,123,Asymmetric CQR,119,97.05882352941177
+DS-A,shifted,30,123,Asymmetric CQR,120,53.84615384615385
+DS-A,shifted,30,123,Asymmetric CQR,126,92.53731343283582
+DS-A,shifted,30,123,Asymmetric CQR,133,93.69369369369369
+DS-A,shifted,30,123,Asymmetric CQR,138,92.10526315789474
+DS-A,shifted,30,123,Asymmetric CQR,140,82.14285714285714
+DS-A,shifted,30,123,Asymmetric CQR,156,20.0
+DS-A,shifted,30,123,Asymmetric CQR,159,77.77777777777779
+DS-A,shifted,30,123,Asymmetric CQR,160,76.47058823529412
+DS-A,shifted,30,123,Asymmetric CQR,163,50.0
+DS-A,shifted,30,123,Asymmetric CQR,168,100.0
+DS-A,shifted,30,123,Asymmetric CQR,181,55.55555555555556
+DS-A,shifted,30,123,Asymmetric CQR,184,31.88405797101449
+DS-A,shifted,30,123,Asymmetric CQR,191,98.27586206896551
+DS-A,shifted,30,123,Asymmetric CQR,194,31.818181818181817
+DS-A,shifted,30,123,Asymmetric CQR,200,53.06122448979592
+DS-A,shifted,30,123,Asymmetric CQR,201,56.33802816901409
+DS-A,shifted,30,123,Asymmetric CQR,202,89.1891891891892
+DS-A,shifted,30,123,Asymmetric CQR,217,93.93939393939394
+DS-A,shifted,30,123,Asymmetric CQR,234,92.10526315789474
+DS-A,shifted,30,123,Asymmetric CQR,237,94.73684210526315
+DS-A,shifted,30,123,Asymmetric CQR,240,4.3478260869565215
+DS-A,shifted,30,123,Asymmetric CQR,245,35.0
+DS-A,shifted,30,123,Balanced Engine CQR,17,36.84210526315789
+DS-A,shifted,30,123,Balanced Engine CQR,25,81.81818181818183
+DS-A,shifted,30,123,Balanced Engine CQR,26,72.0
+DS-A,shifted,30,123,Balanced Engine CQR,31,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,34,91.66666666666666
+DS-A,shifted,30,123,Balanced Engine CQR,39,78.37837837837837
+DS-A,shifted,30,123,Balanced Engine CQR,46,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,70,87.87878787878788
+DS-A,shifted,30,123,Balanced Engine CQR,85,82.75862068965517
+DS-A,shifted,30,123,Balanced Engine CQR,105,52.94117647058824
+DS-A,shifted,30,123,Balanced Engine CQR,109,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,112,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,113,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,115,52.38095238095239
+DS-A,shifted,30,123,Balanced Engine CQR,118,80.64516129032258
+DS-A,shifted,30,123,Balanced Engine CQR,119,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,120,73.07692307692307
+DS-A,shifted,30,123,Balanced Engine CQR,126,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,133,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,138,97.36842105263158
+DS-A,shifted,30,123,Balanced Engine CQR,140,94.64285714285714
+DS-A,shifted,30,123,Balanced Engine CQR,156,35.0
+DS-A,shifted,30,123,Balanced Engine CQR,159,94.44444444444444
+DS-A,shifted,30,123,Balanced Engine CQR,160,85.29411764705883
+DS-A,shifted,30,123,Balanced Engine CQR,163,79.3103448275862
+DS-A,shifted,30,123,Balanced Engine CQR,168,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,181,72.22222222222221
+DS-A,shifted,30,123,Balanced Engine CQR,184,62.31884057971014
+DS-A,shifted,30,123,Balanced Engine CQR,191,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,194,54.54545454545454
+DS-A,shifted,30,123,Balanced Engine CQR,200,79.59183673469387
+DS-A,shifted,30,123,Balanced Engine CQR,201,76.05633802816901
+DS-A,shifted,30,123,Balanced Engine CQR,202,94.5945945945946
+DS-A,shifted,30,123,Balanced Engine CQR,217,100.0
+DS-A,shifted,30,123,Balanced Engine CQR,234,94.73684210526315
+DS-A,shifted,30,123,Balanced Engine CQR,237,94.73684210526315
+DS-A,shifted,30,123,Balanced Engine CQR,240,26.08695652173913
+DS-A,shifted,30,123,Balanced Engine CQR,245,57.49999999999999
+DS-A,shifted,30,456,Asymmetric CQR,17,5.263157894736842
+DS-A,shifted,30,456,Asymmetric CQR,25,54.54545454545454
+DS-A,shifted,30,456,Asymmetric CQR,26,57.99999999999999
+DS-A,shifted,30,456,Asymmetric CQR,31,82.92682926829268
+DS-A,shifted,30,456,Asymmetric CQR,34,58.333333333333336
+DS-A,shifted,30,456,Asymmetric CQR,39,62.16216216216216
+DS-A,shifted,30,456,Asymmetric CQR,46,95.77464788732394
+DS-A,shifted,30,456,Asymmetric CQR,70,48.484848484848484
+DS-A,shifted,30,456,Asymmetric CQR,85,39.6551724137931
+DS-A,shifted,30,456,Asymmetric CQR,105,23.52941176470588
+DS-A,shifted,30,456,Asymmetric CQR,109,91.52542372881356
+DS-A,shifted,30,456,Asymmetric CQR,112,85.91549295774648
+DS-A,shifted,30,456,Asymmetric CQR,113,90.9090909090909
+DS-A,shifted,30,456,Asymmetric CQR,115,38.095238095238095
+DS-A,shifted,30,456,Asymmetric CQR,118,82.25806451612904
+DS-A,shifted,30,456,Asymmetric CQR,119,85.29411764705883
+DS-A,shifted,30,456,Asymmetric CQR,120,46.15384615384615
+DS-A,shifted,30,456,Asymmetric CQR,126,91.04477611940298
+DS-A,shifted,30,456,Asymmetric CQR,133,98.1981981981982
+DS-A,shifted,30,456,Asymmetric CQR,138,84.21052631578947
+DS-A,shifted,30,456,Asymmetric CQR,140,89.28571428571429
+DS-A,shifted,30,456,Asymmetric CQR,156,20.0
+DS-A,shifted,30,456,Asymmetric CQR,159,92.5925925925926
+DS-A,shifted,30,456,Asymmetric CQR,160,85.29411764705883
+DS-A,shifted,30,456,Asymmetric CQR,163,65.51724137931035
+DS-A,shifted,30,456,Asymmetric CQR,168,92.10526315789474
+DS-A,shifted,30,456,Asymmetric CQR,181,27.77777777777778
+DS-A,shifted,30,456,Asymmetric CQR,184,56.52173913043478
+DS-A,shifted,30,456,Asymmetric CQR,191,96.55172413793103
+DS-A,shifted,30,456,Asymmetric CQR,194,50.0
+DS-A,shifted,30,456,Asymmetric CQR,200,65.3061224489796
+DS-A,shifted,30,456,Asymmetric CQR,201,53.52112676056338
+DS-A,shifted,30,456,Asymmetric CQR,202,89.1891891891892
+DS-A,shifted,30,456,Asymmetric CQR,217,93.93939393939394
+DS-A,shifted,30,456,Asymmetric CQR,234,84.21052631578947
+DS-A,shifted,30,456,Asymmetric CQR,237,92.10526315789474
+DS-A,shifted,30,456,Asymmetric CQR,240,17.391304347826086
+DS-A,shifted,30,456,Asymmetric CQR,245,60.0
+DS-A,shifted,30,456,Balanced Engine CQR,17,26.31578947368421
+DS-A,shifted,30,456,Balanced Engine CQR,25,90.9090909090909
+DS-A,shifted,30,456,Balanced Engine CQR,26,86.0
+DS-A,shifted,30,456,Balanced Engine CQR,31,95.1219512195122
+DS-A,shifted,30,456,Balanced Engine CQR,34,87.5
+DS-A,shifted,30,456,Balanced Engine CQR,39,78.37837837837837
+DS-A,shifted,30,456,Balanced Engine CQR,46,98.59154929577466
+DS-A,shifted,30,456,Balanced Engine CQR,70,69.6969696969697
+DS-A,shifted,30,456,Balanced Engine CQR,85,72.41379310344827
+DS-A,shifted,30,456,Balanced Engine CQR,105,61.76470588235294
+DS-A,shifted,30,456,Balanced Engine CQR,109,98.30508474576271
+DS-A,shifted,30,456,Balanced Engine CQR,112,98.59154929577466
+DS-A,shifted,30,456,Balanced Engine CQR,113,96.96969696969697
+DS-A,shifted,30,456,Balanced Engine CQR,115,57.14285714285714
+DS-A,shifted,30,456,Balanced Engine CQR,118,94.35483870967742
+DS-A,shifted,30,456,Balanced Engine CQR,119,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,120,69.23076923076923
+DS-A,shifted,30,456,Balanced Engine CQR,126,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,133,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,138,97.36842105263158
+DS-A,shifted,30,456,Balanced Engine CQR,140,98.21428571428571
+DS-A,shifted,30,456,Balanced Engine CQR,156,50.0
+DS-A,shifted,30,456,Balanced Engine CQR,159,96.29629629629629
+DS-A,shifted,30,456,Balanced Engine CQR,160,88.23529411764706
+DS-A,shifted,30,456,Balanced Engine CQR,163,91.37931034482759
+DS-A,shifted,30,456,Balanced Engine CQR,168,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,181,66.66666666666666
+DS-A,shifted,30,456,Balanced Engine CQR,184,73.91304347826086
+DS-A,shifted,30,456,Balanced Engine CQR,191,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,194,72.72727272727273
+DS-A,shifted,30,456,Balanced Engine CQR,200,79.59183673469387
+DS-A,shifted,30,456,Balanced Engine CQR,201,88.73239436619718
+DS-A,shifted,30,456,Balanced Engine CQR,202,97.2972972972973
+DS-A,shifted,30,456,Balanced Engine CQR,217,96.96969696969697
+DS-A,shifted,30,456,Balanced Engine CQR,234,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,237,100.0
+DS-A,shifted,30,456,Balanced Engine CQR,240,43.47826086956522
+DS-A,shifted,30,456,Balanced Engine CQR,245,75.0
+DS-A,shifted,30,789,Asymmetric CQR,17,5.263157894736842
+DS-A,shifted,30,789,Asymmetric CQR,25,45.45454545454545
+DS-A,shifted,30,789,Asymmetric CQR,26,66.0
+DS-A,shifted,30,789,Asymmetric CQR,31,60.97560975609756
+DS-A,shifted,30,789,Asymmetric CQR,34,75.0
+DS-A,shifted,30,789,Asymmetric CQR,39,54.054054054054056
+DS-A,shifted,30,789,Asymmetric CQR,46,98.59154929577466
+DS-A,shifted,30,789,Asymmetric CQR,70,90.9090909090909
+DS-A,shifted,30,789,Asymmetric CQR,85,53.44827586206896
+DS-A,shifted,30,789,Asymmetric CQR,105,38.23529411764706
+DS-A,shifted,30,789,Asymmetric CQR,109,89.83050847457628
+DS-A,shifted,30,789,Asymmetric CQR,112,78.87323943661971
+DS-A,shifted,30,789,Asymmetric CQR,113,84.84848484848484
+DS-A,shifted,30,789,Asymmetric CQR,115,4.761904761904762
+DS-A,shifted,30,789,Asymmetric CQR,118,84.67741935483872
+DS-A,shifted,30,789,Asymmetric CQR,119,100.0
+DS-A,shifted,30,789,Asymmetric CQR,120,57.692307692307686
+DS-A,shifted,30,789,Asymmetric CQR,126,94.02985074626866
+DS-A,shifted,30,789,Asymmetric CQR,133,100.0
+DS-A,shifted,30,789,Asymmetric CQR,138,78.94736842105263
+DS-A,shifted,30,789,Asymmetric CQR,140,89.28571428571429
+DS-A,shifted,30,789,Asymmetric CQR,156,0.0
+DS-A,shifted,30,789,Asymmetric CQR,159,83.33333333333334
+DS-A,shifted,30,789,Asymmetric CQR,160,79.41176470588235
+DS-A,shifted,30,789,Asymmetric CQR,163,81.03448275862068
+DS-A,shifted,30,789,Asymmetric CQR,168,89.47368421052632
+DS-A,shifted,30,789,Asymmetric CQR,181,77.77777777777779
+DS-A,shifted,30,789,Asymmetric CQR,184,56.52173913043478
+DS-A,shifted,30,789,Asymmetric CQR,191,98.27586206896551
+DS-A,shifted,30,789,Asymmetric CQR,194,63.63636363636363
+DS-A,shifted,30,789,Asymmetric CQR,200,61.224489795918366
+DS-A,shifted,30,789,Asymmetric CQR,201,71.83098591549296
+DS-A,shifted,30,789,Asymmetric CQR,202,78.37837837837837
+DS-A,shifted,30,789,Asymmetric CQR,217,90.9090909090909
+DS-A,shifted,30,789,Asymmetric CQR,234,78.94736842105263
+DS-A,shifted,30,789,Asymmetric CQR,237,89.47368421052632
+DS-A,shifted,30,789,Asymmetric CQR,240,21.73913043478261
+DS-A,shifted,30,789,Asymmetric CQR,245,75.0
+DS-A,shifted,30,789,Balanced Engine CQR,17,21.052631578947366
+DS-A,shifted,30,789,Balanced Engine CQR,25,95.45454545454545
+DS-A,shifted,30,789,Balanced Engine CQR,26,84.0
+DS-A,shifted,30,789,Balanced Engine CQR,31,95.1219512195122
+DS-A,shifted,30,789,Balanced Engine CQR,34,89.58333333333334
+DS-A,shifted,30,789,Balanced Engine CQR,39,78.37837837837837
+DS-A,shifted,30,789,Balanced Engine CQR,46,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,70,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,85,77.58620689655173
+DS-A,shifted,30,789,Balanced Engine CQR,105,67.64705882352942
+DS-A,shifted,30,789,Balanced Engine CQR,109,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,112,95.77464788732394
+DS-A,shifted,30,789,Balanced Engine CQR,113,93.93939393939394
+DS-A,shifted,30,789,Balanced Engine CQR,115,28.57142857142857
+DS-A,shifted,30,789,Balanced Engine CQR,118,91.93548387096774
+DS-A,shifted,30,789,Balanced Engine CQR,119,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,120,76.92307692307693
+DS-A,shifted,30,789,Balanced Engine CQR,126,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,133,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,138,97.36842105263158
+DS-A,shifted,30,789,Balanced Engine CQR,140,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,156,50.0
+DS-A,shifted,30,789,Balanced Engine CQR,159,92.5925925925926
+DS-A,shifted,30,789,Balanced Engine CQR,160,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,163,91.37931034482759
+DS-A,shifted,30,789,Balanced Engine CQR,168,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,181,88.88888888888889
+DS-A,shifted,30,789,Balanced Engine CQR,184,69.56521739130434
+DS-A,shifted,30,789,Balanced Engine CQR,191,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,194,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,200,79.59183673469387
+DS-A,shifted,30,789,Balanced Engine CQR,201,83.09859154929578
+DS-A,shifted,30,789,Balanced Engine CQR,202,89.1891891891892
+DS-A,shifted,30,789,Balanced Engine CQR,217,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,234,92.10526315789474
+DS-A,shifted,30,789,Balanced Engine CQR,237,100.0
+DS-A,shifted,30,789,Balanced Engine CQR,240,43.47826086956522
+DS-A,shifted,30,789,Balanced Engine CQR,245,90.0
+DS-A,shifted,30,1000,Asymmetric CQR,17,5.263157894736842
+DS-A,shifted,30,1000,Asymmetric CQR,25,36.36363636363637
+DS-A,shifted,30,1000,Asymmetric CQR,26,52.0
+DS-A,shifted,30,1000,Asymmetric CQR,31,87.8048780487805
+DS-A,shifted,30,1000,Asymmetric CQR,34,66.66666666666666
+DS-A,shifted,30,1000,Asymmetric CQR,39,45.94594594594595
+DS-A,shifted,30,1000,Asymmetric CQR,46,91.54929577464789
+DS-A,shifted,30,1000,Asymmetric CQR,70,45.45454545454545
+DS-A,shifted,30,1000,Asymmetric CQR,85,46.55172413793103
+DS-A,shifted,30,1000,Asymmetric CQR,105,20.588235294117645
+DS-A,shifted,30,1000,Asymmetric CQR,109,93.22033898305084
+DS-A,shifted,30,1000,Asymmetric CQR,112,77.46478873239437
+DS-A,shifted,30,1000,Asymmetric CQR,113,84.84848484848484
+DS-A,shifted,30,1000,Asymmetric CQR,115,23.809523809523807
+DS-A,shifted,30,1000,Asymmetric CQR,118,77.41935483870968
+DS-A,shifted,30,1000,Asymmetric CQR,119,91.17647058823529
+DS-A,shifted,30,1000,Asymmetric CQR,120,46.15384615384615
+DS-A,shifted,30,1000,Asymmetric CQR,126,89.55223880597015
+DS-A,shifted,30,1000,Asymmetric CQR,133,99.09909909909909
+DS-A,shifted,30,1000,Asymmetric CQR,138,73.68421052631578
+DS-A,shifted,30,1000,Asymmetric CQR,140,87.5
+DS-A,shifted,30,1000,Asymmetric CQR,156,15.0
+DS-A,shifted,30,1000,Asymmetric CQR,159,79.62962962962963
+DS-A,shifted,30,1000,Asymmetric CQR,160,82.35294117647058
+DS-A,shifted,30,1000,Asymmetric CQR,163,56.896551724137936
+DS-A,shifted,30,1000,Asymmetric CQR,168,78.94736842105263
+DS-A,shifted,30,1000,Asymmetric CQR,181,38.88888888888889
+DS-A,shifted,30,1000,Asymmetric CQR,184,52.17391304347826
+DS-A,shifted,30,1000,Asymmetric CQR,191,93.10344827586206
+DS-A,shifted,30,1000,Asymmetric CQR,194,31.818181818181817
+DS-A,shifted,30,1000,Asymmetric CQR,200,61.224489795918366
+DS-A,shifted,30,1000,Asymmetric CQR,201,56.33802816901409
+DS-A,shifted,30,1000,Asymmetric CQR,202,94.5945945945946
+DS-A,shifted,30,1000,Asymmetric CQR,217,90.9090909090909
+DS-A,shifted,30,1000,Asymmetric CQR,234,71.05263157894737
+DS-A,shifted,30,1000,Asymmetric CQR,237,97.36842105263158
+DS-A,shifted,30,1000,Asymmetric CQR,240,13.043478260869565
+DS-A,shifted,30,1000,Asymmetric CQR,245,45.0
+DS-A,shifted,30,1000,Balanced Engine CQR,17,26.31578947368421
+DS-A,shifted,30,1000,Balanced Engine CQR,25,90.9090909090909
+DS-A,shifted,30,1000,Balanced Engine CQR,26,82.0
+DS-A,shifted,30,1000,Balanced Engine CQR,31,97.5609756097561
+DS-A,shifted,30,1000,Balanced Engine CQR,34,85.41666666666666
+DS-A,shifted,30,1000,Balanced Engine CQR,39,81.08108108108108
+DS-A,shifted,30,1000,Balanced Engine CQR,46,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,70,78.78787878787878
+DS-A,shifted,30,1000,Balanced Engine CQR,85,67.24137931034483
+DS-A,shifted,30,1000,Balanced Engine CQR,105,61.76470588235294
+DS-A,shifted,30,1000,Balanced Engine CQR,109,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,112,94.36619718309859
+DS-A,shifted,30,1000,Balanced Engine CQR,113,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,115,33.33333333333333
+DS-A,shifted,30,1000,Balanced Engine CQR,118,83.06451612903226
+DS-A,shifted,30,1000,Balanced Engine CQR,119,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,120,73.07692307692307
+DS-A,shifted,30,1000,Balanced Engine CQR,126,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,133,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,138,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,140,96.42857142857143
+DS-A,shifted,30,1000,Balanced Engine CQR,156,40.0
+DS-A,shifted,30,1000,Balanced Engine CQR,159,90.74074074074075
+DS-A,shifted,30,1000,Balanced Engine CQR,160,91.17647058823529
+DS-A,shifted,30,1000,Balanced Engine CQR,163,84.48275862068965
+DS-A,shifted,30,1000,Balanced Engine CQR,168,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,181,66.66666666666666
+DS-A,shifted,30,1000,Balanced Engine CQR,184,62.31884057971014
+DS-A,shifted,30,1000,Balanced Engine CQR,191,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,194,68.18181818181817
+DS-A,shifted,30,1000,Balanced Engine CQR,200,75.51020408163265
+DS-A,shifted,30,1000,Balanced Engine CQR,201,81.69014084507043
+DS-A,shifted,30,1000,Balanced Engine CQR,202,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,217,96.96969696969697
+DS-A,shifted,30,1000,Balanced Engine CQR,234,89.47368421052632
+DS-A,shifted,30,1000,Balanced Engine CQR,237,100.0
+DS-A,shifted,30,1000,Balanced Engine CQR,240,43.47826086956522
+DS-A,shifted,30,1000,Balanced Engine CQR,245,72.5
+DS-A,shifted,60,42,Asymmetric CQR,17,10.526315789473683
+DS-A,shifted,60,42,Asymmetric CQR,25,31.818181818181817
+DS-A,shifted,60,42,Asymmetric CQR,26,74.0
+DS-A,shifted,60,42,Asymmetric CQR,31,73.17073170731707
+DS-A,shifted,60,42,Asymmetric CQR,34,64.58333333333334
+DS-A,shifted,60,42,Asymmetric CQR,39,78.37837837837837
+DS-A,shifted,60,42,Asymmetric CQR,46,97.1830985915493
+DS-A,shifted,60,42,Asymmetric CQR,70,60.60606060606061
+DS-A,shifted,60,42,Asymmetric CQR,85,43.103448275862064
+DS-A,shifted,60,42,Asymmetric CQR,105,52.94117647058824
+DS-A,shifted,60,42,Asymmetric CQR,109,100.0
+DS-A,shifted,60,42,Asymmetric CQR,112,77.46478873239437
+DS-A,shifted,60,42,Asymmetric CQR,113,90.9090909090909
+DS-A,shifted,60,42,Asymmetric CQR,115,0.0
+DS-A,shifted,60,42,Asymmetric CQR,118,95.96774193548387
+DS-A,shifted,60,42,Asymmetric CQR,119,94.11764705882352
+DS-A,shifted,60,42,Asymmetric CQR,120,65.38461538461539
+DS-A,shifted,60,42,Asymmetric CQR,126,98.50746268656717
+DS-A,shifted,60,42,Asymmetric CQR,133,99.09909909909909
+DS-A,shifted,60,42,Asymmetric CQR,138,92.10526315789474
+DS-A,shifted,60,42,Asymmetric CQR,140,100.0
+DS-A,shifted,60,42,Asymmetric CQR,156,15.0
+DS-A,shifted,60,42,Asymmetric CQR,159,88.88888888888889
+DS-A,shifted,60,42,Asymmetric CQR,160,50.0
+DS-A,shifted,60,42,Asymmetric CQR,163,62.06896551724138
+DS-A,shifted,60,42,Asymmetric CQR,168,94.73684210526315
+DS-A,shifted,60,42,Asymmetric CQR,181,66.66666666666666
+DS-A,shifted,60,42,Asymmetric CQR,184,57.971014492753625
+DS-A,shifted,60,42,Asymmetric CQR,191,91.37931034482759
+DS-A,shifted,60,42,Asymmetric CQR,194,90.9090909090909
+DS-A,shifted,60,42,Asymmetric CQR,200,83.6734693877551
+DS-A,shifted,60,42,Asymmetric CQR,201,63.38028169014085
+DS-A,shifted,60,42,Asymmetric CQR,202,86.48648648648648
+DS-A,shifted,60,42,Asymmetric CQR,217,93.93939393939394
+DS-A,shifted,60,42,Asymmetric CQR,234,84.21052631578947
+DS-A,shifted,60,42,Asymmetric CQR,237,92.10526315789474
+DS-A,shifted,60,42,Asymmetric CQR,240,26.08695652173913
+DS-A,shifted,60,42,Asymmetric CQR,245,62.5
+DS-A,shifted,60,42,Balanced Engine CQR,17,42.10526315789473
+DS-A,shifted,60,42,Balanced Engine CQR,25,81.81818181818183
+DS-A,shifted,60,42,Balanced Engine CQR,26,84.0
+DS-A,shifted,60,42,Balanced Engine CQR,31,95.1219512195122
+DS-A,shifted,60,42,Balanced Engine CQR,34,89.58333333333334
+DS-A,shifted,60,42,Balanced Engine CQR,39,91.8918918918919
+DS-A,shifted,60,42,Balanced Engine CQR,46,98.59154929577466
+DS-A,shifted,60,42,Balanced Engine CQR,70,75.75757575757575
+DS-A,shifted,60,42,Balanced Engine CQR,85,77.58620689655173
+DS-A,shifted,60,42,Balanced Engine CQR,105,64.70588235294117
+DS-A,shifted,60,42,Balanced Engine CQR,109,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,112,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,113,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,115,42.857142857142854
+DS-A,shifted,60,42,Balanced Engine CQR,118,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,119,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,120,88.46153846153845
+DS-A,shifted,60,42,Balanced Engine CQR,126,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,133,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,138,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,140,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,156,55.00000000000001
+DS-A,shifted,60,42,Balanced Engine CQR,159,88.88888888888889
+DS-A,shifted,60,42,Balanced Engine CQR,160,67.64705882352942
+DS-A,shifted,60,42,Balanced Engine CQR,163,87.93103448275862
+DS-A,shifted,60,42,Balanced Engine CQR,168,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,181,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,184,72.46376811594203
+DS-A,shifted,60,42,Balanced Engine CQR,191,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,194,95.45454545454545
+DS-A,shifted,60,42,Balanced Engine CQR,200,95.91836734693877
+DS-A,shifted,60,42,Balanced Engine CQR,201,88.73239436619718
+DS-A,shifted,60,42,Balanced Engine CQR,202,94.5945945945946
+DS-A,shifted,60,42,Balanced Engine CQR,217,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,234,100.0
+DS-A,shifted,60,42,Balanced Engine CQR,237,94.73684210526315
+DS-A,shifted,60,42,Balanced Engine CQR,240,60.86956521739131
+DS-A,shifted,60,42,Balanced Engine CQR,245,92.5
+DS-A,shifted,60,123,Asymmetric CQR,17,21.052631578947366
+DS-A,shifted,60,123,Asymmetric CQR,25,86.36363636363636
+DS-A,shifted,60,123,Asymmetric CQR,26,30.0
+DS-A,shifted,60,123,Asymmetric CQR,31,92.6829268292683
+DS-A,shifted,60,123,Asymmetric CQR,34,64.58333333333334
+DS-A,shifted,60,123,Asymmetric CQR,39,62.16216216216216
+DS-A,shifted,60,123,Asymmetric CQR,46,94.36619718309859
+DS-A,shifted,60,123,Asymmetric CQR,70,81.81818181818183
+DS-A,shifted,60,123,Asymmetric CQR,85,50.0
+DS-A,shifted,60,123,Asymmetric CQR,105,50.0
+DS-A,shifted,60,123,Asymmetric CQR,109,100.0
+DS-A,shifted,60,123,Asymmetric CQR,112,80.28169014084507
+DS-A,shifted,60,123,Asymmetric CQR,113,75.75757575757575
+DS-A,shifted,60,123,Asymmetric CQR,115,23.809523809523807
+DS-A,shifted,60,123,Asymmetric CQR,118,83.06451612903226
+DS-A,shifted,60,123,Asymmetric CQR,119,94.11764705882352
+DS-A,shifted,60,123,Asymmetric CQR,120,46.15384615384615
+DS-A,shifted,60,123,Asymmetric CQR,126,94.02985074626866
+DS-A,shifted,60,123,Asymmetric CQR,133,100.0
+DS-A,shifted,60,123,Asymmetric CQR,138,100.0
+DS-A,shifted,60,123,Asymmetric CQR,140,82.14285714285714
+DS-A,shifted,60,123,Asymmetric CQR,156,20.0
+DS-A,shifted,60,123,Asymmetric CQR,159,88.88888888888889
+DS-A,shifted,60,123,Asymmetric CQR,160,88.23529411764706
+DS-A,shifted,60,123,Asymmetric CQR,163,56.896551724137936
+DS-A,shifted,60,123,Asymmetric CQR,168,100.0
+DS-A,shifted,60,123,Asymmetric CQR,181,61.111111111111114
+DS-A,shifted,60,123,Asymmetric CQR,184,68.11594202898551
+DS-A,shifted,60,123,Asymmetric CQR,191,89.65517241379311
+DS-A,shifted,60,123,Asymmetric CQR,194,54.54545454545454
+DS-A,shifted,60,123,Asymmetric CQR,200,83.6734693877551
+DS-A,shifted,60,123,Asymmetric CQR,201,47.88732394366197
+DS-A,shifted,60,123,Asymmetric CQR,202,86.48648648648648
+DS-A,shifted,60,123,Asymmetric CQR,217,66.66666666666666
+DS-A,shifted,60,123,Asymmetric CQR,234,60.526315789473685
+DS-A,shifted,60,123,Asymmetric CQR,237,92.10526315789474
+DS-A,shifted,60,123,Asymmetric CQR,240,39.130434782608695
+DS-A,shifted,60,123,Asymmetric CQR,245,55.00000000000001
+DS-A,shifted,60,123,Balanced Engine CQR,17,31.57894736842105
+DS-A,shifted,60,123,Balanced Engine CQR,25,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,26,80.0
+DS-A,shifted,60,123,Balanced Engine CQR,31,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,34,79.16666666666666
+DS-A,shifted,60,123,Balanced Engine CQR,39,70.27027027027027
+DS-A,shifted,60,123,Balanced Engine CQR,46,98.59154929577466
+DS-A,shifted,60,123,Balanced Engine CQR,70,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,85,93.10344827586206
+DS-A,shifted,60,123,Balanced Engine CQR,105,61.76470588235294
+DS-A,shifted,60,123,Balanced Engine CQR,109,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,112,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,113,84.84848484848484
+DS-A,shifted,60,123,Balanced Engine CQR,115,38.095238095238095
+DS-A,shifted,60,123,Balanced Engine CQR,118,97.58064516129032
+DS-A,shifted,60,123,Balanced Engine CQR,119,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,120,57.692307692307686
+DS-A,shifted,60,123,Balanced Engine CQR,126,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,133,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,138,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,140,92.85714285714286
+DS-A,shifted,60,123,Balanced Engine CQR,156,40.0
+DS-A,shifted,60,123,Balanced Engine CQR,159,94.44444444444444
+DS-A,shifted,60,123,Balanced Engine CQR,160,97.05882352941177
+DS-A,shifted,60,123,Balanced Engine CQR,163,93.10344827586206
+DS-A,shifted,60,123,Balanced Engine CQR,168,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,181,83.33333333333334
+DS-A,shifted,60,123,Balanced Engine CQR,184,91.30434782608695
+DS-A,shifted,60,123,Balanced Engine CQR,191,96.55172413793103
+DS-A,shifted,60,123,Balanced Engine CQR,194,72.72727272727273
+DS-A,shifted,60,123,Balanced Engine CQR,200,93.87755102040816
+DS-A,shifted,60,123,Balanced Engine CQR,201,84.50704225352112
+DS-A,shifted,60,123,Balanced Engine CQR,202,89.1891891891892
+DS-A,shifted,60,123,Balanced Engine CQR,217,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,234,81.57894736842105
+DS-A,shifted,60,123,Balanced Engine CQR,237,100.0
+DS-A,shifted,60,123,Balanced Engine CQR,240,52.17391304347826
+DS-A,shifted,60,123,Balanced Engine CQR,245,60.0
+DS-A,shifted,60,456,Asymmetric CQR,17,15.789473684210526
+DS-A,shifted,60,456,Asymmetric CQR,25,50.0
+DS-A,shifted,60,456,Asymmetric CQR,26,78.0
+DS-A,shifted,60,456,Asymmetric CQR,31,90.2439024390244
+DS-A,shifted,60,456,Asymmetric CQR,34,54.166666666666664
+DS-A,shifted,60,456,Asymmetric CQR,39,56.75675675675676
+DS-A,shifted,60,456,Asymmetric CQR,46,87.32394366197182
+DS-A,shifted,60,456,Asymmetric CQR,70,51.515151515151516
+DS-A,shifted,60,456,Asymmetric CQR,85,53.44827586206896
+DS-A,shifted,60,456,Asymmetric CQR,105,23.52941176470588
+DS-A,shifted,60,456,Asymmetric CQR,109,94.91525423728814
+DS-A,shifted,60,456,Asymmetric CQR,112,77.46478873239437
+DS-A,shifted,60,456,Asymmetric CQR,113,84.84848484848484
+DS-A,shifted,60,456,Asymmetric CQR,115,23.809523809523807
+DS-A,shifted,60,456,Asymmetric CQR,118,81.45161290322581
+DS-A,shifted,60,456,Asymmetric CQR,119,91.17647058823529
+DS-A,shifted,60,456,Asymmetric CQR,120,57.692307692307686
+DS-A,shifted,60,456,Asymmetric CQR,126,100.0
+DS-A,shifted,60,456,Asymmetric CQR,133,90.09009009009009
+DS-A,shifted,60,456,Asymmetric CQR,138,68.42105263157895
+DS-A,shifted,60,456,Asymmetric CQR,140,91.07142857142857
+DS-A,shifted,60,456,Asymmetric CQR,156,0.0
+DS-A,shifted,60,456,Asymmetric CQR,159,90.74074074074075
+DS-A,shifted,60,456,Asymmetric CQR,160,82.35294117647058
+DS-A,shifted,60,456,Asymmetric CQR,163,82.75862068965517
+DS-A,shifted,60,456,Asymmetric CQR,168,68.42105263157895
+DS-A,shifted,60,456,Asymmetric CQR,181,44.44444444444444
+DS-A,shifted,60,456,Asymmetric CQR,184,59.42028985507246
+DS-A,shifted,60,456,Asymmetric CQR,191,98.27586206896551
+DS-A,shifted,60,456,Asymmetric CQR,194,27.27272727272727
+DS-A,shifted,60,456,Asymmetric CQR,200,73.46938775510205
+DS-A,shifted,60,456,Asymmetric CQR,201,71.83098591549296
+DS-A,shifted,60,456,Asymmetric CQR,202,89.1891891891892
+DS-A,shifted,60,456,Asymmetric CQR,217,87.87878787878788
+DS-A,shifted,60,456,Asymmetric CQR,234,97.36842105263158
+DS-A,shifted,60,456,Asymmetric CQR,237,81.57894736842105
+DS-A,shifted,60,456,Asymmetric CQR,240,4.3478260869565215
+DS-A,shifted,60,456,Asymmetric CQR,245,52.5
+DS-A,shifted,60,456,Balanced Engine CQR,17,57.89473684210527
+DS-A,shifted,60,456,Balanced Engine CQR,25,95.45454545454545
+DS-A,shifted,60,456,Balanced Engine CQR,26,90.0
+DS-A,shifted,60,456,Balanced Engine CQR,31,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,34,79.16666666666666
+DS-A,shifted,60,456,Balanced Engine CQR,39,83.78378378378379
+DS-A,shifted,60,456,Balanced Engine CQR,46,95.77464788732394
+DS-A,shifted,60,456,Balanced Engine CQR,70,90.9090909090909
+DS-A,shifted,60,456,Balanced Engine CQR,85,77.58620689655173
+DS-A,shifted,60,456,Balanced Engine CQR,105,67.64705882352942
+DS-A,shifted,60,456,Balanced Engine CQR,109,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,112,90.14084507042254
+DS-A,shifted,60,456,Balanced Engine CQR,113,90.9090909090909
+DS-A,shifted,60,456,Balanced Engine CQR,115,61.904761904761905
+DS-A,shifted,60,456,Balanced Engine CQR,118,98.38709677419355
+DS-A,shifted,60,456,Balanced Engine CQR,119,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,120,76.92307692307693
+DS-A,shifted,60,456,Balanced Engine CQR,126,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,133,93.69369369369369
+DS-A,shifted,60,456,Balanced Engine CQR,138,81.57894736842105
+DS-A,shifted,60,456,Balanced Engine CQR,140,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,156,55.00000000000001
+DS-A,shifted,60,456,Balanced Engine CQR,159,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,160,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,163,96.55172413793103
+DS-A,shifted,60,456,Balanced Engine CQR,168,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,181,83.33333333333334
+DS-A,shifted,60,456,Balanced Engine CQR,184,65.21739130434783
+DS-A,shifted,60,456,Balanced Engine CQR,191,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,194,77.27272727272727
+DS-A,shifted,60,456,Balanced Engine CQR,200,91.83673469387756
+DS-A,shifted,60,456,Balanced Engine CQR,201,90.14084507042254
+DS-A,shifted,60,456,Balanced Engine CQR,202,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,217,96.96969696969697
+DS-A,shifted,60,456,Balanced Engine CQR,234,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,237,100.0
+DS-A,shifted,60,456,Balanced Engine CQR,240,39.130434782608695
+DS-A,shifted,60,456,Balanced Engine CQR,245,87.5
+DS-A,shifted,60,789,Asymmetric CQR,17,0.0
+DS-A,shifted,60,789,Asymmetric CQR,25,9.090909090909092
+DS-A,shifted,60,789,Asymmetric CQR,26,82.0
+DS-A,shifted,60,789,Asymmetric CQR,31,78.04878048780488
+DS-A,shifted,60,789,Asymmetric CQR,34,66.66666666666666
+DS-A,shifted,60,789,Asymmetric CQR,39,40.54054054054054
+DS-A,shifted,60,789,Asymmetric CQR,46,98.59154929577466
+DS-A,shifted,60,789,Asymmetric CQR,70,60.60606060606061
+DS-A,shifted,60,789,Asymmetric CQR,85,74.13793103448276
+DS-A,shifted,60,789,Asymmetric CQR,105,41.17647058823529
+DS-A,shifted,60,789,Asymmetric CQR,109,98.30508474576271
+DS-A,shifted,60,789,Asymmetric CQR,112,83.09859154929578
+DS-A,shifted,60,789,Asymmetric CQR,113,57.57575757575758
+DS-A,shifted,60,789,Asymmetric CQR,115,57.14285714285714
+DS-A,shifted,60,789,Asymmetric CQR,118,78.2258064516129
+DS-A,shifted,60,789,Asymmetric CQR,119,79.41176470588235
+DS-A,shifted,60,789,Asymmetric CQR,120,61.53846153846154
+DS-A,shifted,60,789,Asymmetric CQR,126,98.50746268656717
+DS-A,shifted,60,789,Asymmetric CQR,133,86.48648648648648
+DS-A,shifted,60,789,Asymmetric CQR,138,78.94736842105263
+DS-A,shifted,60,789,Asymmetric CQR,140,78.57142857142857
+DS-A,shifted,60,789,Asymmetric CQR,156,10.0
+DS-A,shifted,60,789,Asymmetric CQR,159,77.77777777777779
+DS-A,shifted,60,789,Asymmetric CQR,160,97.05882352941177
+DS-A,shifted,60,789,Asymmetric CQR,163,77.58620689655173
+DS-A,shifted,60,789,Asymmetric CQR,168,68.42105263157895
+DS-A,shifted,60,789,Asymmetric CQR,181,55.55555555555556
+DS-A,shifted,60,789,Asymmetric CQR,184,47.82608695652174
+DS-A,shifted,60,789,Asymmetric CQR,191,98.27586206896551
+DS-A,shifted,60,789,Asymmetric CQR,194,45.45454545454545
+DS-A,shifted,60,789,Asymmetric CQR,200,71.42857142857143
+DS-A,shifted,60,789,Asymmetric CQR,201,64.7887323943662
+DS-A,shifted,60,789,Asymmetric CQR,202,89.1891891891892
+DS-A,shifted,60,789,Asymmetric CQR,217,90.9090909090909
+DS-A,shifted,60,789,Asymmetric CQR,234,84.21052631578947
+DS-A,shifted,60,789,Asymmetric CQR,237,94.73684210526315
+DS-A,shifted,60,789,Asymmetric CQR,240,4.3478260869565215
+DS-A,shifted,60,789,Asymmetric CQR,245,70.0
+DS-A,shifted,60,789,Balanced Engine CQR,17,36.84210526315789
+DS-A,shifted,60,789,Balanced Engine CQR,25,63.63636363636363
+DS-A,shifted,60,789,Balanced Engine CQR,26,84.0
+DS-A,shifted,60,789,Balanced Engine CQR,31,87.8048780487805
+DS-A,shifted,60,789,Balanced Engine CQR,34,68.75
+DS-A,shifted,60,789,Balanced Engine CQR,39,83.78378378378379
+DS-A,shifted,60,789,Balanced Engine CQR,46,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,70,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,85,75.86206896551724
+DS-A,shifted,60,789,Balanced Engine CQR,105,85.29411764705883
+DS-A,shifted,60,789,Balanced Engine CQR,109,98.30508474576271
+DS-A,shifted,60,789,Balanced Engine CQR,112,87.32394366197182
+DS-A,shifted,60,789,Balanced Engine CQR,113,72.72727272727273
+DS-A,shifted,60,789,Balanced Engine CQR,115,90.47619047619048
+DS-A,shifted,60,789,Balanced Engine CQR,118,79.83870967741935
+DS-A,shifted,60,789,Balanced Engine CQR,119,88.23529411764706
+DS-A,shifted,60,789,Balanced Engine CQR,120,96.15384615384616
+DS-A,shifted,60,789,Balanced Engine CQR,126,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,133,88.28828828828829
+DS-A,shifted,60,789,Balanced Engine CQR,138,89.47368421052632
+DS-A,shifted,60,789,Balanced Engine CQR,140,82.14285714285714
+DS-A,shifted,60,789,Balanced Engine CQR,156,60.0
+DS-A,shifted,60,789,Balanced Engine CQR,159,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,160,97.05882352941177
+DS-A,shifted,60,789,Balanced Engine CQR,163,81.03448275862068
+DS-A,shifted,60,789,Balanced Engine CQR,168,84.21052631578947
+DS-A,shifted,60,789,Balanced Engine CQR,181,83.33333333333334
+DS-A,shifted,60,789,Balanced Engine CQR,184,50.72463768115942
+DS-A,shifted,60,789,Balanced Engine CQR,191,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,194,77.27272727272727
+DS-A,shifted,60,789,Balanced Engine CQR,200,89.79591836734694
+DS-A,shifted,60,789,Balanced Engine CQR,201,66.19718309859155
+DS-A,shifted,60,789,Balanced Engine CQR,202,94.5945945945946
+DS-A,shifted,60,789,Balanced Engine CQR,217,93.93939393939394
+DS-A,shifted,60,789,Balanced Engine CQR,234,84.21052631578947
+DS-A,shifted,60,789,Balanced Engine CQR,237,100.0
+DS-A,shifted,60,789,Balanced Engine CQR,240,56.52173913043478
+DS-A,shifted,60,789,Balanced Engine CQR,245,90.0
+DS-A,shifted,60,1000,Asymmetric CQR,17,26.31578947368421
+DS-A,shifted,60,1000,Asymmetric CQR,25,50.0
+DS-A,shifted,60,1000,Asymmetric CQR,26,52.0
+DS-A,shifted,60,1000,Asymmetric CQR,31,90.2439024390244
+DS-A,shifted,60,1000,Asymmetric CQR,34,60.416666666666664
+DS-A,shifted,60,1000,Asymmetric CQR,39,78.37837837837837
+DS-A,shifted,60,1000,Asymmetric CQR,46,98.59154929577466
+DS-A,shifted,60,1000,Asymmetric CQR,70,84.84848484848484
+DS-A,shifted,60,1000,Asymmetric CQR,85,67.24137931034483
+DS-A,shifted,60,1000,Asymmetric CQR,105,47.05882352941176
+DS-A,shifted,60,1000,Asymmetric CQR,109,91.52542372881356
+DS-A,shifted,60,1000,Asymmetric CQR,112,84.50704225352112
+DS-A,shifted,60,1000,Asymmetric CQR,113,81.81818181818183
+DS-A,shifted,60,1000,Asymmetric CQR,115,38.095238095238095
+DS-A,shifted,60,1000,Asymmetric CQR,118,82.25806451612904
+DS-A,shifted,60,1000,Asymmetric CQR,119,88.23529411764706
+DS-A,shifted,60,1000,Asymmetric CQR,120,69.23076923076923
+DS-A,shifted,60,1000,Asymmetric CQR,126,100.0
+DS-A,shifted,60,1000,Asymmetric CQR,133,94.5945945945946
+DS-A,shifted,60,1000,Asymmetric CQR,138,68.42105263157895
+DS-A,shifted,60,1000,Asymmetric CQR,140,76.78571428571429
+DS-A,shifted,60,1000,Asymmetric CQR,156,15.0
+DS-A,shifted,60,1000,Asymmetric CQR,159,92.5925925925926
+DS-A,shifted,60,1000,Asymmetric CQR,160,88.23529411764706
+DS-A,shifted,60,1000,Asymmetric CQR,163,70.6896551724138
+DS-A,shifted,60,1000,Asymmetric CQR,168,81.57894736842105
+DS-A,shifted,60,1000,Asymmetric CQR,181,61.111111111111114
+DS-A,shifted,60,1000,Asymmetric CQR,184,36.231884057971016
+DS-A,shifted,60,1000,Asymmetric CQR,191,91.37931034482759
+DS-A,shifted,60,1000,Asymmetric CQR,194,54.54545454545454
+DS-A,shifted,60,1000,Asymmetric CQR,200,65.3061224489796
+DS-A,shifted,60,1000,Asymmetric CQR,201,56.33802816901409
+DS-A,shifted,60,1000,Asymmetric CQR,202,94.5945945945946
+DS-A,shifted,60,1000,Asymmetric CQR,217,87.87878787878788
+DS-A,shifted,60,1000,Asymmetric CQR,234,71.05263157894737
+DS-A,shifted,60,1000,Asymmetric CQR,237,92.10526315789474
+DS-A,shifted,60,1000,Asymmetric CQR,240,17.391304347826086
+DS-A,shifted,60,1000,Asymmetric CQR,245,57.49999999999999
+DS-A,shifted,60,1000,Balanced Engine CQR,17,47.368421052631575
+DS-A,shifted,60,1000,Balanced Engine CQR,25,72.72727272727273
+DS-A,shifted,60,1000,Balanced Engine CQR,26,92.0
+DS-A,shifted,60,1000,Balanced Engine CQR,31,97.5609756097561
+DS-A,shifted,60,1000,Balanced Engine CQR,34,79.16666666666666
+DS-A,shifted,60,1000,Balanced Engine CQR,39,83.78378378378379
+DS-A,shifted,60,1000,Balanced Engine CQR,46,100.0
+DS-A,shifted,60,1000,Balanced Engine CQR,70,90.9090909090909
+DS-A,shifted,60,1000,Balanced Engine CQR,85,81.03448275862068
+DS-A,shifted,60,1000,Balanced Engine CQR,105,64.70588235294117
+DS-A,shifted,60,1000,Balanced Engine CQR,109,94.91525423728814
+DS-A,shifted,60,1000,Balanced Engine CQR,112,97.1830985915493
+DS-A,shifted,60,1000,Balanced Engine CQR,113,96.96969696969697
+DS-A,shifted,60,1000,Balanced Engine CQR,115,66.66666666666666
+DS-A,shifted,60,1000,Balanced Engine CQR,118,88.70967741935483
+DS-A,shifted,60,1000,Balanced Engine CQR,119,100.0
+DS-A,shifted,60,1000,Balanced Engine CQR,120,88.46153846153845
+DS-A,shifted,60,1000,Balanced Engine CQR,126,100.0
+DS-A,shifted,60,1000,Balanced Engine CQR,133,96.3963963963964
+DS-A,shifted,60,1000,Balanced Engine CQR,138,94.73684210526315
+DS-A,shifted,60,1000,Balanced Engine CQR,140,94.64285714285714
+DS-A,shifted,60,1000,Balanced Engine CQR,156,40.0
+DS-A,shifted,60,1000,Balanced Engine CQR,159,94.44444444444444
+DS-A,shifted,60,1000,Balanced Engine CQR,160,88.23529411764706
+DS-A,shifted,60,1000,Balanced Engine CQR,163,93.10344827586206
+DS-A,shifted,60,1000,Balanced Engine CQR,168,89.47368421052632
+DS-A,shifted,60,1000,Balanced Engine CQR,181,66.66666666666666
+DS-A,shifted,60,1000,Balanced Engine CQR,184,52.17391304347826
+DS-A,shifted,60,1000,Balanced Engine CQR,191,98.27586206896551
+DS-A,shifted,60,1000,Balanced Engine CQR,194,68.18181818181817
+DS-A,shifted,60,1000,Balanced Engine CQR,200,77.55102040816327
+DS-A,shifted,60,1000,Balanced Engine CQR,201,92.95774647887323
+DS-A,shifted,60,1000,Balanced Engine CQR,202,100.0
+DS-A,shifted,60,1000,Balanced Engine CQR,217,100.0
+DS-A,shifted,60,1000,Balanced Engine CQR,234,92.10526315789474
+DS-A,shifted,60,1000,Balanced Engine CQR,237,97.36842105263158
+DS-A,shifted,60,1000,Balanced Engine CQR,240,78.26086956521739
+DS-A,shifted,60,1000,Balanced Engine CQR,245,67.5
+DS-A,unshifted,30,42,Asymmetric CQR,17,6.8493150684931505
+DS-A,unshifted,30,42,Asymmetric CQR,25,28.985507246376812
+DS-A,unshifted,30,42,Asymmetric CQR,26,68.08510638297872
+DS-A,unshifted,30,42,Asymmetric CQR,31,79.75460122699386
+DS-A,unshifted,30,42,Asymmetric CQR,34,66.27218934911244
+DS-A,unshifted,30,42,Asymmetric CQR,39,39.62264150943396
+DS-A,unshifted,30,42,Asymmetric CQR,46,96.33507853403141
+DS-A,unshifted,30,42,Asymmetric CQR,70,64.51612903225806
+DS-A,unshifted,30,42,Asymmetric CQR,85,62.5
+DS-A,unshifted,30,42,Asymmetric CQR,105,32.467532467532465
+DS-A,unshifted,30,42,Asymmetric CQR,109,98.55072463768117
+DS-A,unshifted,30,42,Asymmetric CQR,112,83.33333333333334
+DS-A,unshifted,30,42,Asymmetric CQR,113,89.13043478260869
+DS-A,unshifted,30,42,Asymmetric CQR,115,15.686274509803921
+DS-A,unshifted,30,42,Asymmetric CQR,118,76.11111111111111
+DS-A,unshifted,30,42,Asymmetric CQR,119,96.80851063829788
+DS-A,unshifted,30,42,Asymmetric CQR,120,46.73913043478261
+DS-A,unshifted,30,42,Asymmetric CQR,126,89.77272727272727
+DS-A,unshifted,30,42,Asymmetric CQR,133,97.17868338557993
+DS-A,unshifted,30,42,Asymmetric CQR,138,91.35802469135803
+DS-A,unshifted,30,42,Asymmetric CQR,140,81.9672131147541
+DS-A,unshifted,30,42,Asymmetric CQR,156,8.333333333333332
+DS-A,unshifted,30,42,Asymmetric CQR,159,61.142857142857146
+DS-A,unshifted,30,42,Asymmetric CQR,160,68.08510638297872
+DS-A,unshifted,30,42,Asymmetric CQR,163,60.11904761904761
+DS-A,unshifted,30,42,Asymmetric CQR,168,88.88888888888889
+DS-A,unshifted,30,42,Asymmetric CQR,181,19.298245614035086
+DS-A,unshifted,30,42,Asymmetric CQR,184,56.97211155378486
+DS-A,unshifted,30,42,Asymmetric CQR,191,97.22222222222221
+DS-A,unshifted,30,42,Asymmetric CQR,194,28.125
+DS-A,unshifted,30,42,Asymmetric CQR,200,70.08547008547008
+DS-A,unshifted,30,42,Asymmetric CQR,201,62.096774193548384
+DS-A,unshifted,30,42,Asymmetric CQR,202,75.17241379310344
+DS-A,unshifted,30,42,Asymmetric CQR,217,92.5925925925926
+DS-A,unshifted,30,42,Asymmetric CQR,234,78.18181818181819
+DS-A,unshifted,30,42,Asymmetric CQR,237,97.3913043478261
+DS-A,unshifted,30,42,Asymmetric CQR,240,14.925373134328357
+DS-A,unshifted,30,42,Asymmetric CQR,245,57.54716981132076
+DS-A,unshifted,30,42,Balanced Engine CQR,17,23.28767123287671
+DS-A,unshifted,30,42,Balanced Engine CQR,25,66.66666666666666
+DS-A,unshifted,30,42,Balanced Engine CQR,26,89.36170212765957
+DS-A,unshifted,30,42,Balanced Engine CQR,31,96.93251533742331
+DS-A,unshifted,30,42,Balanced Engine CQR,34,89.3491124260355
+DS-A,unshifted,30,42,Balanced Engine CQR,39,50.943396226415096
+DS-A,unshifted,30,42,Balanced Engine CQR,46,100.0
+DS-A,unshifted,30,42,Balanced Engine CQR,70,86.02150537634408
+DS-A,unshifted,30,42,Balanced Engine CQR,85,80.625
+DS-A,unshifted,30,42,Balanced Engine CQR,105,53.246753246753244
+DS-A,unshifted,30,42,Balanced Engine CQR,109,100.0
+DS-A,unshifted,30,42,Balanced Engine CQR,112,97.14285714285714
+DS-A,unshifted,30,42,Balanced Engine CQR,113,98.91304347826086
+DS-A,unshifted,30,42,Balanced Engine CQR,115,31.372549019607842
+DS-A,unshifted,30,42,Balanced Engine CQR,118,89.44444444444444
+DS-A,unshifted,30,42,Balanced Engine CQR,119,100.0
+DS-A,unshifted,30,42,Balanced Engine CQR,120,66.30434782608695
+DS-A,unshifted,30,42,Balanced Engine CQR,126,98.86363636363636
+DS-A,unshifted,30,42,Balanced Engine CQR,133,100.0
+DS-A,unshifted,30,42,Balanced Engine CQR,138,98.76543209876543
+DS-A,unshifted,30,42,Balanced Engine CQR,140,98.90710382513662
+DS-A,unshifted,30,42,Balanced Engine CQR,156,28.333333333333332
+DS-A,unshifted,30,42,Balanced Engine CQR,159,74.28571428571429
+DS-A,unshifted,30,42,Balanced Engine CQR,160,84.04255319148936
+DS-A,unshifted,30,42,Balanced Engine CQR,163,90.47619047619048
+DS-A,unshifted,30,42,Balanced Engine CQR,168,96.96969696969697
+DS-A,unshifted,30,42,Balanced Engine CQR,181,59.64912280701754
+DS-A,unshifted,30,42,Balanced Engine CQR,184,67.72908366533864
+DS-A,unshifted,30,42,Balanced Engine CQR,191,100.0
+DS-A,unshifted,30,42,Balanced Engine CQR,194,60.9375
+DS-A,unshifted,30,42,Balanced Engine CQR,200,77.77777777777779
+DS-A,unshifted,30,42,Balanced Engine CQR,201,85.08064516129032
+DS-A,unshifted,30,42,Balanced Engine CQR,202,82.75862068965517
+DS-A,unshifted,30,42,Balanced Engine CQR,217,95.37037037037037
+DS-A,unshifted,30,42,Balanced Engine CQR,234,94.54545454545455
+DS-A,unshifted,30,42,Balanced Engine CQR,237,99.1304347826087
+DS-A,unshifted,30,42,Balanced Engine CQR,240,35.82089552238806
+DS-A,unshifted,30,42,Balanced Engine CQR,245,66.98113207547169
+DS-A,unshifted,30,123,Asymmetric CQR,17,10.95890410958904
+DS-A,unshifted,30,123,Asymmetric CQR,25,34.78260869565217
+DS-A,unshifted,30,123,Asymmetric CQR,26,70.2127659574468
+DS-A,unshifted,30,123,Asymmetric CQR,31,90.1840490797546
+DS-A,unshifted,30,123,Asymmetric CQR,34,75.7396449704142
+DS-A,unshifted,30,123,Asymmetric CQR,39,42.45283018867924
+DS-A,unshifted,30,123,Asymmetric CQR,46,95.81151832460732
+DS-A,unshifted,30,123,Asymmetric CQR,70,58.06451612903226
+DS-A,unshifted,30,123,Asymmetric CQR,85,57.49999999999999
+DS-A,unshifted,30,123,Asymmetric CQR,105,27.27272727272727
+DS-A,unshifted,30,123,Asymmetric CQR,109,93.23671497584542
+DS-A,unshifted,30,123,Asymmetric CQR,112,87.61904761904762
+DS-A,unshifted,30,123,Asymmetric CQR,113,89.13043478260869
+DS-A,unshifted,30,123,Asymmetric CQR,115,37.254901960784316
+DS-A,unshifted,30,123,Asymmetric CQR,118,68.61111111111111
+DS-A,unshifted,30,123,Asymmetric CQR,119,88.29787234042553
+DS-A,unshifted,30,123,Asymmetric CQR,120,36.95652173913043
+DS-A,unshifted,30,123,Asymmetric CQR,126,94.31818181818183
+DS-A,unshifted,30,123,Asymmetric CQR,133,91.22257053291536
+DS-A,unshifted,30,123,Asymmetric CQR,138,86.41975308641975
+DS-A,unshifted,30,123,Asymmetric CQR,140,75.40983606557377
+DS-A,unshifted,30,123,Asymmetric CQR,156,26.666666666666668
+DS-A,unshifted,30,123,Asymmetric CQR,159,68.0
+DS-A,unshifted,30,123,Asymmetric CQR,160,63.829787234042556
+DS-A,unshifted,30,123,Asymmetric CQR,163,63.095238095238095
+DS-A,unshifted,30,123,Asymmetric CQR,168,86.86868686868688
+DS-A,unshifted,30,123,Asymmetric CQR,181,49.122807017543856
+DS-A,unshifted,30,123,Asymmetric CQR,184,47.410358565737056
+DS-A,unshifted,30,123,Asymmetric CQR,191,93.33333333333333
+DS-A,unshifted,30,123,Asymmetric CQR,194,35.9375
+DS-A,unshifted,30,123,Asymmetric CQR,200,68.37606837606837
+DS-A,unshifted,30,123,Asymmetric CQR,201,62.096774193548384
+DS-A,unshifted,30,123,Asymmetric CQR,202,78.62068965517241
+DS-A,unshifted,30,123,Asymmetric CQR,217,93.51851851851852
+DS-A,unshifted,30,123,Asymmetric CQR,234,83.63636363636363
+DS-A,unshifted,30,123,Asymmetric CQR,237,96.52173913043478
+DS-A,unshifted,30,123,Asymmetric CQR,240,5.970149253731343
+DS-A,unshifted,30,123,Asymmetric CQR,245,49.056603773584904
+DS-A,unshifted,30,123,Balanced Engine CQR,17,26.027397260273972
+DS-A,unshifted,30,123,Balanced Engine CQR,25,71.01449275362319
+DS-A,unshifted,30,123,Balanced Engine CQR,26,93.08510638297872
+DS-A,unshifted,30,123,Balanced Engine CQR,31,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,34,92.89940828402366
+DS-A,unshifted,30,123,Balanced Engine CQR,39,62.264150943396224
+DS-A,unshifted,30,123,Balanced Engine CQR,46,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,70,87.09677419354838
+DS-A,unshifted,30,123,Balanced Engine CQR,85,86.875
+DS-A,unshifted,30,123,Balanced Engine CQR,105,62.33766233766234
+DS-A,unshifted,30,123,Balanced Engine CQR,109,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,112,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,113,96.73913043478261
+DS-A,unshifted,30,123,Balanced Engine CQR,115,43.13725490196079
+DS-A,unshifted,30,123,Balanced Engine CQR,118,86.94444444444444
+DS-A,unshifted,30,123,Balanced Engine CQR,119,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,120,65.21739130434783
+DS-A,unshifted,30,123,Balanced Engine CQR,126,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,133,99.68652037617555
+DS-A,unshifted,30,123,Balanced Engine CQR,138,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,140,85.79234972677595
+DS-A,unshifted,30,123,Balanced Engine CQR,156,36.666666666666664
+DS-A,unshifted,30,123,Balanced Engine CQR,159,77.71428571428571
+DS-A,unshifted,30,123,Balanced Engine CQR,160,86.17021276595744
+DS-A,unshifted,30,123,Balanced Engine CQR,163,95.83333333333334
+DS-A,unshifted,30,123,Balanced Engine CQR,168,98.98989898989899
+DS-A,unshifted,30,123,Balanced Engine CQR,181,61.40350877192983
+DS-A,unshifted,30,123,Balanced Engine CQR,184,69.32270916334662
+DS-A,unshifted,30,123,Balanced Engine CQR,191,100.0
+DS-A,unshifted,30,123,Balanced Engine CQR,194,53.125
+DS-A,unshifted,30,123,Balanced Engine CQR,200,88.88888888888889
+DS-A,unshifted,30,123,Balanced Engine CQR,201,87.5
+DS-A,unshifted,30,123,Balanced Engine CQR,202,87.58620689655172
+DS-A,unshifted,30,123,Balanced Engine CQR,217,99.07407407407408
+DS-A,unshifted,30,123,Balanced Engine CQR,234,97.27272727272728
+DS-A,unshifted,30,123,Balanced Engine CQR,237,98.26086956521739
+DS-A,unshifted,30,123,Balanced Engine CQR,240,38.80597014925373
+DS-A,unshifted,30,123,Balanced Engine CQR,245,63.20754716981132
+DS-A,unshifted,30,456,Asymmetric CQR,17,10.95890410958904
+DS-A,unshifted,30,456,Asymmetric CQR,25,59.42028985507246
+DS-A,unshifted,30,456,Asymmetric CQR,26,65.95744680851064
+DS-A,unshifted,30,456,Asymmetric CQR,31,80.98159509202453
+DS-A,unshifted,30,456,Asymmetric CQR,34,50.29585798816568
+DS-A,unshifted,30,456,Asymmetric CQR,39,49.056603773584904
+DS-A,unshifted,30,456,Asymmetric CQR,46,92.14659685863874
+DS-A,unshifted,30,456,Asymmetric CQR,70,59.13978494623656
+DS-A,unshifted,30,456,Asymmetric CQR,85,48.125
+DS-A,unshifted,30,456,Asymmetric CQR,105,48.05194805194805
+DS-A,unshifted,30,456,Asymmetric CQR,109,94.20289855072464
+DS-A,unshifted,30,456,Asymmetric CQR,112,88.09523809523809
+DS-A,unshifted,30,456,Asymmetric CQR,113,86.95652173913044
+DS-A,unshifted,30,456,Asymmetric CQR,115,25.49019607843137
+DS-A,unshifted,30,456,Asymmetric CQR,118,80.27777777777779
+DS-A,unshifted,30,456,Asymmetric CQR,119,94.68085106382979
+DS-A,unshifted,30,456,Asymmetric CQR,120,36.95652173913043
+DS-A,unshifted,30,456,Asymmetric CQR,126,90.3409090909091
+DS-A,unshifted,30,456,Asymmetric CQR,133,97.80564263322884
+DS-A,unshifted,30,456,Asymmetric CQR,138,82.71604938271605
+DS-A,unshifted,30,456,Asymmetric CQR,140,96.72131147540983
+DS-A,unshifted,30,456,Asymmetric CQR,156,20.0
+DS-A,unshifted,30,456,Asymmetric CQR,159,76.0
+DS-A,unshifted,30,456,Asymmetric CQR,160,63.829787234042556
+DS-A,unshifted,30,456,Asymmetric CQR,163,67.85714285714286
+DS-A,unshifted,30,456,Asymmetric CQR,168,89.8989898989899
+DS-A,unshifted,30,456,Asymmetric CQR,181,22.807017543859647
+DS-A,unshifted,30,456,Asymmetric CQR,184,56.17529880478087
+DS-A,unshifted,30,456,Asymmetric CQR,191,98.33333333333333
+DS-A,unshifted,30,456,Asymmetric CQR,194,37.5
+DS-A,unshifted,30,456,Asymmetric CQR,200,73.50427350427351
+DS-A,unshifted,30,456,Asymmetric CQR,201,56.85483870967742
+DS-A,unshifted,30,456,Asymmetric CQR,202,73.10344827586206
+DS-A,unshifted,30,456,Asymmetric CQR,217,95.37037037037037
+DS-A,unshifted,30,456,Asymmetric CQR,234,87.27272727272727
+DS-A,unshifted,30,456,Asymmetric CQR,237,80.8695652173913
+DS-A,unshifted,30,456,Asymmetric CQR,240,11.940298507462686
+DS-A,unshifted,30,456,Asymmetric CQR,245,54.71698113207547
+DS-A,unshifted,30,456,Balanced Engine CQR,17,35.61643835616438
+DS-A,unshifted,30,456,Balanced Engine CQR,25,95.65217391304348
+DS-A,unshifted,30,456,Balanced Engine CQR,26,86.70212765957447
+DS-A,unshifted,30,456,Balanced Engine CQR,31,93.25153374233128
+DS-A,unshifted,30,456,Balanced Engine CQR,34,85.79881656804734
+DS-A,unshifted,30,456,Balanced Engine CQR,39,66.98113207547169
+DS-A,unshifted,30,456,Balanced Engine CQR,46,98.42931937172776
+DS-A,unshifted,30,456,Balanced Engine CQR,70,84.94623655913979
+DS-A,unshifted,30,456,Balanced Engine CQR,85,81.25
+DS-A,unshifted,30,456,Balanced Engine CQR,105,68.83116883116884
+DS-A,unshifted,30,456,Balanced Engine CQR,109,98.55072463768117
+DS-A,unshifted,30,456,Balanced Engine CQR,112,97.61904761904762
+DS-A,unshifted,30,456,Balanced Engine CQR,113,94.56521739130434
+DS-A,unshifted,30,456,Balanced Engine CQR,115,52.94117647058824
+DS-A,unshifted,30,456,Balanced Engine CQR,118,94.44444444444444
+DS-A,unshifted,30,456,Balanced Engine CQR,119,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,120,58.69565217391305
+DS-A,unshifted,30,456,Balanced Engine CQR,126,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,133,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,138,92.5925925925926
+DS-A,unshifted,30,456,Balanced Engine CQR,140,98.90710382513662
+DS-A,unshifted,30,456,Balanced Engine CQR,156,46.666666666666664
+DS-A,unshifted,30,456,Balanced Engine CQR,159,84.57142857142857
+DS-A,unshifted,30,456,Balanced Engine CQR,160,74.46808510638297
+DS-A,unshifted,30,456,Balanced Engine CQR,163,94.64285714285714
+DS-A,unshifted,30,456,Balanced Engine CQR,168,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,181,47.368421052631575
+DS-A,unshifted,30,456,Balanced Engine CQR,184,78.08764940239044
+DS-A,unshifted,30,456,Balanced Engine CQR,191,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,194,73.4375
+DS-A,unshifted,30,456,Balanced Engine CQR,200,86.32478632478633
+DS-A,unshifted,30,456,Balanced Engine CQR,201,89.51612903225806
+DS-A,unshifted,30,456,Balanced Engine CQR,202,84.82758620689656
+DS-A,unshifted,30,456,Balanced Engine CQR,217,100.0
+DS-A,unshifted,30,456,Balanced Engine CQR,234,97.27272727272728
+DS-A,unshifted,30,456,Balanced Engine CQR,237,98.26086956521739
+DS-A,unshifted,30,456,Balanced Engine CQR,240,41.7910447761194
+DS-A,unshifted,30,456,Balanced Engine CQR,245,73.58490566037736
+DS-A,unshifted,30,789,Asymmetric CQR,17,10.95890410958904
+DS-A,unshifted,30,789,Asymmetric CQR,25,60.86956521739131
+DS-A,unshifted,30,789,Asymmetric CQR,26,62.23404255319149
+DS-A,unshifted,30,789,Asymmetric CQR,31,71.77914110429448
+DS-A,unshifted,30,789,Asymmetric CQR,34,63.31360946745562
+DS-A,unshifted,30,789,Asymmetric CQR,39,48.113207547169814
+DS-A,unshifted,30,789,Asymmetric CQR,46,98.95287958115183
+DS-A,unshifted,30,789,Asymmetric CQR,70,79.56989247311827
+DS-A,unshifted,30,789,Asymmetric CQR,85,57.49999999999999
+DS-A,unshifted,30,789,Asymmetric CQR,105,57.14285714285714
+DS-A,unshifted,30,789,Asymmetric CQR,109,95.16908212560386
+DS-A,unshifted,30,789,Asymmetric CQR,112,83.80952380952381
+DS-A,unshifted,30,789,Asymmetric CQR,113,84.78260869565217
+DS-A,unshifted,30,789,Asymmetric CQR,115,9.803921568627452
+DS-A,unshifted,30,789,Asymmetric CQR,118,83.05555555555556
+DS-A,unshifted,30,789,Asymmetric CQR,119,95.74468085106383
+DS-A,unshifted,30,789,Asymmetric CQR,120,35.869565217391305
+DS-A,unshifted,30,789,Asymmetric CQR,126,86.93181818181817
+DS-A,unshifted,30,789,Asymmetric CQR,133,99.37304075235109
+DS-A,unshifted,30,789,Asymmetric CQR,138,83.9506172839506
+DS-A,unshifted,30,789,Asymmetric CQR,140,90.1639344262295
+DS-A,unshifted,30,789,Asymmetric CQR,156,3.3333333333333335
+DS-A,unshifted,30,789,Asymmetric CQR,159,70.28571428571428
+DS-A,unshifted,30,789,Asymmetric CQR,160,86.17021276595744
+DS-A,unshifted,30,789,Asymmetric CQR,163,66.66666666666666
+DS-A,unshifted,30,789,Asymmetric CQR,168,86.86868686868688
+DS-A,unshifted,30,789,Asymmetric CQR,181,70.17543859649122
+DS-A,unshifted,30,789,Asymmetric CQR,184,65.33864541832669
+DS-A,unshifted,30,789,Asymmetric CQR,191,96.66666666666667
+DS-A,unshifted,30,789,Asymmetric CQR,194,67.1875
+DS-A,unshifted,30,789,Asymmetric CQR,200,72.64957264957265
+DS-A,unshifted,30,789,Asymmetric CQR,201,75.0
+DS-A,unshifted,30,789,Asymmetric CQR,202,67.58620689655173
+DS-A,unshifted,30,789,Asymmetric CQR,217,87.03703703703704
+DS-A,unshifted,30,789,Asymmetric CQR,234,70.9090909090909
+DS-A,unshifted,30,789,Asymmetric CQR,237,87.82608695652175
+DS-A,unshifted,30,789,Asymmetric CQR,240,20.8955223880597
+DS-A,unshifted,30,789,Asymmetric CQR,245,73.58490566037736
+DS-A,unshifted,30,789,Balanced Engine CQR,17,28.767123287671232
+DS-A,unshifted,30,789,Balanced Engine CQR,25,98.55072463768117
+DS-A,unshifted,30,789,Balanced Engine CQR,26,71.80851063829788
+DS-A,unshifted,30,789,Balanced Engine CQR,31,92.63803680981594
+DS-A,unshifted,30,789,Balanced Engine CQR,34,78.69822485207101
+DS-A,unshifted,30,789,Balanced Engine CQR,39,66.0377358490566
+DS-A,unshifted,30,789,Balanced Engine CQR,46,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,70,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,85,76.25
+DS-A,unshifted,30,789,Balanced Engine CQR,105,74.02597402597402
+DS-A,unshifted,30,789,Balanced Engine CQR,109,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,112,95.23809523809523
+DS-A,unshifted,30,789,Balanced Engine CQR,113,93.47826086956522
+DS-A,unshifted,30,789,Balanced Engine CQR,115,43.13725490196079
+DS-A,unshifted,30,789,Balanced Engine CQR,118,90.83333333333333
+DS-A,unshifted,30,789,Balanced Engine CQR,119,98.93617021276596
+DS-A,unshifted,30,789,Balanced Engine CQR,120,68.47826086956522
+DS-A,unshifted,30,789,Balanced Engine CQR,126,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,133,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,138,97.53086419753086
+DS-A,unshifted,30,789,Balanced Engine CQR,140,98.36065573770492
+DS-A,unshifted,30,789,Balanced Engine CQR,156,31.666666666666664
+DS-A,unshifted,30,789,Balanced Engine CQR,159,83.42857142857143
+DS-A,unshifted,30,789,Balanced Engine CQR,160,97.87234042553192
+DS-A,unshifted,30,789,Balanced Engine CQR,163,87.5
+DS-A,unshifted,30,789,Balanced Engine CQR,168,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,181,89.47368421052632
+DS-A,unshifted,30,789,Balanced Engine CQR,184,72.11155378486056
+DS-A,unshifted,30,789,Balanced Engine CQR,191,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,194,100.0
+DS-A,unshifted,30,789,Balanced Engine CQR,200,83.76068376068376
+DS-A,unshifted,30,789,Balanced Engine CQR,201,83.06451612903226
+DS-A,unshifted,30,789,Balanced Engine CQR,202,81.37931034482759
+DS-A,unshifted,30,789,Balanced Engine CQR,217,98.14814814814815
+DS-A,unshifted,30,789,Balanced Engine CQR,234,97.27272727272728
+DS-A,unshifted,30,789,Balanced Engine CQR,237,99.1304347826087
+DS-A,unshifted,30,789,Balanced Engine CQR,240,41.7910447761194
+DS-A,unshifted,30,789,Balanced Engine CQR,245,88.67924528301887
+DS-A,unshifted,30,1000,Asymmetric CQR,17,16.43835616438356
+DS-A,unshifted,30,1000,Asymmetric CQR,25,36.231884057971016
+DS-A,unshifted,30,1000,Asymmetric CQR,26,45.744680851063826
+DS-A,unshifted,30,1000,Asymmetric CQR,31,79.14110429447852
+DS-A,unshifted,30,1000,Asymmetric CQR,34,63.905325443786985
+DS-A,unshifted,30,1000,Asymmetric CQR,39,41.509433962264154
+DS-A,unshifted,30,1000,Asymmetric CQR,46,99.47643979057592
+DS-A,unshifted,30,1000,Asymmetric CQR,70,60.215053763440864
+DS-A,unshifted,30,1000,Asymmetric CQR,85,36.25
+DS-A,unshifted,30,1000,Asymmetric CQR,105,37.66233766233766
+DS-A,unshifted,30,1000,Asymmetric CQR,109,99.03381642512076
+DS-A,unshifted,30,1000,Asymmetric CQR,112,81.9047619047619
+DS-A,unshifted,30,1000,Asymmetric CQR,113,88.04347826086956
+DS-A,unshifted,30,1000,Asymmetric CQR,115,31.372549019607842
+DS-A,unshifted,30,1000,Asymmetric CQR,118,78.33333333333333
+DS-A,unshifted,30,1000,Asymmetric CQR,119,92.5531914893617
+DS-A,unshifted,30,1000,Asymmetric CQR,120,54.347826086956516
+DS-A,unshifted,30,1000,Asymmetric CQR,126,90.3409090909091
+DS-A,unshifted,30,1000,Asymmetric CQR,133,97.80564263322884
+DS-A,unshifted,30,1000,Asymmetric CQR,138,85.18518518518519
+DS-A,unshifted,30,1000,Asymmetric CQR,140,86.88524590163934
+DS-A,unshifted,30,1000,Asymmetric CQR,156,13.333333333333334
+DS-A,unshifted,30,1000,Asymmetric CQR,159,68.0
+DS-A,unshifted,30,1000,Asymmetric CQR,160,78.72340425531915
+DS-A,unshifted,30,1000,Asymmetric CQR,163,45.23809523809524
+DS-A,unshifted,30,1000,Asymmetric CQR,168,83.83838383838383
+DS-A,unshifted,30,1000,Asymmetric CQR,181,43.859649122807014
+DS-A,unshifted,30,1000,Asymmetric CQR,184,54.18326693227091
+DS-A,unshifted,30,1000,Asymmetric CQR,191,98.88888888888889
+DS-A,unshifted,30,1000,Asymmetric CQR,194,28.125
+DS-A,unshifted,30,1000,Asymmetric CQR,200,77.77777777777779
+DS-A,unshifted,30,1000,Asymmetric CQR,201,50.806451612903224
+DS-A,unshifted,30,1000,Asymmetric CQR,202,82.06896551724138
+DS-A,unshifted,30,1000,Asymmetric CQR,217,87.03703703703704
+DS-A,unshifted,30,1000,Asymmetric CQR,234,76.36363636363637
+DS-A,unshifted,30,1000,Asymmetric CQR,237,96.52173913043478
+DS-A,unshifted,30,1000,Asymmetric CQR,240,23.88059701492537
+DS-A,unshifted,30,1000,Asymmetric CQR,245,56.60377358490566
+DS-A,unshifted,30,1000,Balanced Engine CQR,17,45.20547945205479
+DS-A,unshifted,30,1000,Balanced Engine CQR,25,92.7536231884058
+DS-A,unshifted,30,1000,Balanced Engine CQR,26,76.06382978723404
+DS-A,unshifted,30,1000,Balanced Engine CQR,31,95.0920245398773
+DS-A,unshifted,30,1000,Balanced Engine CQR,34,84.02366863905326
+DS-A,unshifted,30,1000,Balanced Engine CQR,39,69.81132075471697
+DS-A,unshifted,30,1000,Balanced Engine CQR,46,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,70,94.6236559139785
+DS-A,unshifted,30,1000,Balanced Engine CQR,85,56.875
+DS-A,unshifted,30,1000,Balanced Engine CQR,105,72.72727272727273
+DS-A,unshifted,30,1000,Balanced Engine CQR,109,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,112,93.80952380952381
+DS-A,unshifted,30,1000,Balanced Engine CQR,113,95.65217391304348
+DS-A,unshifted,30,1000,Balanced Engine CQR,115,50.98039215686274
+DS-A,unshifted,30,1000,Balanced Engine CQR,118,82.22222222222221
+DS-A,unshifted,30,1000,Balanced Engine CQR,119,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,120,76.08695652173914
+DS-A,unshifted,30,1000,Balanced Engine CQR,126,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,133,99.68652037617555
+DS-A,unshifted,30,1000,Balanced Engine CQR,138,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,140,98.90710382513662
+DS-A,unshifted,30,1000,Balanced Engine CQR,156,38.333333333333336
+DS-A,unshifted,30,1000,Balanced Engine CQR,159,85.71428571428571
+DS-A,unshifted,30,1000,Balanced Engine CQR,160,90.42553191489363
+DS-A,unshifted,30,1000,Balanced Engine CQR,163,80.95238095238095
+DS-A,unshifted,30,1000,Balanced Engine CQR,168,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,181,64.91228070175438
+DS-A,unshifted,30,1000,Balanced Engine CQR,184,64.5418326693227
+DS-A,unshifted,30,1000,Balanced Engine CQR,191,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,194,70.3125
+DS-A,unshifted,30,1000,Balanced Engine CQR,200,84.61538461538461
+DS-A,unshifted,30,1000,Balanced Engine CQR,201,76.61290322580645
+DS-A,unshifted,30,1000,Balanced Engine CQR,202,93.79310344827586
+DS-A,unshifted,30,1000,Balanced Engine CQR,217,95.37037037037037
+DS-A,unshifted,30,1000,Balanced Engine CQR,234,99.0909090909091
+DS-A,unshifted,30,1000,Balanced Engine CQR,237,100.0
+DS-A,unshifted,30,1000,Balanced Engine CQR,240,44.776119402985074
+DS-A,unshifted,30,1000,Balanced Engine CQR,245,74.52830188679245
+DS-A,unshifted,60,42,Asymmetric CQR,17,24.65753424657534
+DS-A,unshifted,60,42,Asymmetric CQR,25,62.31884057971014
+DS-A,unshifted,60,42,Asymmetric CQR,26,69.68085106382979
+DS-A,unshifted,60,42,Asymmetric CQR,31,69.93865030674846
+DS-A,unshifted,60,42,Asymmetric CQR,34,57.98816568047337
+DS-A,unshifted,60,42,Asymmetric CQR,39,63.20754716981132
+DS-A,unshifted,60,42,Asymmetric CQR,46,96.33507853403141
+DS-A,unshifted,60,42,Asymmetric CQR,70,65.59139784946237
+DS-A,unshifted,60,42,Asymmetric CQR,85,37.5
+DS-A,unshifted,60,42,Asymmetric CQR,105,48.05194805194805
+DS-A,unshifted,60,42,Asymmetric CQR,109,100.0
+DS-A,unshifted,60,42,Asymmetric CQR,112,89.04761904761904
+DS-A,unshifted,60,42,Asymmetric CQR,113,82.6086956521739
+DS-A,unshifted,60,42,Asymmetric CQR,115,7.8431372549019605
+DS-A,unshifted,60,42,Asymmetric CQR,118,90.0
+DS-A,unshifted,60,42,Asymmetric CQR,119,93.61702127659575
+DS-A,unshifted,60,42,Asymmetric CQR,120,59.78260869565217
+DS-A,unshifted,60,42,Asymmetric CQR,126,95.45454545454545
+DS-A,unshifted,60,42,Asymmetric CQR,133,94.04388714733543
+DS-A,unshifted,60,42,Asymmetric CQR,138,97.53086419753086
+DS-A,unshifted,60,42,Asymmetric CQR,140,97.81420765027322
+DS-A,unshifted,60,42,Asymmetric CQR,156,0.0
+DS-A,unshifted,60,42,Asymmetric CQR,159,73.14285714285714
+DS-A,unshifted,60,42,Asymmetric CQR,160,42.5531914893617
+DS-A,unshifted,60,42,Asymmetric CQR,163,64.28571428571429
+DS-A,unshifted,60,42,Asymmetric CQR,168,93.93939393939394
+DS-A,unshifted,60,42,Asymmetric CQR,181,56.14035087719298
+DS-A,unshifted,60,42,Asymmetric CQR,184,64.9402390438247
+DS-A,unshifted,60,42,Asymmetric CQR,191,92.22222222222223
+DS-A,unshifted,60,42,Asymmetric CQR,194,84.375
+DS-A,unshifted,60,42,Asymmetric CQR,200,81.19658119658119
+DS-A,unshifted,60,42,Asymmetric CQR,201,64.51612903225806
+DS-A,unshifted,60,42,Asymmetric CQR,202,82.75862068965517
+DS-A,unshifted,60,42,Asymmetric CQR,217,93.51851851851852
+DS-A,unshifted,60,42,Asymmetric CQR,234,95.45454545454545
+DS-A,unshifted,60,42,Asymmetric CQR,237,87.82608695652175
+DS-A,unshifted,60,42,Asymmetric CQR,240,23.88059701492537
+DS-A,unshifted,60,42,Asymmetric CQR,245,73.58490566037736
+DS-A,unshifted,60,42,Balanced Engine CQR,17,47.94520547945205
+DS-A,unshifted,60,42,Balanced Engine CQR,25,97.10144927536231
+DS-A,unshifted,60,42,Balanced Engine CQR,26,86.17021276595744
+DS-A,unshifted,60,42,Balanced Engine CQR,31,88.95705521472392
+DS-A,unshifted,60,42,Balanced Engine CQR,34,78.69822485207101
+DS-A,unshifted,60,42,Balanced Engine CQR,39,88.67924528301887
+DS-A,unshifted,60,42,Balanced Engine CQR,46,99.47643979057592
+DS-A,unshifted,60,42,Balanced Engine CQR,70,75.26881720430107
+DS-A,unshifted,60,42,Balanced Engine CQR,85,76.875
+DS-A,unshifted,60,42,Balanced Engine CQR,105,61.038961038961034
+DS-A,unshifted,60,42,Balanced Engine CQR,109,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,112,97.61904761904762
+DS-A,unshifted,60,42,Balanced Engine CQR,113,95.65217391304348
+DS-A,unshifted,60,42,Balanced Engine CQR,115,50.98039215686274
+DS-A,unshifted,60,42,Balanced Engine CQR,118,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,119,95.74468085106383
+DS-A,unshifted,60,42,Balanced Engine CQR,120,78.26086956521739
+DS-A,unshifted,60,42,Balanced Engine CQR,126,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,133,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,138,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,140,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,156,45.0
+DS-A,unshifted,60,42,Balanced Engine CQR,159,84.57142857142857
+DS-A,unshifted,60,42,Balanced Engine CQR,160,64.8936170212766
+DS-A,unshifted,60,42,Balanced Engine CQR,163,87.5
+DS-A,unshifted,60,42,Balanced Engine CQR,168,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,181,94.73684210526315
+DS-A,unshifted,60,42,Balanced Engine CQR,184,75.2988047808765
+DS-A,unshifted,60,42,Balanced Engine CQR,191,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,194,95.3125
+DS-A,unshifted,60,42,Balanced Engine CQR,200,95.72649572649573
+DS-A,unshifted,60,42,Balanced Engine CQR,201,88.70967741935483
+DS-A,unshifted,60,42,Balanced Engine CQR,202,90.3448275862069
+DS-A,unshifted,60,42,Balanced Engine CQR,217,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,234,100.0
+DS-A,unshifted,60,42,Balanced Engine CQR,237,93.04347826086956
+DS-A,unshifted,60,42,Balanced Engine CQR,240,62.68656716417911
+DS-A,unshifted,60,42,Balanced Engine CQR,245,91.50943396226415
+DS-A,unshifted,60,123,Asymmetric CQR,17,28.767123287671232
+DS-A,unshifted,60,123,Asymmetric CQR,25,76.81159420289855
+DS-A,unshifted,60,123,Asymmetric CQR,26,29.78723404255319
+DS-A,unshifted,60,123,Asymmetric CQR,31,82.82208588957054
+DS-A,unshifted,60,123,Asymmetric CQR,34,62.721893491124256
+DS-A,unshifted,60,123,Asymmetric CQR,39,58.490566037735846
+DS-A,unshifted,60,123,Asymmetric CQR,46,85.86387434554975
+DS-A,unshifted,60,123,Asymmetric CQR,70,93.54838709677419
+DS-A,unshifted,60,123,Asymmetric CQR,85,59.375
+DS-A,unshifted,60,123,Asymmetric CQR,105,48.05194805194805
+DS-A,unshifted,60,123,Asymmetric CQR,109,94.20289855072464
+DS-A,unshifted,60,123,Asymmetric CQR,112,72.85714285714285
+DS-A,unshifted,60,123,Asymmetric CQR,113,61.95652173913043
+DS-A,unshifted,60,123,Asymmetric CQR,115,29.411764705882355
+DS-A,unshifted,60,123,Asymmetric CQR,118,84.44444444444444
+DS-A,unshifted,60,123,Asymmetric CQR,119,94.68085106382979
+DS-A,unshifted,60,123,Asymmetric CQR,120,46.73913043478261
+DS-A,unshifted,60,123,Asymmetric CQR,126,94.88636363636364
+DS-A,unshifted,60,123,Asymmetric CQR,133,99.05956112852664
+DS-A,unshifted,60,123,Asymmetric CQR,138,98.76543209876543
+DS-A,unshifted,60,123,Asymmetric CQR,140,84.15300546448088
+DS-A,unshifted,60,123,Asymmetric CQR,156,8.333333333333332
+DS-A,unshifted,60,123,Asymmetric CQR,159,78.85714285714286
+DS-A,unshifted,60,123,Asymmetric CQR,160,79.7872340425532
+DS-A,unshifted,60,123,Asymmetric CQR,163,52.976190476190474
+DS-A,unshifted,60,123,Asymmetric CQR,168,98.98989898989899
+DS-A,unshifted,60,123,Asymmetric CQR,181,66.66666666666666
+DS-A,unshifted,60,123,Asymmetric CQR,184,70.91633466135458
+DS-A,unshifted,60,123,Asymmetric CQR,191,91.66666666666666
+DS-A,unshifted,60,123,Asymmetric CQR,194,54.6875
+DS-A,unshifted,60,123,Asymmetric CQR,200,84.61538461538461
+DS-A,unshifted,60,123,Asymmetric CQR,201,50.806451612903224
+DS-A,unshifted,60,123,Asymmetric CQR,202,80.6896551724138
+DS-A,unshifted,60,123,Asymmetric CQR,217,74.07407407407408
+DS-A,unshifted,60,123,Asymmetric CQR,234,70.9090909090909
+DS-A,unshifted,60,123,Asymmetric CQR,237,88.69565217391305
+DS-A,unshifted,60,123,Asymmetric CQR,240,29.850746268656714
+DS-A,unshifted,60,123,Asymmetric CQR,245,46.22641509433962
+DS-A,unshifted,60,123,Balanced Engine CQR,17,39.726027397260275
+DS-A,unshifted,60,123,Balanced Engine CQR,25,97.10144927536231
+DS-A,unshifted,60,123,Balanced Engine CQR,26,77.6595744680851
+DS-A,unshifted,60,123,Balanced Engine CQR,31,98.77300613496932
+DS-A,unshifted,60,123,Balanced Engine CQR,34,81.65680473372781
+DS-A,unshifted,60,123,Balanced Engine CQR,39,67.9245283018868
+DS-A,unshifted,60,123,Balanced Engine CQR,46,95.81151832460732
+DS-A,unshifted,60,123,Balanced Engine CQR,70,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,85,94.375
+DS-A,unshifted,60,123,Balanced Engine CQR,105,61.038961038961034
+DS-A,unshifted,60,123,Balanced Engine CQR,109,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,112,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,113,77.17391304347827
+DS-A,unshifted,60,123,Balanced Engine CQR,115,52.94117647058824
+DS-A,unshifted,60,123,Balanced Engine CQR,118,96.94444444444444
+DS-A,unshifted,60,123,Balanced Engine CQR,119,98.93617021276596
+DS-A,unshifted,60,123,Balanced Engine CQR,120,54.347826086956516
+DS-A,unshifted,60,123,Balanced Engine CQR,126,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,133,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,138,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,140,96.72131147540983
+DS-A,unshifted,60,123,Balanced Engine CQR,156,38.333333333333336
+DS-A,unshifted,60,123,Balanced Engine CQR,159,86.28571428571429
+DS-A,unshifted,60,123,Balanced Engine CQR,160,98.93617021276596
+DS-A,unshifted,60,123,Balanced Engine CQR,163,94.04761904761905
+DS-A,unshifted,60,123,Balanced Engine CQR,168,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,181,89.47368421052632
+DS-A,unshifted,60,123,Balanced Engine CQR,184,90.43824701195219
+DS-A,unshifted,60,123,Balanced Engine CQR,191,97.22222222222221
+DS-A,unshifted,60,123,Balanced Engine CQR,194,67.1875
+DS-A,unshifted,60,123,Balanced Engine CQR,200,92.3076923076923
+DS-A,unshifted,60,123,Balanced Engine CQR,201,81.85483870967742
+DS-A,unshifted,60,123,Balanced Engine CQR,202,88.96551724137932
+DS-A,unshifted,60,123,Balanced Engine CQR,217,100.0
+DS-A,unshifted,60,123,Balanced Engine CQR,234,87.27272727272727
+DS-A,unshifted,60,123,Balanced Engine CQR,237,99.1304347826087
+DS-A,unshifted,60,123,Balanced Engine CQR,240,50.74626865671642
+DS-A,unshifted,60,123,Balanced Engine CQR,245,59.43396226415094
+DS-A,unshifted,60,456,Asymmetric CQR,17,13.698630136986301
+DS-A,unshifted,60,456,Asymmetric CQR,25,53.62318840579711
+DS-A,unshifted,60,456,Asymmetric CQR,26,77.6595744680851
+DS-A,unshifted,60,456,Asymmetric CQR,31,92.63803680981594
+DS-A,unshifted,60,456,Asymmetric CQR,34,57.98816568047337
+DS-A,unshifted,60,456,Asymmetric CQR,39,56.60377358490566
+DS-A,unshifted,60,456,Asymmetric CQR,46,95.28795811518324
+DS-A,unshifted,60,456,Asymmetric CQR,70,61.29032258064516
+DS-A,unshifted,60,456,Asymmetric CQR,85,57.49999999999999
+DS-A,unshifted,60,456,Asymmetric CQR,105,35.064935064935064
+DS-A,unshifted,60,456,Asymmetric CQR,109,98.55072463768117
+DS-A,unshifted,60,456,Asymmetric CQR,112,89.04761904761904
+DS-A,unshifted,60,456,Asymmetric CQR,113,90.21739130434783
+DS-A,unshifted,60,456,Asymmetric CQR,115,23.52941176470588
+DS-A,unshifted,60,456,Asymmetric CQR,118,80.55555555555556
+DS-A,unshifted,60,456,Asymmetric CQR,119,93.61702127659575
+DS-A,unshifted,60,456,Asymmetric CQR,120,46.73913043478261
+DS-A,unshifted,60,456,Asymmetric CQR,126,98.29545454545455
+DS-A,unshifted,60,456,Asymmetric CQR,133,89.0282131661442
+DS-A,unshifted,60,456,Asymmetric CQR,138,72.8395061728395
+DS-A,unshifted,60,456,Asymmetric CQR,140,87.43169398907104
+DS-A,unshifted,60,456,Asymmetric CQR,156,13.333333333333334
+DS-A,unshifted,60,456,Asymmetric CQR,159,88.0
+DS-A,unshifted,60,456,Asymmetric CQR,160,74.46808510638297
+DS-A,unshifted,60,456,Asymmetric CQR,163,80.95238095238095
+DS-A,unshifted,60,456,Asymmetric CQR,168,69.6969696969697
+DS-A,unshifted,60,456,Asymmetric CQR,181,45.614035087719294
+DS-A,unshifted,60,456,Asymmetric CQR,184,64.9402390438247
+DS-A,unshifted,60,456,Asymmetric CQR,191,98.88888888888889
+DS-A,unshifted,60,456,Asymmetric CQR,194,23.4375
+DS-A,unshifted,60,456,Asymmetric CQR,200,82.05128205128204
+DS-A,unshifted,60,456,Asymmetric CQR,201,72.17741935483872
+DS-A,unshifted,60,456,Asymmetric CQR,202,76.55172413793103
+DS-A,unshifted,60,456,Asymmetric CQR,217,93.51851851851852
+DS-A,unshifted,60,456,Asymmetric CQR,234,97.27272727272728
+DS-A,unshifted,60,456,Asymmetric CQR,237,92.17391304347827
+DS-A,unshifted,60,456,Asymmetric CQR,240,5.970149253731343
+DS-A,unshifted,60,456,Asymmetric CQR,245,60.37735849056604
+DS-A,unshifted,60,456,Balanced Engine CQR,17,54.794520547945204
+DS-A,unshifted,60,456,Balanced Engine CQR,25,95.65217391304348
+DS-A,unshifted,60,456,Balanced Engine CQR,26,93.08510638297872
+DS-A,unshifted,60,456,Balanced Engine CQR,31,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,34,81.06508875739645
+DS-A,unshifted,60,456,Balanced Engine CQR,39,73.58490566037736
+DS-A,unshifted,60,456,Balanced Engine CQR,46,98.95287958115183
+DS-A,unshifted,60,456,Balanced Engine CQR,70,97.84946236559139
+DS-A,unshifted,60,456,Balanced Engine CQR,85,72.5
+DS-A,unshifted,60,456,Balanced Engine CQR,105,68.83116883116884
+DS-A,unshifted,60,456,Balanced Engine CQR,109,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,112,96.19047619047619
+DS-A,unshifted,60,456,Balanced Engine CQR,113,96.73913043478261
+DS-A,unshifted,60,456,Balanced Engine CQR,115,80.3921568627451
+DS-A,unshifted,60,456,Balanced Engine CQR,118,95.55555555555556
+DS-A,unshifted,60,456,Balanced Engine CQR,119,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,120,81.52173913043478
+DS-A,unshifted,60,456,Balanced Engine CQR,126,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,133,93.41692789968651
+DS-A,unshifted,60,456,Balanced Engine CQR,138,91.35802469135803
+DS-A,unshifted,60,456,Balanced Engine CQR,140,94.53551912568307
+DS-A,unshifted,60,456,Balanced Engine CQR,156,43.333333333333336
+DS-A,unshifted,60,456,Balanced Engine CQR,159,97.71428571428571
+DS-A,unshifted,60,456,Balanced Engine CQR,160,95.74468085106383
+DS-A,unshifted,60,456,Balanced Engine CQR,163,94.04761904761905
+DS-A,unshifted,60,456,Balanced Engine CQR,168,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,181,89.47368421052632
+DS-A,unshifted,60,456,Balanced Engine CQR,184,68.52589641434263
+DS-A,unshifted,60,456,Balanced Engine CQR,191,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,194,75.0
+DS-A,unshifted,60,456,Balanced Engine CQR,200,92.3076923076923
+DS-A,unshifted,60,456,Balanced Engine CQR,201,87.90322580645162
+DS-A,unshifted,60,456,Balanced Engine CQR,202,97.93103448275862
+DS-A,unshifted,60,456,Balanced Engine CQR,217,99.07407407407408
+DS-A,unshifted,60,456,Balanced Engine CQR,234,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,237,100.0
+DS-A,unshifted,60,456,Balanced Engine CQR,240,28.35820895522388
+DS-A,unshifted,60,456,Balanced Engine CQR,245,86.79245283018868
+DS-A,unshifted,60,789,Asymmetric CQR,17,0.0
+DS-A,unshifted,60,789,Asymmetric CQR,25,23.18840579710145
+DS-A,unshifted,60,789,Asymmetric CQR,26,79.25531914893617
+DS-A,unshifted,60,789,Asymmetric CQR,31,79.75460122699386
+DS-A,unshifted,60,789,Asymmetric CQR,34,62.721893491124256
+DS-A,unshifted,60,789,Asymmetric CQR,39,36.79245283018868
+DS-A,unshifted,60,789,Asymmetric CQR,46,100.0
+DS-A,unshifted,60,789,Asymmetric CQR,70,76.34408602150538
+DS-A,unshifted,60,789,Asymmetric CQR,85,77.5
+DS-A,unshifted,60,789,Asymmetric CQR,105,33.76623376623377
+DS-A,unshifted,60,789,Asymmetric CQR,109,98.06763285024155
+DS-A,unshifted,60,789,Asymmetric CQR,112,87.61904761904762
+DS-A,unshifted,60,789,Asymmetric CQR,113,56.52173913043478
+DS-A,unshifted,60,789,Asymmetric CQR,115,52.94117647058824
+DS-A,unshifted,60,789,Asymmetric CQR,118,81.11111111111111
+DS-A,unshifted,60,789,Asymmetric CQR,119,84.04255319148936
+DS-A,unshifted,60,789,Asymmetric CQR,120,53.2608695652174
+DS-A,unshifted,60,789,Asymmetric CQR,126,96.5909090909091
+DS-A,unshifted,60,789,Asymmetric CQR,133,90.9090909090909
+DS-A,unshifted,60,789,Asymmetric CQR,138,79.01234567901234
+DS-A,unshifted,60,789,Asymmetric CQR,140,84.69945355191257
+DS-A,unshifted,60,789,Asymmetric CQR,156,21.666666666666668
+DS-A,unshifted,60,789,Asymmetric CQR,159,82.85714285714286
+DS-A,unshifted,60,789,Asymmetric CQR,160,80.85106382978722
+DS-A,unshifted,60,789,Asymmetric CQR,163,80.35714285714286
+DS-A,unshifted,60,789,Asymmetric CQR,168,72.72727272727273
+DS-A,unshifted,60,789,Asymmetric CQR,181,33.33333333333333
+DS-A,unshifted,60,789,Asymmetric CQR,184,58.56573705179283
+DS-A,unshifted,60,789,Asymmetric CQR,191,96.66666666666667
+DS-A,unshifted,60,789,Asymmetric CQR,194,48.4375
+DS-A,unshifted,60,789,Asymmetric CQR,200,76.92307692307693
+DS-A,unshifted,60,789,Asymmetric CQR,201,67.74193548387096
+DS-A,unshifted,60,789,Asymmetric CQR,202,75.86206896551724
+DS-A,unshifted,60,789,Asymmetric CQR,217,87.96296296296296
+DS-A,unshifted,60,789,Asymmetric CQR,234,74.54545454545455
+DS-A,unshifted,60,789,Asymmetric CQR,237,84.34782608695653
+DS-A,unshifted,60,789,Asymmetric CQR,240,10.44776119402985
+DS-A,unshifted,60,789,Asymmetric CQR,245,79.24528301886792
+DS-A,unshifted,60,789,Balanced Engine CQR,17,34.24657534246575
+DS-A,unshifted,60,789,Balanced Engine CQR,25,57.971014492753625
+DS-A,unshifted,60,789,Balanced Engine CQR,26,82.4468085106383
+DS-A,unshifted,60,789,Balanced Engine CQR,31,93.25153374233128
+DS-A,unshifted,60,789,Balanced Engine CQR,34,63.905325443786985
+DS-A,unshifted,60,789,Balanced Engine CQR,39,69.81132075471697
+DS-A,unshifted,60,789,Balanced Engine CQR,46,100.0
+DS-A,unshifted,60,789,Balanced Engine CQR,70,100.0
+DS-A,unshifted,60,789,Balanced Engine CQR,85,78.125
+DS-A,unshifted,60,789,Balanced Engine CQR,105,90.9090909090909
+DS-A,unshifted,60,789,Balanced Engine CQR,109,98.06763285024155
+DS-A,unshifted,60,789,Balanced Engine CQR,112,90.0
+DS-A,unshifted,60,789,Balanced Engine CQR,113,69.56521739130434
+DS-A,unshifted,60,789,Balanced Engine CQR,115,86.27450980392157
+DS-A,unshifted,60,789,Balanced Engine CQR,118,82.5
+DS-A,unshifted,60,789,Balanced Engine CQR,119,90.42553191489363
+DS-A,unshifted,60,789,Balanced Engine CQR,120,93.47826086956522
+DS-A,unshifted,60,789,Balanced Engine CQR,126,100.0
+DS-A,unshifted,60,789,Balanced Engine CQR,133,91.84952978056427
+DS-A,unshifted,60,789,Balanced Engine CQR,138,90.12345679012346
+DS-A,unshifted,60,789,Balanced Engine CQR,140,85.79234972677595
+DS-A,unshifted,60,789,Balanced Engine CQR,156,55.00000000000001
+DS-A,unshifted,60,789,Balanced Engine CQR,159,96.57142857142857
+DS-A,unshifted,60,789,Balanced Engine CQR,160,91.48936170212765
+DS-A,unshifted,60,789,Balanced Engine CQR,163,83.92857142857143
+DS-A,unshifted,60,789,Balanced Engine CQR,168,96.96969696969697
+DS-A,unshifted,60,789,Balanced Engine CQR,181,80.7017543859649
+DS-A,unshifted,60,789,Balanced Engine CQR,184,61.75298804780876
+DS-A,unshifted,60,789,Balanced Engine CQR,191,100.0
+DS-A,unshifted,60,789,Balanced Engine CQR,194,84.375
+DS-A,unshifted,60,789,Balanced Engine CQR,200,94.87179487179486
+DS-A,unshifted,60,789,Balanced Engine CQR,201,70.96774193548387
+DS-A,unshifted,60,789,Balanced Engine CQR,202,84.82758620689656
+DS-A,unshifted,60,789,Balanced Engine CQR,217,91.66666666666666
+DS-A,unshifted,60,789,Balanced Engine CQR,234,76.36363636363637
+DS-A,unshifted,60,789,Balanced Engine CQR,237,99.1304347826087
+DS-A,unshifted,60,789,Balanced Engine CQR,240,47.76119402985074
+DS-A,unshifted,60,789,Balanced Engine CQR,245,89.62264150943396
+DS-A,unshifted,60,1000,Asymmetric CQR,17,27.397260273972602
+DS-A,unshifted,60,1000,Asymmetric CQR,25,49.275362318840585
+DS-A,unshifted,60,1000,Asymmetric CQR,26,68.08510638297872
+DS-A,unshifted,60,1000,Asymmetric CQR,31,90.79754601226993
+DS-A,unshifted,60,1000,Asymmetric CQR,34,68.63905325443787
+DS-A,unshifted,60,1000,Asymmetric CQR,39,63.20754716981132
+DS-A,unshifted,60,1000,Asymmetric CQR,46,99.47643979057592
+DS-A,unshifted,60,1000,Asymmetric CQR,70,80.64516129032258
+DS-A,unshifted,60,1000,Asymmetric CQR,85,62.5
+DS-A,unshifted,60,1000,Asymmetric CQR,105,48.05194805194805
+DS-A,unshifted,60,1000,Asymmetric CQR,109,91.78743961352657
+DS-A,unshifted,60,1000,Asymmetric CQR,112,83.80952380952381
+DS-A,unshifted,60,1000,Asymmetric CQR,113,84.78260869565217
+DS-A,unshifted,60,1000,Asymmetric CQR,115,37.254901960784316
+DS-A,unshifted,60,1000,Asymmetric CQR,118,78.61111111111111
+DS-A,unshifted,60,1000,Asymmetric CQR,119,84.04255319148936
+DS-A,unshifted,60,1000,Asymmetric CQR,120,65.21739130434783
+DS-A,unshifted,60,1000,Asymmetric CQR,126,97.72727272727273
+DS-A,unshifted,60,1000,Asymmetric CQR,133,98.43260188087774
+DS-A,unshifted,60,1000,Asymmetric CQR,138,79.01234567901234
+DS-A,unshifted,60,1000,Asymmetric CQR,140,77.04918032786885
+DS-A,unshifted,60,1000,Asymmetric CQR,156,26.666666666666668
+DS-A,unshifted,60,1000,Asymmetric CQR,159,77.71428571428571
+DS-A,unshifted,60,1000,Asymmetric CQR,160,71.27659574468085
+DS-A,unshifted,60,1000,Asymmetric CQR,163,60.11904761904761
+DS-A,unshifted,60,1000,Asymmetric CQR,168,80.8080808080808
+DS-A,unshifted,60,1000,Asymmetric CQR,181,64.91228070175438
+DS-A,unshifted,60,1000,Asymmetric CQR,184,49.00398406374502
+DS-A,unshifted,60,1000,Asymmetric CQR,191,92.22222222222223
+DS-A,unshifted,60,1000,Asymmetric CQR,194,43.75
+DS-A,unshifted,60,1000,Asymmetric CQR,200,77.77777777777779
+DS-A,unshifted,60,1000,Asymmetric CQR,201,62.903225806451616
+DS-A,unshifted,60,1000,Asymmetric CQR,202,83.44827586206897
+DS-A,unshifted,60,1000,Asymmetric CQR,217,92.5925925925926
+DS-A,unshifted,60,1000,Asymmetric CQR,234,56.36363636363636
+DS-A,unshifted,60,1000,Asymmetric CQR,237,87.82608695652175
+DS-A,unshifted,60,1000,Asymmetric CQR,240,20.8955223880597
+DS-A,unshifted,60,1000,Asymmetric CQR,245,61.32075471698113
+DS-A,unshifted,60,1000,Balanced Engine CQR,17,47.94520547945205
+DS-A,unshifted,60,1000,Balanced Engine CQR,25,84.05797101449275
+DS-A,unshifted,60,1000,Balanced Engine CQR,26,87.2340425531915
+DS-A,unshifted,60,1000,Balanced Engine CQR,31,100.0
+DS-A,unshifted,60,1000,Balanced Engine CQR,34,86.3905325443787
+DS-A,unshifted,60,1000,Balanced Engine CQR,39,75.47169811320755
+DS-A,unshifted,60,1000,Balanced Engine CQR,46,100.0
+DS-A,unshifted,60,1000,Balanced Engine CQR,70,90.32258064516128
+DS-A,unshifted,60,1000,Balanced Engine CQR,85,79.375
+DS-A,unshifted,60,1000,Balanced Engine CQR,105,66.23376623376623
+DS-A,unshifted,60,1000,Balanced Engine CQR,109,95.16908212560386
+DS-A,unshifted,60,1000,Balanced Engine CQR,112,96.19047619047619
+DS-A,unshifted,60,1000,Balanced Engine CQR,113,94.56521739130434
+DS-A,unshifted,60,1000,Balanced Engine CQR,115,45.09803921568628
+DS-A,unshifted,60,1000,Balanced Engine CQR,118,86.94444444444444
+DS-A,unshifted,60,1000,Balanced Engine CQR,119,98.93617021276596
+DS-A,unshifted,60,1000,Balanced Engine CQR,120,90.21739130434783
+DS-A,unshifted,60,1000,Balanced Engine CQR,126,100.0
+DS-A,unshifted,60,1000,Balanced Engine CQR,133,99.68652037617555
+DS-A,unshifted,60,1000,Balanced Engine CQR,138,98.76543209876543
+DS-A,unshifted,60,1000,Balanced Engine CQR,140,96.72131147540983
+DS-A,unshifted,60,1000,Balanced Engine CQR,156,38.333333333333336
+DS-A,unshifted,60,1000,Balanced Engine CQR,159,85.14285714285714
+DS-A,unshifted,60,1000,Balanced Engine CQR,160,75.53191489361703
+DS-A,unshifted,60,1000,Balanced Engine CQR,163,90.47619047619048
+DS-A,unshifted,60,1000,Balanced Engine CQR,168,92.92929292929293
+DS-A,unshifted,60,1000,Balanced Engine CQR,181,84.21052631578947
+DS-A,unshifted,60,1000,Balanced Engine CQR,184,59.36254980079681
+DS-A,unshifted,60,1000,Balanced Engine CQR,191,97.77777777777777
+DS-A,unshifted,60,1000,Balanced Engine CQR,194,67.1875
+DS-A,unshifted,60,1000,Balanced Engine CQR,200,82.05128205128204
+DS-A,unshifted,60,1000,Balanced Engine CQR,201,87.09677419354838
+DS-A,unshifted,60,1000,Balanced Engine CQR,202,94.48275862068965
+DS-A,unshifted,60,1000,Balanced Engine CQR,217,99.07407407407408
+DS-A,unshifted,60,1000,Balanced Engine CQR,234,78.18181818181819
+DS-A,unshifted,60,1000,Balanced Engine CQR,237,97.3913043478261
+DS-A,unshifted,60,1000,Balanced Engine CQR,240,55.223880597014926
+DS-A,unshifted,60,1000,Balanced Engine CQR,245,78.30188679245283
+DS-B,shifted,30,42,Asymmetric CQR,17,23.52941176470588
+DS-B,shifted,30,42,Asymmetric CQR,25,44.44444444444444
+DS-B,shifted,30,42,Asymmetric CQR,26,66.10169491525424
+DS-B,shifted,30,42,Asymmetric CQR,31,97.5
+DS-B,shifted,30,42,Asymmetric CQR,34,60.0
+DS-B,shifted,30,42,Asymmetric CQR,39,36.666666666666664
+DS-B,shifted,30,42,Asymmetric CQR,46,100.0
+DS-B,shifted,30,42,Asymmetric CQR,70,53.57142857142857
+DS-B,shifted,30,42,Asymmetric CQR,85,80.55555555555556
+DS-B,shifted,30,42,Asymmetric CQR,105,40.909090909090914
+DS-B,shifted,30,42,Asymmetric CQR,109,100.0
+DS-B,shifted,30,42,Asymmetric CQR,112,93.44262295081968
+DS-B,shifted,30,42,Asymmetric CQR,113,90.9090909090909
+DS-B,shifted,30,42,Asymmetric CQR,115,46.15384615384615
+DS-B,shifted,30,42,Asymmetric CQR,118,72.72727272727273
+DS-B,shifted,30,42,Asymmetric CQR,119,100.0
+DS-B,shifted,30,42,Asymmetric CQR,120,39.285714285714285
+DS-B,shifted,30,42,Asymmetric CQR,126,98.07692307692307
+DS-B,shifted,30,42,Asymmetric CQR,133,98.87640449438202
+DS-B,shifted,30,42,Asymmetric CQR,138,100.0
+DS-B,shifted,30,42,Asymmetric CQR,140,73.46938775510205
+DS-B,shifted,30,42,Asymmetric CQR,156,13.333333333333334
+DS-B,shifted,30,42,Asymmetric CQR,159,71.05263157894737
+DS-B,shifted,30,42,Asymmetric CQR,160,63.33333333333333
+DS-B,shifted,30,42,Asymmetric CQR,163,65.85365853658537
+DS-B,shifted,30,42,Asymmetric CQR,168,95.83333333333334
+DS-B,shifted,30,42,Asymmetric CQR,181,57.14285714285714
+DS-B,shifted,30,42,Asymmetric CQR,184,46.15384615384615
+DS-B,shifted,30,42,Asymmetric CQR,191,100.0
+DS-B,shifted,30,42,Asymmetric CQR,194,66.66666666666666
+DS-B,shifted,30,42,Asymmetric CQR,200,63.63636363636363
+DS-B,shifted,30,42,Asymmetric CQR,201,50.0
+DS-B,shifted,30,42,Asymmetric CQR,202,76.47058823529412
+DS-B,shifted,30,42,Asymmetric CQR,217,87.09677419354838
+DS-B,shifted,30,42,Asymmetric CQR,234,78.125
+DS-B,shifted,30,42,Asymmetric CQR,237,96.96969696969697
+DS-B,shifted,30,42,Asymmetric CQR,240,0.0
+DS-B,shifted,30,42,Asymmetric CQR,245,50.0
+DS-B,shifted,30,42,Balanced Engine CQR,17,41.17647058823529
+DS-B,shifted,30,42,Balanced Engine CQR,25,88.88888888888889
+DS-B,shifted,30,42,Balanced Engine CQR,26,96.61016949152543
+DS-B,shifted,30,42,Balanced Engine CQR,31,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,34,88.57142857142857
+DS-B,shifted,30,42,Balanced Engine CQR,39,70.0
+DS-B,shifted,30,42,Balanced Engine CQR,46,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,70,89.28571428571429
+DS-B,shifted,30,42,Balanced Engine CQR,85,97.22222222222221
+DS-B,shifted,30,42,Balanced Engine CQR,105,81.81818181818183
+DS-B,shifted,30,42,Balanced Engine CQR,109,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,112,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,113,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,115,84.61538461538461
+DS-B,shifted,30,42,Balanced Engine CQR,118,88.88888888888889
+DS-B,shifted,30,42,Balanced Engine CQR,119,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,120,89.28571428571429
+DS-B,shifted,30,42,Balanced Engine CQR,126,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,133,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,138,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,140,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,156,40.0
+DS-B,shifted,30,42,Balanced Engine CQR,159,84.21052631578947
+DS-B,shifted,30,42,Balanced Engine CQR,160,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,163,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,168,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,181,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,184,58.46153846153847
+DS-B,shifted,30,42,Balanced Engine CQR,191,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,194,76.66666666666667
+DS-B,shifted,30,42,Balanced Engine CQR,200,81.81818181818183
+DS-B,shifted,30,42,Balanced Engine CQR,201,75.0
+DS-B,shifted,30,42,Balanced Engine CQR,202,97.05882352941177
+DS-B,shifted,30,42,Balanced Engine CQR,217,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,234,96.875
+DS-B,shifted,30,42,Balanced Engine CQR,237,100.0
+DS-B,shifted,30,42,Balanced Engine CQR,240,27.27272727272727
+DS-B,shifted,30,42,Balanced Engine CQR,245,75.0
+DS-B,shifted,30,123,Asymmetric CQR,17,23.52941176470588
+DS-B,shifted,30,123,Asymmetric CQR,25,66.66666666666666
+DS-B,shifted,30,123,Asymmetric CQR,26,54.23728813559322
+DS-B,shifted,30,123,Asymmetric CQR,31,85.0
+DS-B,shifted,30,123,Asymmetric CQR,34,45.714285714285715
+DS-B,shifted,30,123,Asymmetric CQR,39,56.666666666666664
+DS-B,shifted,30,123,Asymmetric CQR,46,100.0
+DS-B,shifted,30,123,Asymmetric CQR,70,57.14285714285714
+DS-B,shifted,30,123,Asymmetric CQR,85,38.88888888888889
+DS-B,shifted,30,123,Asymmetric CQR,105,50.0
+DS-B,shifted,30,123,Asymmetric CQR,109,100.0
+DS-B,shifted,30,123,Asymmetric CQR,112,85.24590163934425
+DS-B,shifted,30,123,Asymmetric CQR,113,86.36363636363636
+DS-B,shifted,30,123,Asymmetric CQR,115,23.076923076923077
+DS-B,shifted,30,123,Asymmetric CQR,118,72.72727272727273
+DS-B,shifted,30,123,Asymmetric CQR,119,86.95652173913044
+DS-B,shifted,30,123,Asymmetric CQR,120,39.285714285714285
+DS-B,shifted,30,123,Asymmetric CQR,126,92.3076923076923
+DS-B,shifted,30,123,Asymmetric CQR,133,100.0
+DS-B,shifted,30,123,Asymmetric CQR,138,100.0
+DS-B,shifted,30,123,Asymmetric CQR,140,93.87755102040816
+DS-B,shifted,30,123,Asymmetric CQR,156,40.0
+DS-B,shifted,30,123,Asymmetric CQR,159,68.42105263157895
+DS-B,shifted,30,123,Asymmetric CQR,160,76.66666666666667
+DS-B,shifted,30,123,Asymmetric CQR,163,70.73170731707317
+DS-B,shifted,30,123,Asymmetric CQR,168,62.5
+DS-B,shifted,30,123,Asymmetric CQR,181,42.857142857142854
+DS-B,shifted,30,123,Asymmetric CQR,184,53.84615384615385
+DS-B,shifted,30,123,Asymmetric CQR,191,100.0
+DS-B,shifted,30,123,Asymmetric CQR,194,56.666666666666664
+DS-B,shifted,30,123,Asymmetric CQR,200,66.66666666666666
+DS-B,shifted,30,123,Asymmetric CQR,201,56.666666666666664
+DS-B,shifted,30,123,Asymmetric CQR,202,79.41176470588235
+DS-B,shifted,30,123,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,30,123,Asymmetric CQR,234,78.125
+DS-B,shifted,30,123,Asymmetric CQR,237,81.81818181818183
+DS-B,shifted,30,123,Asymmetric CQR,240,18.181818181818183
+DS-B,shifted,30,123,Asymmetric CQR,245,50.0
+DS-B,shifted,30,123,Balanced Engine CQR,17,58.82352941176471
+DS-B,shifted,30,123,Balanced Engine CQR,25,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,26,81.35593220338984
+DS-B,shifted,30,123,Balanced Engine CQR,31,97.5
+DS-B,shifted,30,123,Balanced Engine CQR,34,74.28571428571429
+DS-B,shifted,30,123,Balanced Engine CQR,39,63.33333333333333
+DS-B,shifted,30,123,Balanced Engine CQR,46,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,70,92.85714285714286
+DS-B,shifted,30,123,Balanced Engine CQR,85,66.66666666666666
+DS-B,shifted,30,123,Balanced Engine CQR,105,81.81818181818183
+DS-B,shifted,30,123,Balanced Engine CQR,109,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,112,98.36065573770492
+DS-B,shifted,30,123,Balanced Engine CQR,113,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,115,76.92307692307693
+DS-B,shifted,30,123,Balanced Engine CQR,118,80.8080808080808
+DS-B,shifted,30,123,Balanced Engine CQR,119,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,120,46.42857142857143
+DS-B,shifted,30,123,Balanced Engine CQR,126,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,133,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,138,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,140,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,156,46.666666666666664
+DS-B,shifted,30,123,Balanced Engine CQR,159,81.57894736842105
+DS-B,shifted,30,123,Balanced Engine CQR,160,90.0
+DS-B,shifted,30,123,Balanced Engine CQR,163,87.8048780487805
+DS-B,shifted,30,123,Balanced Engine CQR,168,95.83333333333334
+DS-B,shifted,30,123,Balanced Engine CQR,181,71.42857142857143
+DS-B,shifted,30,123,Balanced Engine CQR,184,63.07692307692307
+DS-B,shifted,30,123,Balanced Engine CQR,191,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,194,86.66666666666667
+DS-B,shifted,30,123,Balanced Engine CQR,200,81.81818181818183
+DS-B,shifted,30,123,Balanced Engine CQR,201,86.66666666666667
+DS-B,shifted,30,123,Balanced Engine CQR,202,94.11764705882352
+DS-B,shifted,30,123,Balanced Engine CQR,217,100.0
+DS-B,shifted,30,123,Balanced Engine CQR,234,96.875
+DS-B,shifted,30,123,Balanced Engine CQR,237,93.93939393939394
+DS-B,shifted,30,123,Balanced Engine CQR,240,54.54545454545454
+DS-B,shifted,30,123,Balanced Engine CQR,245,81.25
+DS-B,shifted,30,456,Asymmetric CQR,17,11.76470588235294
+DS-B,shifted,30,456,Asymmetric CQR,25,38.88888888888889
+DS-B,shifted,30,456,Asymmetric CQR,26,72.88135593220339
+DS-B,shifted,30,456,Asymmetric CQR,31,95.0
+DS-B,shifted,30,456,Asymmetric CQR,34,82.85714285714286
+DS-B,shifted,30,456,Asymmetric CQR,39,36.666666666666664
+DS-B,shifted,30,456,Asymmetric CQR,46,97.95918367346938
+DS-B,shifted,30,456,Asymmetric CQR,70,50.0
+DS-B,shifted,30,456,Asymmetric CQR,85,69.44444444444444
+DS-B,shifted,30,456,Asymmetric CQR,105,36.36363636363637
+DS-B,shifted,30,456,Asymmetric CQR,109,95.83333333333334
+DS-B,shifted,30,456,Asymmetric CQR,112,81.9672131147541
+DS-B,shifted,30,456,Asymmetric CQR,113,86.36363636363636
+DS-B,shifted,30,456,Asymmetric CQR,115,30.76923076923077
+DS-B,shifted,30,456,Asymmetric CQR,118,70.70707070707071
+DS-B,shifted,30,456,Asymmetric CQR,119,95.65217391304348
+DS-B,shifted,30,456,Asymmetric CQR,120,39.285714285714285
+DS-B,shifted,30,456,Asymmetric CQR,126,98.07692307692307
+DS-B,shifted,30,456,Asymmetric CQR,133,98.87640449438202
+DS-B,shifted,30,456,Asymmetric CQR,138,85.71428571428571
+DS-B,shifted,30,456,Asymmetric CQR,140,73.46938775510205
+DS-B,shifted,30,456,Asymmetric CQR,156,6.666666666666667
+DS-B,shifted,30,456,Asymmetric CQR,159,71.05263157894737
+DS-B,shifted,30,456,Asymmetric CQR,160,66.66666666666666
+DS-B,shifted,30,456,Asymmetric CQR,163,43.90243902439025
+DS-B,shifted,30,456,Asymmetric CQR,168,95.83333333333334
+DS-B,shifted,30,456,Asymmetric CQR,181,21.428571428571427
+DS-B,shifted,30,456,Asymmetric CQR,184,50.76923076923077
+DS-B,shifted,30,456,Asymmetric CQR,191,100.0
+DS-B,shifted,30,456,Asymmetric CQR,194,50.0
+DS-B,shifted,30,456,Asymmetric CQR,200,69.6969696969697
+DS-B,shifted,30,456,Asymmetric CQR,201,48.333333333333336
+DS-B,shifted,30,456,Asymmetric CQR,202,79.41176470588235
+DS-B,shifted,30,456,Asymmetric CQR,217,93.54838709677419
+DS-B,shifted,30,456,Asymmetric CQR,234,87.5
+DS-B,shifted,30,456,Asymmetric CQR,237,87.87878787878788
+DS-B,shifted,30,456,Asymmetric CQR,240,9.090909090909092
+DS-B,shifted,30,456,Asymmetric CQR,245,46.875
+DS-B,shifted,30,456,Balanced Engine CQR,17,35.294117647058826
+DS-B,shifted,30,456,Balanced Engine CQR,25,72.22222222222221
+DS-B,shifted,30,456,Balanced Engine CQR,26,88.13559322033898
+DS-B,shifted,30,456,Balanced Engine CQR,31,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,34,91.42857142857143
+DS-B,shifted,30,456,Balanced Engine CQR,39,56.666666666666664
+DS-B,shifted,30,456,Balanced Engine CQR,46,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,70,89.28571428571429
+DS-B,shifted,30,456,Balanced Engine CQR,85,83.33333333333334
+DS-B,shifted,30,456,Balanced Engine CQR,105,54.54545454545454
+DS-B,shifted,30,456,Balanced Engine CQR,109,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,112,98.36065573770492
+DS-B,shifted,30,456,Balanced Engine CQR,113,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,115,46.15384615384615
+DS-B,shifted,30,456,Balanced Engine CQR,118,83.83838383838383
+DS-B,shifted,30,456,Balanced Engine CQR,119,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,120,57.14285714285714
+DS-B,shifted,30,456,Balanced Engine CQR,126,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,133,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,138,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,140,97.95918367346938
+DS-B,shifted,30,456,Balanced Engine CQR,156,33.33333333333333
+DS-B,shifted,30,456,Balanced Engine CQR,159,84.21052631578947
+DS-B,shifted,30,456,Balanced Engine CQR,160,76.66666666666667
+DS-B,shifted,30,456,Balanced Engine CQR,163,85.36585365853658
+DS-B,shifted,30,456,Balanced Engine CQR,168,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,181,57.14285714285714
+DS-B,shifted,30,456,Balanced Engine CQR,184,56.92307692307692
+DS-B,shifted,30,456,Balanced Engine CQR,191,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,194,73.33333333333333
+DS-B,shifted,30,456,Balanced Engine CQR,200,87.87878787878788
+DS-B,shifted,30,456,Balanced Engine CQR,201,73.33333333333333
+DS-B,shifted,30,456,Balanced Engine CQR,202,94.11764705882352
+DS-B,shifted,30,456,Balanced Engine CQR,217,96.7741935483871
+DS-B,shifted,30,456,Balanced Engine CQR,234,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,237,100.0
+DS-B,shifted,30,456,Balanced Engine CQR,240,27.27272727272727
+DS-B,shifted,30,456,Balanced Engine CQR,245,65.625
+DS-B,shifted,30,789,Asymmetric CQR,17,0.0
+DS-B,shifted,30,789,Asymmetric CQR,25,38.88888888888889
+DS-B,shifted,30,789,Asymmetric CQR,26,55.932203389830505
+DS-B,shifted,30,789,Asymmetric CQR,31,82.5
+DS-B,shifted,30,789,Asymmetric CQR,34,65.71428571428571
+DS-B,shifted,30,789,Asymmetric CQR,39,30.0
+DS-B,shifted,30,789,Asymmetric CQR,46,95.91836734693877
+DS-B,shifted,30,789,Asymmetric CQR,70,57.14285714285714
+DS-B,shifted,30,789,Asymmetric CQR,85,58.333333333333336
+DS-B,shifted,30,789,Asymmetric CQR,105,40.909090909090914
+DS-B,shifted,30,789,Asymmetric CQR,109,100.0
+DS-B,shifted,30,789,Asymmetric CQR,112,83.60655737704919
+DS-B,shifted,30,789,Asymmetric CQR,113,72.72727272727273
+DS-B,shifted,30,789,Asymmetric CQR,115,38.46153846153847
+DS-B,shifted,30,789,Asymmetric CQR,118,73.73737373737373
+DS-B,shifted,30,789,Asymmetric CQR,119,95.65217391304348
+DS-B,shifted,30,789,Asymmetric CQR,120,32.142857142857146
+DS-B,shifted,30,789,Asymmetric CQR,126,94.23076923076923
+DS-B,shifted,30,789,Asymmetric CQR,133,91.01123595505618
+DS-B,shifted,30,789,Asymmetric CQR,138,85.71428571428571
+DS-B,shifted,30,789,Asymmetric CQR,140,81.63265306122449
+DS-B,shifted,30,789,Asymmetric CQR,156,33.33333333333333
+DS-B,shifted,30,789,Asymmetric CQR,159,71.05263157894737
+DS-B,shifted,30,789,Asymmetric CQR,160,73.33333333333333
+DS-B,shifted,30,789,Asymmetric CQR,163,21.951219512195124
+DS-B,shifted,30,789,Asymmetric CQR,168,83.33333333333334
+DS-B,shifted,30,789,Asymmetric CQR,181,21.428571428571427
+DS-B,shifted,30,789,Asymmetric CQR,184,49.23076923076923
+DS-B,shifted,30,789,Asymmetric CQR,191,97.82608695652173
+DS-B,shifted,30,789,Asymmetric CQR,194,56.666666666666664
+DS-B,shifted,30,789,Asymmetric CQR,200,60.60606060606061
+DS-B,shifted,30,789,Asymmetric CQR,201,56.666666666666664
+DS-B,shifted,30,789,Asymmetric CQR,202,79.41176470588235
+DS-B,shifted,30,789,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,30,789,Asymmetric CQR,234,65.625
+DS-B,shifted,30,789,Asymmetric CQR,237,90.9090909090909
+DS-B,shifted,30,789,Asymmetric CQR,240,0.0
+DS-B,shifted,30,789,Asymmetric CQR,245,46.875
+DS-B,shifted,30,789,Balanced Engine CQR,17,35.294117647058826
+DS-B,shifted,30,789,Balanced Engine CQR,25,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,26,79.66101694915254
+DS-B,shifted,30,789,Balanced Engine CQR,31,97.5
+DS-B,shifted,30,789,Balanced Engine CQR,34,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,39,63.33333333333333
+DS-B,shifted,30,789,Balanced Engine CQR,46,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,70,92.85714285714286
+DS-B,shifted,30,789,Balanced Engine CQR,85,91.66666666666666
+DS-B,shifted,30,789,Balanced Engine CQR,105,72.72727272727273
+DS-B,shifted,30,789,Balanced Engine CQR,109,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,112,96.72131147540983
+DS-B,shifted,30,789,Balanced Engine CQR,113,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,115,38.46153846153847
+DS-B,shifted,30,789,Balanced Engine CQR,118,79.7979797979798
+DS-B,shifted,30,789,Balanced Engine CQR,119,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,120,67.85714285714286
+DS-B,shifted,30,789,Balanced Engine CQR,126,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,133,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,138,95.23809523809523
+DS-B,shifted,30,789,Balanced Engine CQR,140,93.87755102040816
+DS-B,shifted,30,789,Balanced Engine CQR,156,33.33333333333333
+DS-B,shifted,30,789,Balanced Engine CQR,159,84.21052631578947
+DS-B,shifted,30,789,Balanced Engine CQR,160,83.33333333333334
+DS-B,shifted,30,789,Balanced Engine CQR,163,68.29268292682927
+DS-B,shifted,30,789,Balanced Engine CQR,168,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,181,42.857142857142854
+DS-B,shifted,30,789,Balanced Engine CQR,184,56.92307692307692
+DS-B,shifted,30,789,Balanced Engine CQR,191,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,194,86.66666666666667
+DS-B,shifted,30,789,Balanced Engine CQR,200,90.9090909090909
+DS-B,shifted,30,789,Balanced Engine CQR,201,71.66666666666667
+DS-B,shifted,30,789,Balanced Engine CQR,202,97.05882352941177
+DS-B,shifted,30,789,Balanced Engine CQR,217,100.0
+DS-B,shifted,30,789,Balanced Engine CQR,234,84.375
+DS-B,shifted,30,789,Balanced Engine CQR,237,96.96969696969697
+DS-B,shifted,30,789,Balanced Engine CQR,240,36.36363636363637
+DS-B,shifted,30,789,Balanced Engine CQR,245,59.375
+DS-B,shifted,30,1000,Asymmetric CQR,17,29.411764705882355
+DS-B,shifted,30,1000,Asymmetric CQR,25,44.44444444444444
+DS-B,shifted,30,1000,Asymmetric CQR,26,67.79661016949152
+DS-B,shifted,30,1000,Asymmetric CQR,31,92.5
+DS-B,shifted,30,1000,Asymmetric CQR,34,74.28571428571429
+DS-B,shifted,30,1000,Asymmetric CQR,39,43.333333333333336
+DS-B,shifted,30,1000,Asymmetric CQR,46,97.95918367346938
+DS-B,shifted,30,1000,Asymmetric CQR,70,46.42857142857143
+DS-B,shifted,30,1000,Asymmetric CQR,85,63.888888888888886
+DS-B,shifted,30,1000,Asymmetric CQR,105,45.45454545454545
+DS-B,shifted,30,1000,Asymmetric CQR,109,100.0
+DS-B,shifted,30,1000,Asymmetric CQR,112,75.40983606557377
+DS-B,shifted,30,1000,Asymmetric CQR,113,68.18181818181817
+DS-B,shifted,30,1000,Asymmetric CQR,115,61.53846153846154
+DS-B,shifted,30,1000,Asymmetric CQR,118,66.66666666666666
+DS-B,shifted,30,1000,Asymmetric CQR,119,82.6086956521739
+DS-B,shifted,30,1000,Asymmetric CQR,120,42.857142857142854
+DS-B,shifted,30,1000,Asymmetric CQR,126,96.15384615384616
+DS-B,shifted,30,1000,Asymmetric CQR,133,96.62921348314607
+DS-B,shifted,30,1000,Asymmetric CQR,138,80.95238095238095
+DS-B,shifted,30,1000,Asymmetric CQR,140,69.38775510204081
+DS-B,shifted,30,1000,Asymmetric CQR,156,20.0
+DS-B,shifted,30,1000,Asymmetric CQR,159,76.31578947368422
+DS-B,shifted,30,1000,Asymmetric CQR,160,60.0
+DS-B,shifted,30,1000,Asymmetric CQR,163,48.78048780487805
+DS-B,shifted,30,1000,Asymmetric CQR,168,100.0
+DS-B,shifted,30,1000,Asymmetric CQR,181,14.285714285714285
+DS-B,shifted,30,1000,Asymmetric CQR,184,44.61538461538462
+DS-B,shifted,30,1000,Asymmetric CQR,191,100.0
+DS-B,shifted,30,1000,Asymmetric CQR,194,23.333333333333332
+DS-B,shifted,30,1000,Asymmetric CQR,200,69.6969696969697
+DS-B,shifted,30,1000,Asymmetric CQR,201,31.666666666666664
+DS-B,shifted,30,1000,Asymmetric CQR,202,82.35294117647058
+DS-B,shifted,30,1000,Asymmetric CQR,217,87.09677419354838
+DS-B,shifted,30,1000,Asymmetric CQR,234,87.5
+DS-B,shifted,30,1000,Asymmetric CQR,237,81.81818181818183
+DS-B,shifted,30,1000,Asymmetric CQR,240,27.27272727272727
+DS-B,shifted,30,1000,Asymmetric CQR,245,53.125
+DS-B,shifted,30,1000,Balanced Engine CQR,17,47.05882352941176
+DS-B,shifted,30,1000,Balanced Engine CQR,25,72.22222222222221
+DS-B,shifted,30,1000,Balanced Engine CQR,26,89.83050847457628
+DS-B,shifted,30,1000,Balanced Engine CQR,31,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,34,97.14285714285714
+DS-B,shifted,30,1000,Balanced Engine CQR,39,66.66666666666666
+DS-B,shifted,30,1000,Balanced Engine CQR,46,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,70,78.57142857142857
+DS-B,shifted,30,1000,Balanced Engine CQR,85,91.66666666666666
+DS-B,shifted,30,1000,Balanced Engine CQR,105,54.54545454545454
+DS-B,shifted,30,1000,Balanced Engine CQR,109,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,112,96.72131147540983
+DS-B,shifted,30,1000,Balanced Engine CQR,113,90.9090909090909
+DS-B,shifted,30,1000,Balanced Engine CQR,115,61.53846153846154
+DS-B,shifted,30,1000,Balanced Engine CQR,118,77.77777777777779
+DS-B,shifted,30,1000,Balanced Engine CQR,119,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,120,64.28571428571429
+DS-B,shifted,30,1000,Balanced Engine CQR,126,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,133,98.87640449438202
+DS-B,shifted,30,1000,Balanced Engine CQR,138,95.23809523809523
+DS-B,shifted,30,1000,Balanced Engine CQR,140,93.87755102040816
+DS-B,shifted,30,1000,Balanced Engine CQR,156,20.0
+DS-B,shifted,30,1000,Balanced Engine CQR,159,86.8421052631579
+DS-B,shifted,30,1000,Balanced Engine CQR,160,76.66666666666667
+DS-B,shifted,30,1000,Balanced Engine CQR,163,78.04878048780488
+DS-B,shifted,30,1000,Balanced Engine CQR,168,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,181,28.57142857142857
+DS-B,shifted,30,1000,Balanced Engine CQR,184,55.38461538461539
+DS-B,shifted,30,1000,Balanced Engine CQR,191,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,194,70.0
+DS-B,shifted,30,1000,Balanced Engine CQR,200,81.81818181818183
+DS-B,shifted,30,1000,Balanced Engine CQR,201,76.66666666666667
+DS-B,shifted,30,1000,Balanced Engine CQR,202,94.11764705882352
+DS-B,shifted,30,1000,Balanced Engine CQR,217,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,234,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,237,100.0
+DS-B,shifted,30,1000,Balanced Engine CQR,240,27.27272727272727
+DS-B,shifted,30,1000,Balanced Engine CQR,245,59.375
+DS-B,shifted,60,42,Asymmetric CQR,17,29.411764705882355
+DS-B,shifted,60,42,Asymmetric CQR,25,77.77777777777779
+DS-B,shifted,60,42,Asymmetric CQR,26,81.35593220338984
+DS-B,shifted,60,42,Asymmetric CQR,31,82.5
+DS-B,shifted,60,42,Asymmetric CQR,34,80.0
+DS-B,shifted,60,42,Asymmetric CQR,39,53.333333333333336
+DS-B,shifted,60,42,Asymmetric CQR,46,97.95918367346938
+DS-B,shifted,60,42,Asymmetric CQR,70,78.57142857142857
+DS-B,shifted,60,42,Asymmetric CQR,85,83.33333333333334
+DS-B,shifted,60,42,Asymmetric CQR,105,40.909090909090914
+DS-B,shifted,60,42,Asymmetric CQR,109,97.91666666666666
+DS-B,shifted,60,42,Asymmetric CQR,112,78.68852459016394
+DS-B,shifted,60,42,Asymmetric CQR,113,72.72727272727273
+DS-B,shifted,60,42,Asymmetric CQR,115,30.76923076923077
+DS-B,shifted,60,42,Asymmetric CQR,118,77.77777777777779
+DS-B,shifted,60,42,Asymmetric CQR,119,86.95652173913044
+DS-B,shifted,60,42,Asymmetric CQR,120,57.14285714285714
+DS-B,shifted,60,42,Asymmetric CQR,126,100.0
+DS-B,shifted,60,42,Asymmetric CQR,133,82.02247191011236
+DS-B,shifted,60,42,Asymmetric CQR,138,95.23809523809523
+DS-B,shifted,60,42,Asymmetric CQR,140,83.6734693877551
+DS-B,shifted,60,42,Asymmetric CQR,156,40.0
+DS-B,shifted,60,42,Asymmetric CQR,159,76.31578947368422
+DS-B,shifted,60,42,Asymmetric CQR,160,96.66666666666667
+DS-B,shifted,60,42,Asymmetric CQR,163,85.36585365853658
+DS-B,shifted,60,42,Asymmetric CQR,168,75.0
+DS-B,shifted,60,42,Asymmetric CQR,181,21.428571428571427
+DS-B,shifted,60,42,Asymmetric CQR,184,56.92307692307692
+DS-B,shifted,60,42,Asymmetric CQR,191,97.82608695652173
+DS-B,shifted,60,42,Asymmetric CQR,194,53.333333333333336
+DS-B,shifted,60,42,Asymmetric CQR,200,84.84848484848484
+DS-B,shifted,60,42,Asymmetric CQR,201,78.33333333333333
+DS-B,shifted,60,42,Asymmetric CQR,202,73.52941176470588
+DS-B,shifted,60,42,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,60,42,Asymmetric CQR,234,50.0
+DS-B,shifted,60,42,Asymmetric CQR,237,87.87878787878788
+DS-B,shifted,60,42,Asymmetric CQR,240,36.36363636363637
+DS-B,shifted,60,42,Asymmetric CQR,245,78.125
+DS-B,shifted,60,42,Balanced Engine CQR,17,35.294117647058826
+DS-B,shifted,60,42,Balanced Engine CQR,25,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,26,88.13559322033898
+DS-B,shifted,60,42,Balanced Engine CQR,31,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,34,91.42857142857143
+DS-B,shifted,60,42,Balanced Engine CQR,39,66.66666666666666
+DS-B,shifted,60,42,Balanced Engine CQR,46,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,70,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,85,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,105,86.36363636363636
+DS-B,shifted,60,42,Balanced Engine CQR,109,97.91666666666666
+DS-B,shifted,60,42,Balanced Engine CQR,112,91.80327868852459
+DS-B,shifted,60,42,Balanced Engine CQR,113,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,115,46.15384615384615
+DS-B,shifted,60,42,Balanced Engine CQR,118,98.98989898989899
+DS-B,shifted,60,42,Balanced Engine CQR,119,91.30434782608695
+DS-B,shifted,60,42,Balanced Engine CQR,120,96.42857142857143
+DS-B,shifted,60,42,Balanced Engine CQR,126,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,133,92.13483146067416
+DS-B,shifted,60,42,Balanced Engine CQR,138,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,140,93.87755102040816
+DS-B,shifted,60,42,Balanced Engine CQR,156,53.333333333333336
+DS-B,shifted,60,42,Balanced Engine CQR,159,89.47368421052632
+DS-B,shifted,60,42,Balanced Engine CQR,160,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,163,97.5609756097561
+DS-B,shifted,60,42,Balanced Engine CQR,168,83.33333333333334
+DS-B,shifted,60,42,Balanced Engine CQR,181,28.57142857142857
+DS-B,shifted,60,42,Balanced Engine CQR,184,63.07692307692307
+DS-B,shifted,60,42,Balanced Engine CQR,191,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,194,86.66666666666667
+DS-B,shifted,60,42,Balanced Engine CQR,200,90.9090909090909
+DS-B,shifted,60,42,Balanced Engine CQR,201,96.66666666666667
+DS-B,shifted,60,42,Balanced Engine CQR,202,85.29411764705883
+DS-B,shifted,60,42,Balanced Engine CQR,217,90.32258064516128
+DS-B,shifted,60,42,Balanced Engine CQR,234,75.0
+DS-B,shifted,60,42,Balanced Engine CQR,237,100.0
+DS-B,shifted,60,42,Balanced Engine CQR,240,54.54545454545454
+DS-B,shifted,60,42,Balanced Engine CQR,245,93.75
+DS-B,shifted,60,123,Asymmetric CQR,17,17.647058823529413
+DS-B,shifted,60,123,Asymmetric CQR,25,22.22222222222222
+DS-B,shifted,60,123,Asymmetric CQR,26,59.32203389830508
+DS-B,shifted,60,123,Asymmetric CQR,31,45.0
+DS-B,shifted,60,123,Asymmetric CQR,34,62.857142857142854
+DS-B,shifted,60,123,Asymmetric CQR,39,53.333333333333336
+DS-B,shifted,60,123,Asymmetric CQR,46,100.0
+DS-B,shifted,60,123,Asymmetric CQR,70,46.42857142857143
+DS-B,shifted,60,123,Asymmetric CQR,85,38.88888888888889
+DS-B,shifted,60,123,Asymmetric CQR,105,27.27272727272727
+DS-B,shifted,60,123,Asymmetric CQR,109,97.91666666666666
+DS-B,shifted,60,123,Asymmetric CQR,112,83.60655737704919
+DS-B,shifted,60,123,Asymmetric CQR,113,86.36363636363636
+DS-B,shifted,60,123,Asymmetric CQR,115,53.84615384615385
+DS-B,shifted,60,123,Asymmetric CQR,118,79.7979797979798
+DS-B,shifted,60,123,Asymmetric CQR,119,86.95652173913044
+DS-B,shifted,60,123,Asymmetric CQR,120,32.142857142857146
+DS-B,shifted,60,123,Asymmetric CQR,126,94.23076923076923
+DS-B,shifted,60,123,Asymmetric CQR,133,100.0
+DS-B,shifted,60,123,Asymmetric CQR,138,61.904761904761905
+DS-B,shifted,60,123,Asymmetric CQR,140,83.6734693877551
+DS-B,shifted,60,123,Asymmetric CQR,156,20.0
+DS-B,shifted,60,123,Asymmetric CQR,159,71.05263157894737
+DS-B,shifted,60,123,Asymmetric CQR,160,66.66666666666666
+DS-B,shifted,60,123,Asymmetric CQR,163,73.17073170731707
+DS-B,shifted,60,123,Asymmetric CQR,168,87.5
+DS-B,shifted,60,123,Asymmetric CQR,181,78.57142857142857
+DS-B,shifted,60,123,Asymmetric CQR,184,64.61538461538461
+DS-B,shifted,60,123,Asymmetric CQR,191,100.0
+DS-B,shifted,60,123,Asymmetric CQR,194,50.0
+DS-B,shifted,60,123,Asymmetric CQR,200,81.81818181818183
+DS-B,shifted,60,123,Asymmetric CQR,201,41.66666666666667
+DS-B,shifted,60,123,Asymmetric CQR,202,85.29411764705883
+DS-B,shifted,60,123,Asymmetric CQR,217,90.32258064516128
+DS-B,shifted,60,123,Asymmetric CQR,234,81.25
+DS-B,shifted,60,123,Asymmetric CQR,237,69.6969696969697
+DS-B,shifted,60,123,Asymmetric CQR,240,54.54545454545454
+DS-B,shifted,60,123,Asymmetric CQR,245,62.5
+DS-B,shifted,60,123,Balanced Engine CQR,17,70.58823529411765
+DS-B,shifted,60,123,Balanced Engine CQR,25,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,26,79.66101694915254
+DS-B,shifted,60,123,Balanced Engine CQR,31,57.49999999999999
+DS-B,shifted,60,123,Balanced Engine CQR,34,82.85714285714286
+DS-B,shifted,60,123,Balanced Engine CQR,39,80.0
+DS-B,shifted,60,123,Balanced Engine CQR,46,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,70,89.28571428571429
+DS-B,shifted,60,123,Balanced Engine CQR,85,50.0
+DS-B,shifted,60,123,Balanced Engine CQR,105,72.72727272727273
+DS-B,shifted,60,123,Balanced Engine CQR,109,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,112,95.08196721311475
+DS-B,shifted,60,123,Balanced Engine CQR,113,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,115,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,118,87.87878787878788
+DS-B,shifted,60,123,Balanced Engine CQR,119,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,120,78.57142857142857
+DS-B,shifted,60,123,Balanced Engine CQR,126,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,133,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,138,95.23809523809523
+DS-B,shifted,60,123,Balanced Engine CQR,140,93.87755102040816
+DS-B,shifted,60,123,Balanced Engine CQR,156,46.666666666666664
+DS-B,shifted,60,123,Balanced Engine CQR,159,92.10526315789474
+DS-B,shifted,60,123,Balanced Engine CQR,160,93.33333333333333
+DS-B,shifted,60,123,Balanced Engine CQR,163,87.8048780487805
+DS-B,shifted,60,123,Balanced Engine CQR,168,95.83333333333334
+DS-B,shifted,60,123,Balanced Engine CQR,181,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,184,69.23076923076923
+DS-B,shifted,60,123,Balanced Engine CQR,191,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,194,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,200,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,201,53.333333333333336
+DS-B,shifted,60,123,Balanced Engine CQR,202,94.11764705882352
+DS-B,shifted,60,123,Balanced Engine CQR,217,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,234,100.0
+DS-B,shifted,60,123,Balanced Engine CQR,237,72.72727272727273
+DS-B,shifted,60,123,Balanced Engine CQR,240,72.72727272727273
+DS-B,shifted,60,123,Balanced Engine CQR,245,100.0
+DS-B,shifted,60,456,Asymmetric CQR,17,11.76470588235294
+DS-B,shifted,60,456,Asymmetric CQR,25,44.44444444444444
+DS-B,shifted,60,456,Asymmetric CQR,26,74.57627118644068
+DS-B,shifted,60,456,Asymmetric CQR,31,75.0
+DS-B,shifted,60,456,Asymmetric CQR,34,60.0
+DS-B,shifted,60,456,Asymmetric CQR,39,70.0
+DS-B,shifted,60,456,Asymmetric CQR,46,83.6734693877551
+DS-B,shifted,60,456,Asymmetric CQR,70,75.0
+DS-B,shifted,60,456,Asymmetric CQR,85,75.0
+DS-B,shifted,60,456,Asymmetric CQR,105,59.09090909090909
+DS-B,shifted,60,456,Asymmetric CQR,109,89.58333333333334
+DS-B,shifted,60,456,Asymmetric CQR,112,78.68852459016394
+DS-B,shifted,60,456,Asymmetric CQR,113,81.81818181818183
+DS-B,shifted,60,456,Asymmetric CQR,115,23.076923076923077
+DS-B,shifted,60,456,Asymmetric CQR,118,82.82828282828282
+DS-B,shifted,60,456,Asymmetric CQR,119,78.26086956521739
+DS-B,shifted,60,456,Asymmetric CQR,120,60.71428571428571
+DS-B,shifted,60,456,Asymmetric CQR,126,100.0
+DS-B,shifted,60,456,Asymmetric CQR,133,79.7752808988764
+DS-B,shifted,60,456,Asymmetric CQR,138,66.66666666666666
+DS-B,shifted,60,456,Asymmetric CQR,140,73.46938775510205
+DS-B,shifted,60,456,Asymmetric CQR,156,26.666666666666668
+DS-B,shifted,60,456,Asymmetric CQR,159,94.73684210526315
+DS-B,shifted,60,456,Asymmetric CQR,160,73.33333333333333
+DS-B,shifted,60,456,Asymmetric CQR,163,95.1219512195122
+DS-B,shifted,60,456,Asymmetric CQR,168,70.83333333333334
+DS-B,shifted,60,456,Asymmetric CQR,181,14.285714285714285
+DS-B,shifted,60,456,Asymmetric CQR,184,56.92307692307692
+DS-B,shifted,60,456,Asymmetric CQR,191,97.82608695652173
+DS-B,shifted,60,456,Asymmetric CQR,194,43.333333333333336
+DS-B,shifted,60,456,Asymmetric CQR,200,93.93939393939394
+DS-B,shifted,60,456,Asymmetric CQR,201,75.0
+DS-B,shifted,60,456,Asymmetric CQR,202,73.52941176470588
+DS-B,shifted,60,456,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,60,456,Asymmetric CQR,234,46.875
+DS-B,shifted,60,456,Asymmetric CQR,237,96.96969696969697
+DS-B,shifted,60,456,Asymmetric CQR,240,0.0
+DS-B,shifted,60,456,Asymmetric CQR,245,78.125
+DS-B,shifted,60,456,Balanced Engine CQR,17,29.411764705882355
+DS-B,shifted,60,456,Balanced Engine CQR,25,88.88888888888889
+DS-B,shifted,60,456,Balanced Engine CQR,26,94.91525423728814
+DS-B,shifted,60,456,Balanced Engine CQR,31,92.5
+DS-B,shifted,60,456,Balanced Engine CQR,34,88.57142857142857
+DS-B,shifted,60,456,Balanced Engine CQR,39,80.0
+DS-B,shifted,60,456,Balanced Engine CQR,46,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,70,89.28571428571429
+DS-B,shifted,60,456,Balanced Engine CQR,85,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,105,86.36363636363636
+DS-B,shifted,60,456,Balanced Engine CQR,109,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,112,95.08196721311475
+DS-B,shifted,60,456,Balanced Engine CQR,113,95.45454545454545
+DS-B,shifted,60,456,Balanced Engine CQR,115,30.76923076923077
+DS-B,shifted,60,456,Balanced Engine CQR,118,92.92929292929293
+DS-B,shifted,60,456,Balanced Engine CQR,119,91.30434782608695
+DS-B,shifted,60,456,Balanced Engine CQR,120,85.71428571428571
+DS-B,shifted,60,456,Balanced Engine CQR,126,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,133,92.13483146067416
+DS-B,shifted,60,456,Balanced Engine CQR,138,95.23809523809523
+DS-B,shifted,60,456,Balanced Engine CQR,140,81.63265306122449
+DS-B,shifted,60,456,Balanced Engine CQR,156,33.33333333333333
+DS-B,shifted,60,456,Balanced Engine CQR,159,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,160,96.66666666666667
+DS-B,shifted,60,456,Balanced Engine CQR,163,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,168,91.66666666666666
+DS-B,shifted,60,456,Balanced Engine CQR,181,28.57142857142857
+DS-B,shifted,60,456,Balanced Engine CQR,184,63.07692307692307
+DS-B,shifted,60,456,Balanced Engine CQR,191,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,194,66.66666666666666
+DS-B,shifted,60,456,Balanced Engine CQR,200,96.96969696969697
+DS-B,shifted,60,456,Balanced Engine CQR,201,96.66666666666667
+DS-B,shifted,60,456,Balanced Engine CQR,202,85.29411764705883
+DS-B,shifted,60,456,Balanced Engine CQR,217,90.32258064516128
+DS-B,shifted,60,456,Balanced Engine CQR,234,62.5
+DS-B,shifted,60,456,Balanced Engine CQR,237,100.0
+DS-B,shifted,60,456,Balanced Engine CQR,240,27.27272727272727
+DS-B,shifted,60,456,Balanced Engine CQR,245,84.375
+DS-B,shifted,60,789,Asymmetric CQR,17,23.52941176470588
+DS-B,shifted,60,789,Asymmetric CQR,25,77.77777777777779
+DS-B,shifted,60,789,Asymmetric CQR,26,74.57627118644068
+DS-B,shifted,60,789,Asymmetric CQR,31,82.5
+DS-B,shifted,60,789,Asymmetric CQR,34,65.71428571428571
+DS-B,shifted,60,789,Asymmetric CQR,39,66.66666666666666
+DS-B,shifted,60,789,Asymmetric CQR,46,95.91836734693877
+DS-B,shifted,60,789,Asymmetric CQR,70,60.71428571428571
+DS-B,shifted,60,789,Asymmetric CQR,85,72.22222222222221
+DS-B,shifted,60,789,Asymmetric CQR,105,36.36363636363637
+DS-B,shifted,60,789,Asymmetric CQR,109,91.66666666666666
+DS-B,shifted,60,789,Asymmetric CQR,112,93.44262295081968
+DS-B,shifted,60,789,Asymmetric CQR,113,77.27272727272727
+DS-B,shifted,60,789,Asymmetric CQR,115,30.76923076923077
+DS-B,shifted,60,789,Asymmetric CQR,118,76.76767676767676
+DS-B,shifted,60,789,Asymmetric CQR,119,82.6086956521739
+DS-B,shifted,60,789,Asymmetric CQR,120,50.0
+DS-B,shifted,60,789,Asymmetric CQR,126,98.07692307692307
+DS-B,shifted,60,789,Asymmetric CQR,133,85.39325842696628
+DS-B,shifted,60,789,Asymmetric CQR,138,100.0
+DS-B,shifted,60,789,Asymmetric CQR,140,73.46938775510205
+DS-B,shifted,60,789,Asymmetric CQR,156,20.0
+DS-B,shifted,60,789,Asymmetric CQR,159,89.47368421052632
+DS-B,shifted,60,789,Asymmetric CQR,160,76.66666666666667
+DS-B,shifted,60,789,Asymmetric CQR,163,95.1219512195122
+DS-B,shifted,60,789,Asymmetric CQR,168,83.33333333333334
+DS-B,shifted,60,789,Asymmetric CQR,181,21.428571428571427
+DS-B,shifted,60,789,Asymmetric CQR,184,60.0
+DS-B,shifted,60,789,Asymmetric CQR,191,100.0
+DS-B,shifted,60,789,Asymmetric CQR,194,40.0
+DS-B,shifted,60,789,Asymmetric CQR,200,78.78787878787878
+DS-B,shifted,60,789,Asymmetric CQR,201,73.33333333333333
+DS-B,shifted,60,789,Asymmetric CQR,202,67.64705882352942
+DS-B,shifted,60,789,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,60,789,Asymmetric CQR,234,56.25
+DS-B,shifted,60,789,Asymmetric CQR,237,90.9090909090909
+DS-B,shifted,60,789,Asymmetric CQR,240,18.181818181818183
+DS-B,shifted,60,789,Asymmetric CQR,245,62.5
+DS-B,shifted,60,789,Balanced Engine CQR,17,29.411764705882355
+DS-B,shifted,60,789,Balanced Engine CQR,25,88.88888888888889
+DS-B,shifted,60,789,Balanced Engine CQR,26,84.7457627118644
+DS-B,shifted,60,789,Balanced Engine CQR,31,92.5
+DS-B,shifted,60,789,Balanced Engine CQR,34,88.57142857142857
+DS-B,shifted,60,789,Balanced Engine CQR,39,80.0
+DS-B,shifted,60,789,Balanced Engine CQR,46,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,70,75.0
+DS-B,shifted,60,789,Balanced Engine CQR,85,94.44444444444444
+DS-B,shifted,60,789,Balanced Engine CQR,105,77.27272727272727
+DS-B,shifted,60,789,Balanced Engine CQR,109,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,112,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,113,95.45454545454545
+DS-B,shifted,60,789,Balanced Engine CQR,115,53.84615384615385
+DS-B,shifted,60,789,Balanced Engine CQR,118,93.93939393939394
+DS-B,shifted,60,789,Balanced Engine CQR,119,91.30434782608695
+DS-B,shifted,60,789,Balanced Engine CQR,120,82.14285714285714
+DS-B,shifted,60,789,Balanced Engine CQR,126,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,133,91.01123595505618
+DS-B,shifted,60,789,Balanced Engine CQR,138,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,140,97.95918367346938
+DS-B,shifted,60,789,Balanced Engine CQR,156,33.33333333333333
+DS-B,shifted,60,789,Balanced Engine CQR,159,94.73684210526315
+DS-B,shifted,60,789,Balanced Engine CQR,160,90.0
+DS-B,shifted,60,789,Balanced Engine CQR,163,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,168,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,181,35.714285714285715
+DS-B,shifted,60,789,Balanced Engine CQR,184,64.61538461538461
+DS-B,shifted,60,789,Balanced Engine CQR,191,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,194,63.33333333333333
+DS-B,shifted,60,789,Balanced Engine CQR,200,84.84848484848484
+DS-B,shifted,60,789,Balanced Engine CQR,201,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,202,82.35294117647058
+DS-B,shifted,60,789,Balanced Engine CQR,217,100.0
+DS-B,shifted,60,789,Balanced Engine CQR,234,84.375
+DS-B,shifted,60,789,Balanced Engine CQR,237,93.93939393939394
+DS-B,shifted,60,789,Balanced Engine CQR,240,36.36363636363637
+DS-B,shifted,60,789,Balanced Engine CQR,245,84.375
+DS-B,shifted,60,1000,Asymmetric CQR,17,29.411764705882355
+DS-B,shifted,60,1000,Asymmetric CQR,25,77.77777777777779
+DS-B,shifted,60,1000,Asymmetric CQR,26,50.847457627118644
+DS-B,shifted,60,1000,Asymmetric CQR,31,77.5
+DS-B,shifted,60,1000,Asymmetric CQR,34,54.285714285714285
+DS-B,shifted,60,1000,Asymmetric CQR,39,36.666666666666664
+DS-B,shifted,60,1000,Asymmetric CQR,46,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,70,67.85714285714286
+DS-B,shifted,60,1000,Asymmetric CQR,85,41.66666666666667
+DS-B,shifted,60,1000,Asymmetric CQR,105,54.54545454545454
+DS-B,shifted,60,1000,Asymmetric CQR,109,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,112,68.85245901639344
+DS-B,shifted,60,1000,Asymmetric CQR,113,90.9090909090909
+DS-B,shifted,60,1000,Asymmetric CQR,115,46.15384615384615
+DS-B,shifted,60,1000,Asymmetric CQR,118,75.75757575757575
+DS-B,shifted,60,1000,Asymmetric CQR,119,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,120,35.714285714285715
+DS-B,shifted,60,1000,Asymmetric CQR,126,96.15384615384616
+DS-B,shifted,60,1000,Asymmetric CQR,133,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,138,66.66666666666666
+DS-B,shifted,60,1000,Asymmetric CQR,140,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,156,26.666666666666668
+DS-B,shifted,60,1000,Asymmetric CQR,159,73.68421052631578
+DS-B,shifted,60,1000,Asymmetric CQR,160,90.0
+DS-B,shifted,60,1000,Asymmetric CQR,163,68.29268292682927
+DS-B,shifted,60,1000,Asymmetric CQR,168,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,181,28.57142857142857
+DS-B,shifted,60,1000,Asymmetric CQR,184,53.84615384615385
+DS-B,shifted,60,1000,Asymmetric CQR,191,100.0
+DS-B,shifted,60,1000,Asymmetric CQR,194,56.666666666666664
+DS-B,shifted,60,1000,Asymmetric CQR,200,63.63636363636363
+DS-B,shifted,60,1000,Asymmetric CQR,201,58.333333333333336
+DS-B,shifted,60,1000,Asymmetric CQR,202,91.17647058823529
+DS-B,shifted,60,1000,Asymmetric CQR,217,83.87096774193549
+DS-B,shifted,60,1000,Asymmetric CQR,234,71.875
+DS-B,shifted,60,1000,Asymmetric CQR,237,93.93939393939394
+DS-B,shifted,60,1000,Asymmetric CQR,240,18.181818181818183
+DS-B,shifted,60,1000,Asymmetric CQR,245,53.125
+DS-B,shifted,60,1000,Balanced Engine CQR,17,58.82352941176471
+DS-B,shifted,60,1000,Balanced Engine CQR,25,94.44444444444444
+DS-B,shifted,60,1000,Balanced Engine CQR,26,72.88135593220339
+DS-B,shifted,60,1000,Balanced Engine CQR,31,90.0
+DS-B,shifted,60,1000,Balanced Engine CQR,34,82.85714285714286
+DS-B,shifted,60,1000,Balanced Engine CQR,39,66.66666666666666
+DS-B,shifted,60,1000,Balanced Engine CQR,46,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,70,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,85,66.66666666666666
+DS-B,shifted,60,1000,Balanced Engine CQR,105,68.18181818181817
+DS-B,shifted,60,1000,Balanced Engine CQR,109,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,112,81.9672131147541
+DS-B,shifted,60,1000,Balanced Engine CQR,113,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,115,76.92307692307693
+DS-B,shifted,60,1000,Balanced Engine CQR,118,78.78787878787878
+DS-B,shifted,60,1000,Balanced Engine CQR,119,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,120,92.85714285714286
+DS-B,shifted,60,1000,Balanced Engine CQR,126,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,133,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,138,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,140,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,156,46.666666666666664
+DS-B,shifted,60,1000,Balanced Engine CQR,159,94.73684210526315
+DS-B,shifted,60,1000,Balanced Engine CQR,160,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,163,87.8048780487805
+DS-B,shifted,60,1000,Balanced Engine CQR,168,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,181,71.42857142857143
+DS-B,shifted,60,1000,Balanced Engine CQR,184,61.53846153846154
+DS-B,shifted,60,1000,Balanced Engine CQR,191,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,194,93.33333333333333
+DS-B,shifted,60,1000,Balanced Engine CQR,200,84.84848484848484
+DS-B,shifted,60,1000,Balanced Engine CQR,201,75.0
+DS-B,shifted,60,1000,Balanced Engine CQR,202,97.05882352941177
+DS-B,shifted,60,1000,Balanced Engine CQR,217,90.32258064516128
+DS-B,shifted,60,1000,Balanced Engine CQR,234,81.25
+DS-B,shifted,60,1000,Balanced Engine CQR,237,100.0
+DS-B,shifted,60,1000,Balanced Engine CQR,240,45.45454545454545
+DS-B,shifted,60,1000,Balanced Engine CQR,245,71.875
+DS-B,unshifted,30,42,Asymmetric CQR,17,13.333333333333334
+DS-B,unshifted,30,42,Asymmetric CQR,25,47.94520547945205
+DS-B,unshifted,30,42,Asymmetric CQR,26,67.0391061452514
+DS-B,unshifted,30,42,Asymmetric CQR,31,95.73170731707317
+DS-B,unshifted,30,42,Asymmetric CQR,34,61.53846153846154
+DS-B,unshifted,30,42,Asymmetric CQR,39,41.5929203539823
+DS-B,unshifted,30,42,Asymmetric CQR,46,100.0
+DS-B,unshifted,30,42,Asymmetric CQR,70,54.08163265306123
+DS-B,unshifted,30,42,Asymmetric CQR,85,72.52747252747253
+DS-B,unshifted,30,42,Asymmetric CQR,105,32.58426966292135
+DS-B,unshifted,30,42,Asymmetric CQR,109,100.0
+DS-B,unshifted,30,42,Asymmetric CQR,112,90.9090909090909
+DS-B,unshifted,30,42,Asymmetric CQR,113,92.23300970873787
+DS-B,unshifted,30,42,Asymmetric CQR,115,66.10169491525424
+DS-B,unshifted,30,42,Asymmetric CQR,118,80.25974025974027
+DS-B,unshifted,30,42,Asymmetric CQR,119,90.47619047619048
+DS-B,unshifted,30,42,Asymmetric CQR,120,52.22222222222223
+DS-B,unshifted,30,42,Asymmetric CQR,126,85.86387434554975
+DS-B,unshifted,30,42,Asymmetric CQR,133,95.89442815249268
+DS-B,unshifted,30,42,Asymmetric CQR,138,90.81632653061224
+DS-B,unshifted,30,42,Asymmetric CQR,140,77.36842105263158
+DS-B,unshifted,30,42,Asymmetric CQR,156,18.461538461538463
+DS-B,unshifted,30,42,Asymmetric CQR,159,66.49214659685863
+DS-B,unshifted,30,42,Asymmetric CQR,160,67.3469387755102
+DS-B,unshifted,30,42,Asymmetric CQR,163,65.94594594594595
+DS-B,unshifted,30,42,Asymmetric CQR,168,91.1504424778761
+DS-B,unshifted,30,42,Asymmetric CQR,181,80.32786885245902
+DS-B,unshifted,30,42,Asymmetric CQR,184,55.68627450980392
+DS-B,unshifted,30,42,Asymmetric CQR,191,100.0
+DS-B,unshifted,30,42,Asymmetric CQR,194,64.28571428571429
+DS-B,unshifted,30,42,Asymmetric CQR,200,67.66917293233082
+DS-B,unshifted,30,42,Asymmetric CQR,201,53.66795366795367
+DS-B,unshifted,30,42,Asymmetric CQR,202,79.72972972972973
+DS-B,unshifted,30,42,Asymmetric CQR,217,96.36363636363636
+DS-B,unshifted,30,42,Asymmetric CQR,234,86.20689655172413
+DS-B,unshifted,30,42,Asymmetric CQR,237,95.0
+DS-B,unshifted,30,42,Asymmetric CQR,240,0.0
+DS-B,unshifted,30,42,Asymmetric CQR,245,51.75438596491229
+DS-B,unshifted,30,42,Balanced Engine CQR,17,49.333333333333336
+DS-B,unshifted,30,42,Balanced Engine CQR,25,97.26027397260275
+DS-B,unshifted,30,42,Balanced Engine CQR,26,97.20670391061452
+DS-B,unshifted,30,42,Balanced Engine CQR,31,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,34,90.65934065934066
+DS-B,unshifted,30,42,Balanced Engine CQR,39,76.10619469026548
+DS-B,unshifted,30,42,Balanced Engine CQR,46,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,70,97.95918367346938
+DS-B,unshifted,30,42,Balanced Engine CQR,85,93.4065934065934
+DS-B,unshifted,30,42,Balanced Engine CQR,105,79.7752808988764
+DS-B,unshifted,30,42,Balanced Engine CQR,109,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,112,99.0909090909091
+DS-B,unshifted,30,42,Balanced Engine CQR,113,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,115,69.49152542372882
+DS-B,unshifted,30,42,Balanced Engine CQR,118,94.02597402597402
+DS-B,unshifted,30,42,Balanced Engine CQR,119,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,120,82.22222222222221
+DS-B,unshifted,30,42,Balanced Engine CQR,126,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,133,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,138,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,140,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,156,55.38461538461539
+DS-B,unshifted,30,42,Balanced Engine CQR,159,88.48167539267016
+DS-B,unshifted,30,42,Balanced Engine CQR,160,96.93877551020408
+DS-B,unshifted,30,42,Balanced Engine CQR,163,91.8918918918919
+DS-B,unshifted,30,42,Balanced Engine CQR,168,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,181,96.72131147540983
+DS-B,unshifted,30,42,Balanced Engine CQR,184,69.01960784313725
+DS-B,unshifted,30,42,Balanced Engine CQR,191,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,194,83.92857142857143
+DS-B,unshifted,30,42,Balanced Engine CQR,200,90.22556390977444
+DS-B,unshifted,30,42,Balanced Engine CQR,201,76.06177606177607
+DS-B,unshifted,30,42,Balanced Engine CQR,202,97.2972972972973
+DS-B,unshifted,30,42,Balanced Engine CQR,217,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,234,98.27586206896551
+DS-B,unshifted,30,42,Balanced Engine CQR,237,100.0
+DS-B,unshifted,30,42,Balanced Engine CQR,240,59.49367088607595
+DS-B,unshifted,30,42,Balanced Engine CQR,245,77.19298245614034
+DS-B,unshifted,30,123,Asymmetric CQR,17,24.0
+DS-B,unshifted,30,123,Asymmetric CQR,25,67.12328767123287
+DS-B,unshifted,30,123,Asymmetric CQR,26,57.54189944134078
+DS-B,unshifted,30,123,Asymmetric CQR,31,81.09756097560977
+DS-B,unshifted,30,123,Asymmetric CQR,34,54.94505494505495
+DS-B,unshifted,30,123,Asymmetric CQR,39,56.63716814159292
+DS-B,unshifted,30,123,Asymmetric CQR,46,98.59154929577466
+DS-B,unshifted,30,123,Asymmetric CQR,70,53.06122448979592
+DS-B,unshifted,30,123,Asymmetric CQR,85,32.417582417582416
+DS-B,unshifted,30,123,Asymmetric CQR,105,30.337078651685395
+DS-B,unshifted,30,123,Asymmetric CQR,109,99.08256880733946
+DS-B,unshifted,30,123,Asymmetric CQR,112,85.9090909090909
+DS-B,unshifted,30,123,Asymmetric CQR,113,88.3495145631068
+DS-B,unshifted,30,123,Asymmetric CQR,115,33.89830508474576
+DS-B,unshifted,30,123,Asymmetric CQR,118,81.55844155844156
+DS-B,unshifted,30,123,Asymmetric CQR,119,80.95238095238095
+DS-B,unshifted,30,123,Asymmetric CQR,120,51.11111111111111
+DS-B,unshifted,30,123,Asymmetric CQR,126,96.8586387434555
+DS-B,unshifted,30,123,Asymmetric CQR,133,100.0
+DS-B,unshifted,30,123,Asymmetric CQR,138,91.83673469387756
+DS-B,unshifted,30,123,Asymmetric CQR,140,96.3157894736842
+DS-B,unshifted,30,123,Asymmetric CQR,156,35.38461538461539
+DS-B,unshifted,30,123,Asymmetric CQR,159,70.68062827225131
+DS-B,unshifted,30,123,Asymmetric CQR,160,72.44897959183673
+DS-B,unshifted,30,123,Asymmetric CQR,163,50.810810810810814
+DS-B,unshifted,30,123,Asymmetric CQR,168,83.1858407079646
+DS-B,unshifted,30,123,Asymmetric CQR,181,50.81967213114754
+DS-B,unshifted,30,123,Asymmetric CQR,184,54.11764705882353
+DS-B,unshifted,30,123,Asymmetric CQR,191,100.0
+DS-B,unshifted,30,123,Asymmetric CQR,194,57.14285714285714
+DS-B,unshifted,30,123,Asymmetric CQR,200,66.9172932330827
+DS-B,unshifted,30,123,Asymmetric CQR,201,60.61776061776062
+DS-B,unshifted,30,123,Asymmetric CQR,202,71.62162162162163
+DS-B,unshifted,30,123,Asymmetric CQR,217,89.0909090909091
+DS-B,unshifted,30,123,Asymmetric CQR,234,81.03448275862068
+DS-B,unshifted,30,123,Asymmetric CQR,237,94.16666666666667
+DS-B,unshifted,30,123,Asymmetric CQR,240,12.658227848101266
+DS-B,unshifted,30,123,Asymmetric CQR,245,56.14035087719298
+DS-B,unshifted,30,123,Balanced Engine CQR,17,44.0
+DS-B,unshifted,30,123,Balanced Engine CQR,25,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,26,86.03351955307262
+DS-B,unshifted,30,123,Balanced Engine CQR,31,97.5609756097561
+DS-B,unshifted,30,123,Balanced Engine CQR,34,79.12087912087912
+DS-B,unshifted,30,123,Balanced Engine CQR,39,74.33628318584071
+DS-B,unshifted,30,123,Balanced Engine CQR,46,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,70,95.91836734693877
+DS-B,unshifted,30,123,Balanced Engine CQR,85,56.59340659340659
+DS-B,unshifted,30,123,Balanced Engine CQR,105,74.15730337078652
+DS-B,unshifted,30,123,Balanced Engine CQR,109,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,112,97.27272727272728
+DS-B,unshifted,30,123,Balanced Engine CQR,113,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,115,74.57627118644068
+DS-B,unshifted,30,123,Balanced Engine CQR,118,88.05194805194805
+DS-B,unshifted,30,123,Balanced Engine CQR,119,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,120,70.0
+DS-B,unshifted,30,123,Balanced Engine CQR,126,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,133,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,138,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,140,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,156,70.76923076923077
+DS-B,unshifted,30,123,Balanced Engine CQR,159,85.86387434554975
+DS-B,unshifted,30,123,Balanced Engine CQR,160,89.79591836734694
+DS-B,unshifted,30,123,Balanced Engine CQR,163,82.70270270270271
+DS-B,unshifted,30,123,Balanced Engine CQR,168,97.34513274336283
+DS-B,unshifted,30,123,Balanced Engine CQR,181,80.32786885245902
+DS-B,unshifted,30,123,Balanced Engine CQR,184,66.66666666666666
+DS-B,unshifted,30,123,Balanced Engine CQR,191,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,194,91.07142857142857
+DS-B,unshifted,30,123,Balanced Engine CQR,200,90.97744360902256
+DS-B,unshifted,30,123,Balanced Engine CQR,201,81.08108108108108
+DS-B,unshifted,30,123,Balanced Engine CQR,202,93.91891891891892
+DS-B,unshifted,30,123,Balanced Engine CQR,217,100.0
+DS-B,unshifted,30,123,Balanced Engine CQR,234,98.27586206896551
+DS-B,unshifted,30,123,Balanced Engine CQR,237,98.33333333333333
+DS-B,unshifted,30,123,Balanced Engine CQR,240,43.037974683544306
+DS-B,unshifted,30,123,Balanced Engine CQR,245,85.08771929824562
+DS-B,unshifted,30,456,Asymmetric CQR,17,8.0
+DS-B,unshifted,30,456,Asymmetric CQR,25,34.24657534246575
+DS-B,unshifted,30,456,Asymmetric CQR,26,65.36312849162012
+DS-B,unshifted,30,456,Asymmetric CQR,31,93.90243902439023
+DS-B,unshifted,30,456,Asymmetric CQR,34,80.76923076923077
+DS-B,unshifted,30,456,Asymmetric CQR,39,43.36283185840708
+DS-B,unshifted,30,456,Asymmetric CQR,46,98.59154929577466
+DS-B,unshifted,30,456,Asymmetric CQR,70,45.91836734693878
+DS-B,unshifted,30,456,Asymmetric CQR,85,67.58241758241759
+DS-B,unshifted,30,456,Asymmetric CQR,105,23.595505617977526
+DS-B,unshifted,30,456,Asymmetric CQR,109,99.08256880733946
+DS-B,unshifted,30,456,Asymmetric CQR,112,83.18181818181817
+DS-B,unshifted,30,456,Asymmetric CQR,113,84.46601941747572
+DS-B,unshifted,30,456,Asymmetric CQR,115,45.76271186440678
+DS-B,unshifted,30,456,Asymmetric CQR,118,80.25974025974027
+DS-B,unshifted,30,456,Asymmetric CQR,119,93.33333333333333
+DS-B,unshifted,30,456,Asymmetric CQR,120,54.44444444444444
+DS-B,unshifted,30,456,Asymmetric CQR,126,90.0523560209424
+DS-B,unshifted,30,456,Asymmetric CQR,133,99.41348973607037
+DS-B,unshifted,30,456,Asymmetric CQR,138,80.61224489795919
+DS-B,unshifted,30,456,Asymmetric CQR,140,78.42105263157895
+DS-B,unshifted,30,456,Asymmetric CQR,156,16.923076923076923
+DS-B,unshifted,30,456,Asymmetric CQR,159,72.77486910994764
+DS-B,unshifted,30,456,Asymmetric CQR,160,57.14285714285714
+DS-B,unshifted,30,456,Asymmetric CQR,163,51.891891891891895
+DS-B,unshifted,30,456,Asymmetric CQR,168,88.49557522123894
+DS-B,unshifted,30,456,Asymmetric CQR,181,37.704918032786885
+DS-B,unshifted,30,456,Asymmetric CQR,184,52.156862745098046
+DS-B,unshifted,30,456,Asymmetric CQR,191,100.0
+DS-B,unshifted,30,456,Asymmetric CQR,194,50.0
+DS-B,unshifted,30,456,Asymmetric CQR,200,72.93233082706767
+DS-B,unshifted,30,456,Asymmetric CQR,201,57.14285714285714
+DS-B,unshifted,30,456,Asymmetric CQR,202,82.43243243243244
+DS-B,unshifted,30,456,Asymmetric CQR,217,90.9090909090909
+DS-B,unshifted,30,456,Asymmetric CQR,234,95.6896551724138
+DS-B,unshifted,30,456,Asymmetric CQR,237,85.0
+DS-B,unshifted,30,456,Asymmetric CQR,240,5.063291139240507
+DS-B,unshifted,30,456,Asymmetric CQR,245,52.63157894736842
+DS-B,unshifted,30,456,Balanced Engine CQR,17,37.333333333333336
+DS-B,unshifted,30,456,Balanced Engine CQR,25,75.34246575342466
+DS-B,unshifted,30,456,Balanced Engine CQR,26,86.59217877094973
+DS-B,unshifted,30,456,Balanced Engine CQR,31,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,34,93.4065934065934
+DS-B,unshifted,30,456,Balanced Engine CQR,39,62.83185840707964
+DS-B,unshifted,30,456,Balanced Engine CQR,46,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,70,75.51020408163265
+DS-B,unshifted,30,456,Balanced Engine CQR,85,84.06593406593407
+DS-B,unshifted,30,456,Balanced Engine CQR,105,50.56179775280899
+DS-B,unshifted,30,456,Balanced Engine CQR,109,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,112,96.36363636363636
+DS-B,unshifted,30,456,Balanced Engine CQR,113,97.0873786407767
+DS-B,unshifted,30,456,Balanced Engine CQR,115,72.88135593220339
+DS-B,unshifted,30,456,Balanced Engine CQR,118,90.12987012987013
+DS-B,unshifted,30,456,Balanced Engine CQR,119,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,120,72.22222222222221
+DS-B,unshifted,30,456,Balanced Engine CQR,126,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,133,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,138,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,140,97.89473684210527
+DS-B,unshifted,30,456,Balanced Engine CQR,156,43.07692307692308
+DS-B,unshifted,30,456,Balanced Engine CQR,159,86.38743455497382
+DS-B,unshifted,30,456,Balanced Engine CQR,160,85.71428571428571
+DS-B,unshifted,30,456,Balanced Engine CQR,163,80.54054054054053
+DS-B,unshifted,30,456,Balanced Engine CQR,168,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,181,77.04918032786885
+DS-B,unshifted,30,456,Balanced Engine CQR,184,62.35294117647059
+DS-B,unshifted,30,456,Balanced Engine CQR,191,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,194,73.21428571428571
+DS-B,unshifted,30,456,Balanced Engine CQR,200,88.7218045112782
+DS-B,unshifted,30,456,Balanced Engine CQR,201,80.6949806949807
+DS-B,unshifted,30,456,Balanced Engine CQR,202,96.62162162162163
+DS-B,unshifted,30,456,Balanced Engine CQR,217,98.18181818181819
+DS-B,unshifted,30,456,Balanced Engine CQR,234,100.0
+DS-B,unshifted,30,456,Balanced Engine CQR,237,99.16666666666667
+DS-B,unshifted,30,456,Balanced Engine CQR,240,48.10126582278481
+DS-B,unshifted,30,456,Balanced Engine CQR,245,68.42105263157895
+DS-B,unshifted,30,789,Asymmetric CQR,17,5.333333333333334
+DS-B,unshifted,30,789,Asymmetric CQR,25,39.726027397260275
+DS-B,unshifted,30,789,Asymmetric CQR,26,58.659217877094974
+DS-B,unshifted,30,789,Asymmetric CQR,31,86.58536585365853
+DS-B,unshifted,30,789,Asymmetric CQR,34,70.32967032967034
+DS-B,unshifted,30,789,Asymmetric CQR,39,38.05309734513274
+DS-B,unshifted,30,789,Asymmetric CQR,46,96.24413145539906
+DS-B,unshifted,30,789,Asymmetric CQR,70,50.0
+DS-B,unshifted,30,789,Asymmetric CQR,85,60.98901098901099
+DS-B,unshifted,30,789,Asymmetric CQR,105,38.20224719101123
+DS-B,unshifted,30,789,Asymmetric CQR,109,100.0
+DS-B,unshifted,30,789,Asymmetric CQR,112,86.81818181818181
+DS-B,unshifted,30,789,Asymmetric CQR,113,85.43689320388349
+DS-B,unshifted,30,789,Asymmetric CQR,115,62.71186440677966
+DS-B,unshifted,30,789,Asymmetric CQR,118,79.22077922077922
+DS-B,unshifted,30,789,Asymmetric CQR,119,98.09523809523809
+DS-B,unshifted,30,789,Asymmetric CQR,120,37.77777777777778
+DS-B,unshifted,30,789,Asymmetric CQR,126,93.19371727748691
+DS-B,unshifted,30,789,Asymmetric CQR,133,92.96187683284457
+DS-B,unshifted,30,789,Asymmetric CQR,138,83.6734693877551
+DS-B,unshifted,30,789,Asymmetric CQR,140,86.31578947368422
+DS-B,unshifted,30,789,Asymmetric CQR,156,30.76923076923077
+DS-B,unshifted,30,789,Asymmetric CQR,159,71.20418848167539
+DS-B,unshifted,30,789,Asymmetric CQR,160,67.3469387755102
+DS-B,unshifted,30,789,Asymmetric CQR,163,34.054054054054056
+DS-B,unshifted,30,789,Asymmetric CQR,168,92.03539823008849
+DS-B,unshifted,30,789,Asymmetric CQR,181,55.73770491803278
+DS-B,unshifted,30,789,Asymmetric CQR,184,53.333333333333336
+DS-B,unshifted,30,789,Asymmetric CQR,191,98.4375
+DS-B,unshifted,30,789,Asymmetric CQR,194,55.35714285714286
+DS-B,unshifted,30,789,Asymmetric CQR,200,62.40601503759399
+DS-B,unshifted,30,789,Asymmetric CQR,201,53.28185328185329
+DS-B,unshifted,30,789,Asymmetric CQR,202,81.08108108108108
+DS-B,unshifted,30,789,Asymmetric CQR,217,91.81818181818183
+DS-B,unshifted,30,789,Asymmetric CQR,234,76.72413793103449
+DS-B,unshifted,30,789,Asymmetric CQR,237,89.16666666666667
+DS-B,unshifted,30,789,Asymmetric CQR,240,1.2658227848101267
+DS-B,unshifted,30,789,Asymmetric CQR,245,49.122807017543856
+DS-B,unshifted,30,789,Balanced Engine CQR,17,40.0
+DS-B,unshifted,30,789,Balanced Engine CQR,25,94.52054794520548
+DS-B,unshifted,30,789,Balanced Engine CQR,26,81.00558659217877
+DS-B,unshifted,30,789,Balanced Engine CQR,31,97.5609756097561
+DS-B,unshifted,30,789,Balanced Engine CQR,34,89.56043956043956
+DS-B,unshifted,30,789,Balanced Engine CQR,39,73.45132743362832
+DS-B,unshifted,30,789,Balanced Engine CQR,46,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,70,87.75510204081633
+DS-B,unshifted,30,789,Balanced Engine CQR,85,86.81318681318682
+DS-B,unshifted,30,789,Balanced Engine CQR,105,74.15730337078652
+DS-B,unshifted,30,789,Balanced Engine CQR,109,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,112,96.36363636363636
+DS-B,unshifted,30,789,Balanced Engine CQR,113,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,115,76.27118644067797
+DS-B,unshifted,30,789,Balanced Engine CQR,118,85.45454545454545
+DS-B,unshifted,30,789,Balanced Engine CQR,119,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,120,68.88888888888889
+DS-B,unshifted,30,789,Balanced Engine CQR,126,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,133,99.70674486803519
+DS-B,unshifted,30,789,Balanced Engine CQR,138,94.89795918367348
+DS-B,unshifted,30,789,Balanced Engine CQR,140,97.89473684210527
+DS-B,unshifted,30,789,Balanced Engine CQR,156,41.53846153846154
+DS-B,unshifted,30,789,Balanced Engine CQR,159,89.00523560209425
+DS-B,unshifted,30,789,Balanced Engine CQR,160,90.81632653061224
+DS-B,unshifted,30,789,Balanced Engine CQR,163,57.2972972972973
+DS-B,unshifted,30,789,Balanced Engine CQR,168,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,181,80.32786885245902
+DS-B,unshifted,30,789,Balanced Engine CQR,184,61.568627450980394
+DS-B,unshifted,30,789,Balanced Engine CQR,191,100.0
+DS-B,unshifted,30,789,Balanced Engine CQR,194,89.28571428571429
+DS-B,unshifted,30,789,Balanced Engine CQR,200,93.23308270676691
+DS-B,unshifted,30,789,Balanced Engine CQR,201,75.67567567567568
+DS-B,unshifted,30,789,Balanced Engine CQR,202,97.97297297297297
+DS-B,unshifted,30,789,Balanced Engine CQR,217,99.0909090909091
+DS-B,unshifted,30,789,Balanced Engine CQR,234,93.10344827586206
+DS-B,unshifted,30,789,Balanced Engine CQR,237,95.83333333333334
+DS-B,unshifted,30,789,Balanced Engine CQR,240,39.24050632911392
+DS-B,unshifted,30,789,Balanced Engine CQR,245,65.78947368421053
+DS-B,unshifted,30,1000,Asymmetric CQR,17,38.666666666666664
+DS-B,unshifted,30,1000,Asymmetric CQR,25,30.136986301369863
+DS-B,unshifted,30,1000,Asymmetric CQR,26,68.71508379888269
+DS-B,unshifted,30,1000,Asymmetric CQR,31,89.02439024390245
+DS-B,unshifted,30,1000,Asymmetric CQR,34,73.62637362637363
+DS-B,unshifted,30,1000,Asymmetric CQR,39,56.63716814159292
+DS-B,unshifted,30,1000,Asymmetric CQR,46,99.06103286384976
+DS-B,unshifted,30,1000,Asymmetric CQR,70,46.93877551020408
+DS-B,unshifted,30,1000,Asymmetric CQR,85,56.59340659340659
+DS-B,unshifted,30,1000,Asymmetric CQR,105,29.213483146067414
+DS-B,unshifted,30,1000,Asymmetric CQR,109,99.54128440366972
+DS-B,unshifted,30,1000,Asymmetric CQR,112,74.54545454545455
+DS-B,unshifted,30,1000,Asymmetric CQR,113,80.58252427184466
+DS-B,unshifted,30,1000,Asymmetric CQR,115,72.88135593220339
+DS-B,unshifted,30,1000,Asymmetric CQR,118,75.58441558441558
+DS-B,unshifted,30,1000,Asymmetric CQR,119,73.33333333333333
+DS-B,unshifted,30,1000,Asymmetric CQR,120,56.666666666666664
+DS-B,unshifted,30,1000,Asymmetric CQR,126,93.19371727748691
+DS-B,unshifted,30,1000,Asymmetric CQR,133,98.24046920821115
+DS-B,unshifted,30,1000,Asymmetric CQR,138,87.75510204081633
+DS-B,unshifted,30,1000,Asymmetric CQR,140,69.47368421052632
+DS-B,unshifted,30,1000,Asymmetric CQR,156,16.923076923076923
+DS-B,unshifted,30,1000,Asymmetric CQR,159,79.58115183246073
+DS-B,unshifted,30,1000,Asymmetric CQR,160,60.204081632653065
+DS-B,unshifted,30,1000,Asymmetric CQR,163,41.62162162162162
+DS-B,unshifted,30,1000,Asymmetric CQR,168,93.80530973451327
+DS-B,unshifted,30,1000,Asymmetric CQR,181,39.34426229508197
+DS-B,unshifted,30,1000,Asymmetric CQR,184,45.490196078431374
+DS-B,unshifted,30,1000,Asymmetric CQR,191,100.0
+DS-B,unshifted,30,1000,Asymmetric CQR,194,33.92857142857143
+DS-B,unshifted,30,1000,Asymmetric CQR,200,75.18796992481202
+DS-B,unshifted,30,1000,Asymmetric CQR,201,36.67953667953668
+DS-B,unshifted,30,1000,Asymmetric CQR,202,84.45945945945947
+DS-B,unshifted,30,1000,Asymmetric CQR,217,93.63636363636364
+DS-B,unshifted,30,1000,Asymmetric CQR,234,86.20689655172413
+DS-B,unshifted,30,1000,Asymmetric CQR,237,85.83333333333333
+DS-B,unshifted,30,1000,Asymmetric CQR,240,18.9873417721519
+DS-B,unshifted,30,1000,Asymmetric CQR,245,57.89473684210527
+DS-B,unshifted,30,1000,Balanced Engine CQR,17,52.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,25,71.23287671232876
+DS-B,unshifted,30,1000,Balanced Engine CQR,26,92.73743016759776
+DS-B,unshifted,30,1000,Balanced Engine CQR,31,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,34,93.95604395604396
+DS-B,unshifted,30,1000,Balanced Engine CQR,39,76.10619469026548
+DS-B,unshifted,30,1000,Balanced Engine CQR,46,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,70,83.6734693877551
+DS-B,unshifted,30,1000,Balanced Engine CQR,85,90.65934065934066
+DS-B,unshifted,30,1000,Balanced Engine CQR,105,48.31460674157304
+DS-B,unshifted,30,1000,Balanced Engine CQR,109,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,112,99.0909090909091
+DS-B,unshifted,30,1000,Balanced Engine CQR,113,93.20388349514563
+DS-B,unshifted,30,1000,Balanced Engine CQR,115,76.27118644067797
+DS-B,unshifted,30,1000,Balanced Engine CQR,118,89.0909090909091
+DS-B,unshifted,30,1000,Balanced Engine CQR,119,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,120,77.77777777777779
+DS-B,unshifted,30,1000,Balanced Engine CQR,126,98.42931937172776
+DS-B,unshifted,30,1000,Balanced Engine CQR,133,99.41348973607037
+DS-B,unshifted,30,1000,Balanced Engine CQR,138,96.93877551020408
+DS-B,unshifted,30,1000,Balanced Engine CQR,140,93.15789473684211
+DS-B,unshifted,30,1000,Balanced Engine CQR,156,43.07692307692308
+DS-B,unshifted,30,1000,Balanced Engine CQR,159,89.00523560209425
+DS-B,unshifted,30,1000,Balanced Engine CQR,160,76.53061224489795
+DS-B,unshifted,30,1000,Balanced Engine CQR,163,79.45945945945945
+DS-B,unshifted,30,1000,Balanced Engine CQR,168,99.11504424778761
+DS-B,unshifted,30,1000,Balanced Engine CQR,181,62.295081967213115
+DS-B,unshifted,30,1000,Balanced Engine CQR,184,61.568627450980394
+DS-B,unshifted,30,1000,Balanced Engine CQR,191,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,194,71.42857142857143
+DS-B,unshifted,30,1000,Balanced Engine CQR,200,86.46616541353383
+DS-B,unshifted,30,1000,Balanced Engine CQR,201,70.65637065637065
+DS-B,unshifted,30,1000,Balanced Engine CQR,202,95.94594594594594
+DS-B,unshifted,30,1000,Balanced Engine CQR,217,99.0909090909091
+DS-B,unshifted,30,1000,Balanced Engine CQR,234,96.55172413793103
+DS-B,unshifted,30,1000,Balanced Engine CQR,237,100.0
+DS-B,unshifted,30,1000,Balanced Engine CQR,240,39.24050632911392
+DS-B,unshifted,30,1000,Balanced Engine CQR,245,68.42105263157895
+DS-B,unshifted,60,42,Asymmetric CQR,17,40.0
+DS-B,unshifted,60,42,Asymmetric CQR,25,64.38356164383562
+DS-B,unshifted,60,42,Asymmetric CQR,26,81.00558659217877
+DS-B,unshifted,60,42,Asymmetric CQR,31,81.70731707317073
+DS-B,unshifted,60,42,Asymmetric CQR,34,76.37362637362637
+DS-B,unshifted,60,42,Asymmetric CQR,39,55.75221238938053
+DS-B,unshifted,60,42,Asymmetric CQR,46,97.65258215962442
+DS-B,unshifted,60,42,Asymmetric CQR,70,74.48979591836735
+DS-B,unshifted,60,42,Asymmetric CQR,85,68.68131868131869
+DS-B,unshifted,60,42,Asymmetric CQR,105,26.96629213483146
+DS-B,unshifted,60,42,Asymmetric CQR,109,91.28440366972477
+DS-B,unshifted,60,42,Asymmetric CQR,112,80.45454545454545
+DS-B,unshifted,60,42,Asymmetric CQR,113,84.46601941747572
+DS-B,unshifted,60,42,Asymmetric CQR,115,55.932203389830505
+DS-B,unshifted,60,42,Asymmetric CQR,118,79.48051948051949
+DS-B,unshifted,60,42,Asymmetric CQR,119,91.42857142857143
+DS-B,unshifted,60,42,Asymmetric CQR,120,62.22222222222222
+DS-B,unshifted,60,42,Asymmetric CQR,126,100.0
+DS-B,unshifted,60,42,Asymmetric CQR,133,89.73607038123167
+DS-B,unshifted,60,42,Asymmetric CQR,138,92.85714285714286
+DS-B,unshifted,60,42,Asymmetric CQR,140,82.10526315789474
+DS-B,unshifted,60,42,Asymmetric CQR,156,36.92307692307693
+DS-B,unshifted,60,42,Asymmetric CQR,159,81.67539267015707
+DS-B,unshifted,60,42,Asymmetric CQR,160,92.85714285714286
+DS-B,unshifted,60,42,Asymmetric CQR,163,81.62162162162161
+DS-B,unshifted,60,42,Asymmetric CQR,168,59.29203539823009
+DS-B,unshifted,60,42,Asymmetric CQR,181,37.704918032786885
+DS-B,unshifted,60,42,Asymmetric CQR,184,61.568627450980394
+DS-B,unshifted,60,42,Asymmetric CQR,191,93.22916666666666
+DS-B,unshifted,60,42,Asymmetric CQR,194,62.5
+DS-B,unshifted,60,42,Asymmetric CQR,200,69.17293233082707
+DS-B,unshifted,60,42,Asymmetric CQR,201,78.76447876447877
+DS-B,unshifted,60,42,Asymmetric CQR,202,71.62162162162163
+DS-B,unshifted,60,42,Asymmetric CQR,217,88.18181818181819
+DS-B,unshifted,60,42,Asymmetric CQR,234,66.37931034482759
+DS-B,unshifted,60,42,Asymmetric CQR,237,79.16666666666666
+DS-B,unshifted,60,42,Asymmetric CQR,240,32.91139240506329
+DS-B,unshifted,60,42,Asymmetric CQR,245,78.94736842105263
+DS-B,unshifted,60,42,Balanced Engine CQR,17,60.0
+DS-B,unshifted,60,42,Balanced Engine CQR,25,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,26,87.70949720670392
+DS-B,unshifted,60,42,Balanced Engine CQR,31,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,34,86.81318681318682
+DS-B,unshifted,60,42,Balanced Engine CQR,39,66.3716814159292
+DS-B,unshifted,60,42,Balanced Engine CQR,46,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,70,96.93877551020408
+DS-B,unshifted,60,42,Balanced Engine CQR,85,96.7032967032967
+DS-B,unshifted,60,42,Balanced Engine CQR,105,62.92134831460674
+DS-B,unshifted,60,42,Balanced Engine CQR,109,98.1651376146789
+DS-B,unshifted,60,42,Balanced Engine CQR,112,92.72727272727272
+DS-B,unshifted,60,42,Balanced Engine CQR,113,97.0873786407767
+DS-B,unshifted,60,42,Balanced Engine CQR,115,66.10169491525424
+DS-B,unshifted,60,42,Balanced Engine CQR,118,99.74025974025975
+DS-B,unshifted,60,42,Balanced Engine CQR,119,97.14285714285714
+DS-B,unshifted,60,42,Balanced Engine CQR,120,91.11111111111111
+DS-B,unshifted,60,42,Balanced Engine CQR,126,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,133,97.0674486803519
+DS-B,unshifted,60,42,Balanced Engine CQR,138,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,140,97.89473684210527
+DS-B,unshifted,60,42,Balanced Engine CQR,156,52.307692307692314
+DS-B,unshifted,60,42,Balanced Engine CQR,159,90.0523560209424
+DS-B,unshifted,60,42,Balanced Engine CQR,160,98.9795918367347
+DS-B,unshifted,60,42,Balanced Engine CQR,163,94.5945945945946
+DS-B,unshifted,60,42,Balanced Engine CQR,168,70.79646017699115
+DS-B,unshifted,60,42,Balanced Engine CQR,181,55.73770491803278
+DS-B,unshifted,60,42,Balanced Engine CQR,184,69.80392156862744
+DS-B,unshifted,60,42,Balanced Engine CQR,191,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,194,83.92857142857143
+DS-B,unshifted,60,42,Balanced Engine CQR,200,84.9624060150376
+DS-B,unshifted,60,42,Balanced Engine CQR,201,96.13899613899613
+DS-B,unshifted,60,42,Balanced Engine CQR,202,85.8108108108108
+DS-B,unshifted,60,42,Balanced Engine CQR,217,93.63636363636364
+DS-B,unshifted,60,42,Balanced Engine CQR,234,82.75862068965517
+DS-B,unshifted,60,42,Balanced Engine CQR,237,100.0
+DS-B,unshifted,60,42,Balanced Engine CQR,240,65.82278481012658
+DS-B,unshifted,60,42,Balanced Engine CQR,245,95.6140350877193
+DS-B,unshifted,60,123,Asymmetric CQR,17,20.0
+DS-B,unshifted,60,123,Asymmetric CQR,25,30.136986301369863
+DS-B,unshifted,60,123,Asymmetric CQR,26,51.955307262569825
+DS-B,unshifted,60,123,Asymmetric CQR,31,51.829268292682926
+DS-B,unshifted,60,123,Asymmetric CQR,34,54.94505494505495
+DS-B,unshifted,60,123,Asymmetric CQR,39,61.94690265486725
+DS-B,unshifted,60,123,Asymmetric CQR,46,97.1830985915493
+DS-B,unshifted,60,123,Asymmetric CQR,70,40.816326530612244
+DS-B,unshifted,60,123,Asymmetric CQR,85,40.10989010989011
+DS-B,unshifted,60,123,Asymmetric CQR,105,31.46067415730337
+DS-B,unshifted,60,123,Asymmetric CQR,109,100.0
+DS-B,unshifted,60,123,Asymmetric CQR,112,83.63636363636363
+DS-B,unshifted,60,123,Asymmetric CQR,113,81.55339805825243
+DS-B,unshifted,60,123,Asymmetric CQR,115,49.152542372881356
+DS-B,unshifted,60,123,Asymmetric CQR,118,84.4155844155844
+DS-B,unshifted,60,123,Asymmetric CQR,119,80.95238095238095
+DS-B,unshifted,60,123,Asymmetric CQR,120,46.666666666666664
+DS-B,unshifted,60,123,Asymmetric CQR,126,95.81151832460732
+DS-B,unshifted,60,123,Asymmetric CQR,133,99.70674486803519
+DS-B,unshifted,60,123,Asymmetric CQR,138,56.12244897959183
+DS-B,unshifted,60,123,Asymmetric CQR,140,90.0
+DS-B,unshifted,60,123,Asymmetric CQR,156,30.76923076923077
+DS-B,unshifted,60,123,Asymmetric CQR,159,75.39267015706807
+DS-B,unshifted,60,123,Asymmetric CQR,160,71.42857142857143
+DS-B,unshifted,60,123,Asymmetric CQR,163,68.64864864864865
+DS-B,unshifted,60,123,Asymmetric CQR,168,82.30088495575221
+DS-B,unshifted,60,123,Asymmetric CQR,181,85.24590163934425
+DS-B,unshifted,60,123,Asymmetric CQR,184,72.54901960784314
+DS-B,unshifted,60,123,Asymmetric CQR,191,96.35416666666666
+DS-B,unshifted,60,123,Asymmetric CQR,194,64.28571428571429
+DS-B,unshifted,60,123,Asymmetric CQR,200,81.203007518797
+DS-B,unshifted,60,123,Asymmetric CQR,201,50.57915057915058
+DS-B,unshifted,60,123,Asymmetric CQR,202,75.67567567567568
+DS-B,unshifted,60,123,Asymmetric CQR,217,94.54545454545455
+DS-B,unshifted,60,123,Asymmetric CQR,234,83.62068965517241
+DS-B,unshifted,60,123,Asymmetric CQR,237,73.33333333333333
+DS-B,unshifted,60,123,Asymmetric CQR,240,32.91139240506329
+DS-B,unshifted,60,123,Asymmetric CQR,245,61.40350877192983
+DS-B,unshifted,60,123,Balanced Engine CQR,17,66.66666666666666
+DS-B,unshifted,60,123,Balanced Engine CQR,25,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,26,76.53631284916202
+DS-B,unshifted,60,123,Balanced Engine CQR,31,59.756097560975604
+DS-B,unshifted,60,123,Balanced Engine CQR,34,78.02197802197803
+DS-B,unshifted,60,123,Balanced Engine CQR,39,88.49557522123894
+DS-B,unshifted,60,123,Balanced Engine CQR,46,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,70,89.79591836734694
+DS-B,unshifted,60,123,Balanced Engine CQR,85,49.45054945054945
+DS-B,unshifted,60,123,Balanced Engine CQR,105,75.28089887640449
+DS-B,unshifted,60,123,Balanced Engine CQR,109,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,112,93.18181818181817
+DS-B,unshifted,60,123,Balanced Engine CQR,113,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,115,89.83050847457628
+DS-B,unshifted,60,123,Balanced Engine CQR,118,91.16883116883116
+DS-B,unshifted,60,123,Balanced Engine CQR,119,94.28571428571428
+DS-B,unshifted,60,123,Balanced Engine CQR,120,77.77777777777779
+DS-B,unshifted,60,123,Balanced Engine CQR,126,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,133,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,138,93.87755102040816
+DS-B,unshifted,60,123,Balanced Engine CQR,140,96.3157894736842
+DS-B,unshifted,60,123,Balanced Engine CQR,156,61.53846153846154
+DS-B,unshifted,60,123,Balanced Engine CQR,159,86.38743455497382
+DS-B,unshifted,60,123,Balanced Engine CQR,160,97.95918367346938
+DS-B,unshifted,60,123,Balanced Engine CQR,163,81.62162162162161
+DS-B,unshifted,60,123,Balanced Engine CQR,168,91.1504424778761
+DS-B,unshifted,60,123,Balanced Engine CQR,181,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,184,78.03921568627452
+DS-B,unshifted,60,123,Balanced Engine CQR,191,99.47916666666666
+DS-B,unshifted,60,123,Balanced Engine CQR,194,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,200,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,201,55.5984555984556
+DS-B,unshifted,60,123,Balanced Engine CQR,202,89.1891891891892
+DS-B,unshifted,60,123,Balanced Engine CQR,217,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,234,100.0
+DS-B,unshifted,60,123,Balanced Engine CQR,237,79.16666666666666
+DS-B,unshifted,60,123,Balanced Engine CQR,240,53.16455696202531
+DS-B,unshifted,60,123,Balanced Engine CQR,245,97.36842105263158
+DS-B,unshifted,60,456,Asymmetric CQR,17,20.0
+DS-B,unshifted,60,456,Asymmetric CQR,25,39.726027397260275
+DS-B,unshifted,60,456,Asymmetric CQR,26,72.62569832402235
+DS-B,unshifted,60,456,Asymmetric CQR,31,77.4390243902439
+DS-B,unshifted,60,456,Asymmetric CQR,34,65.38461538461539
+DS-B,unshifted,60,456,Asymmetric CQR,39,57.52212389380531
+DS-B,unshifted,60,456,Asymmetric CQR,46,85.91549295774648
+DS-B,unshifted,60,456,Asymmetric CQR,70,70.40816326530613
+DS-B,unshifted,60,456,Asymmetric CQR,85,64.83516483516483
+DS-B,unshifted,60,456,Asymmetric CQR,105,35.95505617977528
+DS-B,unshifted,60,456,Asymmetric CQR,109,91.74311926605505
+DS-B,unshifted,60,456,Asymmetric CQR,112,85.9090909090909
+DS-B,unshifted,60,456,Asymmetric CQR,113,79.6116504854369
+DS-B,unshifted,60,456,Asymmetric CQR,115,40.67796610169492
+DS-B,unshifted,60,456,Asymmetric CQR,118,90.64935064935065
+DS-B,unshifted,60,456,Asymmetric CQR,119,79.04761904761905
+DS-B,unshifted,60,456,Asymmetric CQR,120,65.55555555555556
+DS-B,unshifted,60,456,Asymmetric CQR,126,100.0
+DS-B,unshifted,60,456,Asymmetric CQR,133,87.09677419354838
+DS-B,unshifted,60,456,Asymmetric CQR,138,62.244897959183675
+DS-B,unshifted,60,456,Asymmetric CQR,140,68.94736842105263
+DS-B,unshifted,60,456,Asymmetric CQR,156,21.53846153846154
+DS-B,unshifted,60,456,Asymmetric CQR,159,96.8586387434555
+DS-B,unshifted,60,456,Asymmetric CQR,160,70.40816326530613
+DS-B,unshifted,60,456,Asymmetric CQR,163,85.94594594594595
+DS-B,unshifted,60,456,Asymmetric CQR,168,70.79646017699115
+DS-B,unshifted,60,456,Asymmetric CQR,181,34.42622950819672
+DS-B,unshifted,60,456,Asymmetric CQR,184,61.1764705882353
+DS-B,unshifted,60,456,Asymmetric CQR,191,94.79166666666666
+DS-B,unshifted,60,456,Asymmetric CQR,194,35.714285714285715
+DS-B,unshifted,60,456,Asymmetric CQR,200,81.95488721804512
+DS-B,unshifted,60,456,Asymmetric CQR,201,69.4980694980695
+DS-B,unshifted,60,456,Asymmetric CQR,202,77.02702702702703
+DS-B,unshifted,60,456,Asymmetric CQR,217,85.45454545454545
+DS-B,unshifted,60,456,Asymmetric CQR,234,65.51724137931035
+DS-B,unshifted,60,456,Asymmetric CQR,237,95.0
+DS-B,unshifted,60,456,Asymmetric CQR,240,2.5316455696202533
+DS-B,unshifted,60,456,Asymmetric CQR,245,82.45614035087719
+DS-B,unshifted,60,456,Balanced Engine CQR,17,48.0
+DS-B,unshifted,60,456,Balanced Engine CQR,25,72.6027397260274
+DS-B,unshifted,60,456,Balanced Engine CQR,26,89.94413407821229
+DS-B,unshifted,60,456,Balanced Engine CQR,31,93.90243902439023
+DS-B,unshifted,60,456,Balanced Engine CQR,34,85.16483516483517
+DS-B,unshifted,60,456,Balanced Engine CQR,39,75.22123893805309
+DS-B,unshifted,60,456,Balanced Engine CQR,46,99.06103286384976
+DS-B,unshifted,60,456,Balanced Engine CQR,70,83.6734693877551
+DS-B,unshifted,60,456,Balanced Engine CQR,85,95.05494505494505
+DS-B,unshifted,60,456,Balanced Engine CQR,105,56.17977528089888
+DS-B,unshifted,60,456,Balanced Engine CQR,109,97.70642201834863
+DS-B,unshifted,60,456,Balanced Engine CQR,112,94.0909090909091
+DS-B,unshifted,60,456,Balanced Engine CQR,113,97.0873786407767
+DS-B,unshifted,60,456,Balanced Engine CQR,115,50.847457627118644
+DS-B,unshifted,60,456,Balanced Engine CQR,118,96.1038961038961
+DS-B,unshifted,60,456,Balanced Engine CQR,119,91.42857142857143
+DS-B,unshifted,60,456,Balanced Engine CQR,120,84.44444444444444
+DS-B,unshifted,60,456,Balanced Engine CQR,126,100.0
+DS-B,unshifted,60,456,Balanced Engine CQR,133,91.78885630498533
+DS-B,unshifted,60,456,Balanced Engine CQR,138,92.85714285714286
+DS-B,unshifted,60,456,Balanced Engine CQR,140,85.26315789473684
+DS-B,unshifted,60,456,Balanced Engine CQR,156,43.07692307692308
+DS-B,unshifted,60,456,Balanced Engine CQR,159,98.95287958115183
+DS-B,unshifted,60,456,Balanced Engine CQR,160,98.9795918367347
+DS-B,unshifted,60,456,Balanced Engine CQR,163,95.67567567567568
+DS-B,unshifted,60,456,Balanced Engine CQR,168,88.49557522123894
+DS-B,unshifted,60,456,Balanced Engine CQR,181,54.09836065573771
+DS-B,unshifted,60,456,Balanced Engine CQR,184,72.15686274509804
+DS-B,unshifted,60,456,Balanced Engine CQR,191,100.0
+DS-B,unshifted,60,456,Balanced Engine CQR,194,62.5
+DS-B,unshifted,60,456,Balanced Engine CQR,200,89.47368421052632
+DS-B,unshifted,60,456,Balanced Engine CQR,201,95.36679536679536
+DS-B,unshifted,60,456,Balanced Engine CQR,202,85.13513513513513
+DS-B,unshifted,60,456,Balanced Engine CQR,217,95.45454545454545
+DS-B,unshifted,60,456,Balanced Engine CQR,234,77.58620689655173
+DS-B,unshifted,60,456,Balanced Engine CQR,237,100.0
+DS-B,unshifted,60,456,Balanced Engine CQR,240,44.303797468354425
+DS-B,unshifted,60,456,Balanced Engine CQR,245,86.8421052631579
+DS-B,unshifted,60,789,Asymmetric CQR,17,40.0
+DS-B,unshifted,60,789,Asymmetric CQR,25,60.273972602739725
+DS-B,unshifted,60,789,Asymmetric CQR,26,79.3296089385475
+DS-B,unshifted,60,789,Asymmetric CQR,31,88.41463414634147
+DS-B,unshifted,60,789,Asymmetric CQR,34,63.73626373626373
+DS-B,unshifted,60,789,Asymmetric CQR,39,55.75221238938053
+DS-B,unshifted,60,789,Asymmetric CQR,46,97.1830985915493
+DS-B,unshifted,60,789,Asymmetric CQR,70,59.183673469387756
+DS-B,unshifted,60,789,Asymmetric CQR,85,66.48351648351648
+DS-B,unshifted,60,789,Asymmetric CQR,105,31.46067415730337
+DS-B,unshifted,60,789,Asymmetric CQR,109,89.44954128440367
+DS-B,unshifted,60,789,Asymmetric CQR,112,95.0
+DS-B,unshifted,60,789,Asymmetric CQR,113,59.22330097087378
+DS-B,unshifted,60,789,Asymmetric CQR,115,49.152542372881356
+DS-B,unshifted,60,789,Asymmetric CQR,118,81.81818181818183
+DS-B,unshifted,60,789,Asymmetric CQR,119,82.85714285714286
+DS-B,unshifted,60,789,Asymmetric CQR,120,48.888888888888886
+DS-B,unshifted,60,789,Asymmetric CQR,126,97.90575916230367
+DS-B,unshifted,60,789,Asymmetric CQR,133,87.3900293255132
+DS-B,unshifted,60,789,Asymmetric CQR,138,92.85714285714286
+DS-B,unshifted,60,789,Asymmetric CQR,140,77.36842105263158
+DS-B,unshifted,60,789,Asymmetric CQR,156,29.230769230769234
+DS-B,unshifted,60,789,Asymmetric CQR,159,91.62303664921467
+DS-B,unshifted,60,789,Asymmetric CQR,160,67.3469387755102
+DS-B,unshifted,60,789,Asymmetric CQR,163,88.64864864864866
+DS-B,unshifted,60,789,Asymmetric CQR,168,68.14159292035397
+DS-B,unshifted,60,789,Asymmetric CQR,181,40.98360655737705
+DS-B,unshifted,60,789,Asymmetric CQR,184,67.45098039215686
+DS-B,unshifted,60,789,Asymmetric CQR,191,92.1875
+DS-B,unshifted,60,789,Asymmetric CQR,194,37.5
+DS-B,unshifted,60,789,Asymmetric CQR,200,72.18045112781954
+DS-B,unshifted,60,789,Asymmetric CQR,201,67.95366795366795
+DS-B,unshifted,60,789,Asymmetric CQR,202,79.72972972972973
+DS-B,unshifted,60,789,Asymmetric CQR,217,88.18181818181819
+DS-B,unshifted,60,789,Asymmetric CQR,234,80.17241379310344
+DS-B,unshifted,60,789,Asymmetric CQR,237,87.5
+DS-B,unshifted,60,789,Asymmetric CQR,240,36.708860759493675
+DS-B,unshifted,60,789,Asymmetric CQR,245,71.05263157894737
+DS-B,unshifted,60,789,Balanced Engine CQR,17,56.00000000000001
+DS-B,unshifted,60,789,Balanced Engine CQR,25,83.56164383561644
+DS-B,unshifted,60,789,Balanced Engine CQR,26,89.3854748603352
+DS-B,unshifted,60,789,Balanced Engine CQR,31,94.51219512195121
+DS-B,unshifted,60,789,Balanced Engine CQR,34,81.31868131868131
+DS-B,unshifted,60,789,Balanced Engine CQR,39,72.56637168141593
+DS-B,unshifted,60,789,Balanced Engine CQR,46,100.0
+DS-B,unshifted,60,789,Balanced Engine CQR,70,70.40816326530613
+DS-B,unshifted,60,789,Balanced Engine CQR,85,84.61538461538461
+DS-B,unshifted,60,789,Balanced Engine CQR,105,56.17977528089888
+DS-B,unshifted,60,789,Balanced Engine CQR,109,97.70642201834863
+DS-B,unshifted,60,789,Balanced Engine CQR,112,98.63636363636363
+DS-B,unshifted,60,789,Balanced Engine CQR,113,89.32038834951457
+DS-B,unshifted,60,789,Balanced Engine CQR,115,67.79661016949152
+DS-B,unshifted,60,789,Balanced Engine CQR,118,95.84415584415584
+DS-B,unshifted,60,789,Balanced Engine CQR,119,96.19047619047619
+DS-B,unshifted,60,789,Balanced Engine CQR,120,80.0
+DS-B,unshifted,60,789,Balanced Engine CQR,126,100.0
+DS-B,unshifted,60,789,Balanced Engine CQR,133,95.60117302052787
+DS-B,unshifted,60,789,Balanced Engine CQR,138,100.0
+DS-B,unshifted,60,789,Balanced Engine CQR,140,93.6842105263158
+DS-B,unshifted,60,789,Balanced Engine CQR,156,49.23076923076923
+DS-B,unshifted,60,789,Balanced Engine CQR,159,94.24083769633508
+DS-B,unshifted,60,789,Balanced Engine CQR,160,93.87755102040816
+DS-B,unshifted,60,789,Balanced Engine CQR,163,99.45945945945947
+DS-B,unshifted,60,789,Balanced Engine CQR,168,95.57522123893806
+DS-B,unshifted,60,789,Balanced Engine CQR,181,60.65573770491803
+DS-B,unshifted,60,789,Balanced Engine CQR,184,71.76470588235294
+DS-B,unshifted,60,789,Balanced Engine CQR,191,100.0
+DS-B,unshifted,60,789,Balanced Engine CQR,194,64.28571428571429
+DS-B,unshifted,60,789,Balanced Engine CQR,200,87.21804511278195
+DS-B,unshifted,60,789,Balanced Engine CQR,201,94.20849420849422
+DS-B,unshifted,60,789,Balanced Engine CQR,202,85.8108108108108
+DS-B,unshifted,60,789,Balanced Engine CQR,217,96.36363636363636
+DS-B,unshifted,60,789,Balanced Engine CQR,234,93.10344827586206
+DS-B,unshifted,60,789,Balanced Engine CQR,237,97.5
+DS-B,unshifted,60,789,Balanced Engine CQR,240,53.16455696202531
+DS-B,unshifted,60,789,Balanced Engine CQR,245,93.85964912280701
+DS-B,unshifted,60,1000,Asymmetric CQR,17,29.333333333333332
+DS-B,unshifted,60,1000,Asymmetric CQR,25,67.12328767123287
+DS-B,unshifted,60,1000,Asymmetric CQR,26,53.072625698324025
+DS-B,unshifted,60,1000,Asymmetric CQR,31,76.82926829268293
+DS-B,unshifted,60,1000,Asymmetric CQR,34,56.59340659340659
+DS-B,unshifted,60,1000,Asymmetric CQR,39,53.98230088495575
+DS-B,unshifted,60,1000,Asymmetric CQR,46,99.53051643192488
+DS-B,unshifted,60,1000,Asymmetric CQR,70,73.46938775510205
+DS-B,unshifted,60,1000,Asymmetric CQR,85,39.56043956043956
+DS-B,unshifted,60,1000,Asymmetric CQR,105,39.325842696629216
+DS-B,unshifted,60,1000,Asymmetric CQR,109,100.0
+DS-B,unshifted,60,1000,Asymmetric CQR,112,73.63636363636363
+DS-B,unshifted,60,1000,Asymmetric CQR,113,88.3495145631068
+DS-B,unshifted,60,1000,Asymmetric CQR,115,52.54237288135594
+DS-B,unshifted,60,1000,Asymmetric CQR,118,81.81818181818183
+DS-B,unshifted,60,1000,Asymmetric CQR,119,93.33333333333333
+DS-B,unshifted,60,1000,Asymmetric CQR,120,48.888888888888886
+DS-B,unshifted,60,1000,Asymmetric CQR,126,93.717277486911
+DS-B,unshifted,60,1000,Asymmetric CQR,133,99.12023460410558
+DS-B,unshifted,60,1000,Asymmetric CQR,138,65.3061224489796
+DS-B,unshifted,60,1000,Asymmetric CQR,140,100.0
+DS-B,unshifted,60,1000,Asymmetric CQR,156,30.76923076923077
+DS-B,unshifted,60,1000,Asymmetric CQR,159,73.82198952879581
+DS-B,unshifted,60,1000,Asymmetric CQR,160,88.77551020408163
+DS-B,unshifted,60,1000,Asymmetric CQR,163,64.32432432432432
+DS-B,unshifted,60,1000,Asymmetric CQR,168,99.11504424778761
+DS-B,unshifted,60,1000,Asymmetric CQR,181,68.85245901639344
+DS-B,unshifted,60,1000,Asymmetric CQR,184,58.82352941176471
+DS-B,unshifted,60,1000,Asymmetric CQR,191,100.0
+DS-B,unshifted,60,1000,Asymmetric CQR,194,58.92857142857143
+DS-B,unshifted,60,1000,Asymmetric CQR,200,70.67669172932331
+DS-B,unshifted,60,1000,Asymmetric CQR,201,55.5984555984556
+DS-B,unshifted,60,1000,Asymmetric CQR,202,79.72972972972973
+DS-B,unshifted,60,1000,Asymmetric CQR,217,89.0909090909091
+DS-B,unshifted,60,1000,Asymmetric CQR,234,76.72413793103449
+DS-B,unshifted,60,1000,Asymmetric CQR,237,94.16666666666667
+DS-B,unshifted,60,1000,Asymmetric CQR,240,17.72151898734177
+DS-B,unshifted,60,1000,Asymmetric CQR,245,54.385964912280706
+DS-B,unshifted,60,1000,Balanced Engine CQR,17,52.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,25,93.15068493150685
+DS-B,unshifted,60,1000,Balanced Engine CQR,26,82.68156424581005
+DS-B,unshifted,60,1000,Balanced Engine CQR,31,91.46341463414635
+DS-B,unshifted,60,1000,Balanced Engine CQR,34,76.92307692307693
+DS-B,unshifted,60,1000,Balanced Engine CQR,39,76.99115044247787
+DS-B,unshifted,60,1000,Balanced Engine CQR,46,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,70,96.93877551020408
+DS-B,unshifted,60,1000,Balanced Engine CQR,85,51.098901098901095
+DS-B,unshifted,60,1000,Balanced Engine CQR,105,75.28089887640449
+DS-B,unshifted,60,1000,Balanced Engine CQR,109,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,112,87.72727272727273
+DS-B,unshifted,60,1000,Balanced Engine CQR,113,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,115,88.13559322033898
+DS-B,unshifted,60,1000,Balanced Engine CQR,118,88.31168831168831
+DS-B,unshifted,60,1000,Balanced Engine CQR,119,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,120,88.88888888888889
+DS-B,unshifted,60,1000,Balanced Engine CQR,126,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,133,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,138,98.9795918367347
+DS-B,unshifted,60,1000,Balanced Engine CQR,140,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,156,67.6923076923077
+DS-B,unshifted,60,1000,Balanced Engine CQR,159,92.14659685863874
+DS-B,unshifted,60,1000,Balanced Engine CQR,160,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,163,82.16216216216216
+DS-B,unshifted,60,1000,Balanced Engine CQR,168,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,181,85.24590163934425
+DS-B,unshifted,60,1000,Balanced Engine CQR,184,66.66666666666666
+DS-B,unshifted,60,1000,Balanced Engine CQR,191,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,194,96.42857142857143
+DS-B,unshifted,60,1000,Balanced Engine CQR,200,91.72932330827066
+DS-B,unshifted,60,1000,Balanced Engine CQR,201,68.33976833976834
+DS-B,unshifted,60,1000,Balanced Engine CQR,202,94.5945945945946
+DS-B,unshifted,60,1000,Balanced Engine CQR,217,97.27272727272728
+DS-B,unshifted,60,1000,Balanced Engine CQR,234,92.24137931034483
+DS-B,unshifted,60,1000,Balanced Engine CQR,237,100.0
+DS-B,unshifted,60,1000,Balanced Engine CQR,240,30.37974683544304
+DS-B,unshifted,60,1000,Balanced Engine CQR,245,77.19298245614034
