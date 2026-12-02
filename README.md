@@ -1,7 +1,7 @@
 # Engine-level reliability of conformal RUL intervals on C-MAPSS
 
-Code, saved predictions and results for the paper *Pooled coverage hides engine-level failures of conformal RUL intervals:
-engine heterogeneity, operating-condition shift and predictor design on C-MAPSS* (manuscript under review).
+Code, saved predictions and results for the paper *Which prediction interval should a maintenance planner use? Engine-level
+reliability and failure cost of conformal remaining useful life intervals*.
 
 The question: conformal prediction intervals for remaining useful life (RUL) meet their pooled coverage target, but do they
 hold for each engine? On NASA C-MAPSS FD004 (with a replication on FD002), a bidirectional LSTM quantile model is trained with
