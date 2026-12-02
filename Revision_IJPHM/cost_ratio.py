@@ -11,7 +11,7 @@ ROOT, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_
 SRC = {"IID": "FD004_IID_Rerun_Results", "DS-A": "FD004_DS_A_Rerun_Results", "DS-B": "FD004_DS_B_Rerun_Results"}
 base = pd.read_csv(ROOT / "Revision_IJPHM/out_maintenance/maintenance_by_seed.csv")
 THETA = np.arange(-40, 121, 0.5)
-R = np.unique(np.round(np.logspace(1, np.log10(5000), 200)))
+R = np.unique(np.r_[np.round(np.logspace(1, np.log10(5000), 200)), 50, 250, 1000])
 
 
 def outcome(engines, theta):
