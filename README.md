@@ -46,6 +46,7 @@ python scripts_part2/matched_compare_fd002.py Revision_IJPHM/exact_root Revision
 python Revision_IJPHM/p2_exact/ensembles_exact.py . Revision_IJPHM/p2_exact/ensembles
 python Revision_IJPHM/p2_exact/equal_width_30v60_exact.py . Revision_IJPHM/p2_exact/equal_width
 python Revision_IJPHM/maintenance_and_faultmode.py . Revision_IJPHM/out_maintenance
+python Revision_IJPHM/cost_ratio.py . Revision_IJPHM/out_cost             # failure-cost ratio analysis and figure
 python Revision_IJPHM/merged_numbers.py . Revision_IJPHM/merged           # tables and Figures 1-4
 python Revision_IJPHM/build_supplements.py . Revision_IJPHM/merged/supplements
 ```
