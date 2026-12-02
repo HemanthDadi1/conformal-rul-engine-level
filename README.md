@@ -58,12 +58,11 @@ reproduces every earlier published value to 1.5e-5).
 Retraining or rerunning the Colab notebooks needs the NASA C-MAPSS data, which are not redistributed here. Download
 `train_FD004.txt` and `train_FD002.txt` from the NASA Prognostics Data Repository and put them in `CMAPSSData/`.
 
-## Earlier archives
+## Earlier archive
 
-The training runs were first published in
-[fd004-conformal-rul-reliability](https://github.com/HemanthDadi1/fd004-conformal-rul-reliability) (calibration, shift, FD002)
-and [fd004-degradation-aware-rul](https://github.com/HemanthDadi1/fd004-degradation-aware-rul) (context length, ensembles,
-architectures). This repository gathers what the merged paper needs in one place.
+The context-length, ensemble and architecture runs were first published in
+[fd004-degradation-aware-rul](https://github.com/HemanthDadi1/fd004-degradation-aware-rul). This repository gathers what the
+merged paper needs in one place.
 
 ## License
 
