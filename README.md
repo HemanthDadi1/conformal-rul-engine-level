@@ -3,6 +3,8 @@
 Code, saved predictions and results for a study of engine-level reliability and failure cost of conformal remaining useful
 life (RUL) intervals.
 
+**Paper:** [preprint (PDF)](paper/preprint.pdf), not peer reviewed.
+
 The question: conformal prediction intervals for remaining useful life (RUL) meet their pooled coverage target, but do they
 hold for each engine? On NASA C-MAPSS FD004 (with a replication on FD002), a bidirectional LSTM quantile model is trained with
 five seeds under standard evaluation and two operating-condition shifts, and every calibration rule is evaluated per engine.
