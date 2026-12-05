@@ -1,4 +1,4 @@
-"""Supplementary Data S1 and S2 of the merged IJPHM paper, from saved outputs only (exact conformal rank unless a sheet says otherwise).
+"""Supplementary Data S1 and S2 of the paper, from saved outputs only (exact conformal rank unless a sheet says otherwise).
 Rank-independent sheets (splits, thresholds, convergence, preprocessing) are copied from the earlier Part I / Part II workbooks.
 python build_supplements.py ROOT OUT_DIR"""
 import sys
@@ -7,9 +7,9 @@ import numpy as np, pandas as pd
 
 ROOT, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 R, P2 = ROOT / "Revision_IJPHM", ROOT / "Revision_IJPHM/p2_exact"
-TITLE = ("Pooled coverage hides engine-level failures of conformal RUL intervals: engine heterogeneity, "
-         "operating-condition shift and predictor design on C-MAPSS")
-old1, old2 = pd.ExcelFile(ROOT / "Supplementary_Data_S1.xlsx"), pd.ExcelFile(ROOT / "Supplementary_Data_S2.xlsx")
+TITLE = ("Which prediction interval should a maintenance planner use? Engine-level reliability and failure cost of "
+         "conformal remaining useful life intervals")
+old1, old2 = pd.ExcelFile(ROOT / "Part1_Supplementary_Data_S1.xlsx"), pd.ExcelFile(ROOT / "Part2_Supplementary_Data_S2.xlsx")
 csv = lambda p: pd.read_csv(p)
 
 

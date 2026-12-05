@@ -1,4 +1,4 @@
-"""Two additions to the merged paper (reviewer 2.5 and 3.2), exact conformal rank, saved predictions only.
+"""Two additions to the paper, exact conformal rank, saved predictions only.
 
 1. Cost of width: maintain an engine at the first scored cycle where the interval's lower bound (unclipped, q10 minus the
    lower-tail correction) is at or below a fixed lead time h (0, 10, 20 cycles). No threshold is tuned on any data. An engine

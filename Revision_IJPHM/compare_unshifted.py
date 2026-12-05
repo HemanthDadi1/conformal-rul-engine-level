@@ -1,4 +1,4 @@
-"""Shifted vs unshifted on the same models, test engines and calibration (exact rank). Reviewer 2, comment 7.
+"""Shifted vs unshifted on the same models, test engines and calibration (exact rank).
 Stage-standardized coverage reweights the unshifted per-stage coverage to the shifted set's stage mix, so a different life-stage
 composition of the endpoints cannot explain the gap.  python compare_unshifted.py ROOT OUT"""
 import sys

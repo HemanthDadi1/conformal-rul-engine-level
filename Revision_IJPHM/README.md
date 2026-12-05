@@ -1,13 +1,13 @@
-# Revision for IJPHM (after the JRSE rejection), 2026-12-01
+# Analysis notes, 2026-12-01 to 2026-12-02
 Everything here is computed from saved calibration and test predictions; no model was retrained. Inputs are the result folders in `FD004_Research`.
 
 | File | What |
 |---|---|
 | `recalibrate.py ROOT OUT [FD002]` | All calibration rules with the published rank (`higher`) and the exact rank; `out_*/recalibrated_by_seed.csv`, `recalibrated_per_engine.csv` |
 | `analyses.py ROOT OUT [FD002]` | Exact rank: width/level baselines, two-level conformal baselines, count bootstrap, calibration-engine leave-one-out, level sensitivity |
-| `notebooks/16_FD004_Unshifted_Control.ipynb` | Colab, inference only: same models and test engines, unshifted endpoints (reviewer 2, comment 7) |
-| `notebooks/17_FD004_Encoding_Selection_Clean.ipynb` | Colab, 15 small trainings: regime-encoding comparison on training engines only (reviewer 2, comment 3) |
-| `out_fd004/original_vs_rerun_seed42.csv` | Original fixed-budget run against the rerun (reviewer 3, comment 6) |
+| `notebooks/16_FD004_Unshifted_Control.ipynb` | Colab, inference only: same models and test engines, unshifted endpoints |
+| `notebooks/17_FD004_Encoding_Selection_Clean.ipynb` | Colab, 15 small trainings: regime-encoding comparison on training engines only |
+| `out_fd004/original_vs_rerun_seed42.csv` | Original fixed-budget run against the rerun |
 
 ## Checks
 - With the published rank the recomputation reproduces every published PICP, MPIW, Winkler, engine count, P10 and worst-engine value for all
@@ -15,7 +15,7 @@ Everything here is computed from saved calibration and test predictions; no mode
 - Notebook 16's data preparation reproduces the frozen shifted test sets (2,043 DS-A and 1,623 DS-B windows); unshifted: 6,168 and 6,588.
 
 ## Findings
-1. **Rank (reviewer 2, comment 2).** `method="higher"` returns order statistic k+1. Window and asymmetric CQR barely move (thousands of windows);
+1. **Rank.** `method="higher"` returns order statistic k+1. Window and asymmetric CQR barely move (thousands of windows);
    Balanced Engine CQR does, because one rank among 25-37 engine scores is a large step. Five-seed means, published -> exact:
    IID 92.80% / 78.85 cycles / 3.2 engines below 80% -> 90.66% / 70.16 / 5.0; DS-A 89.86 / 70.19 / 9.0 -> 88.46 / 66.77 / 10.4;
    DS-B 90.38 / 75.99 / 8.6 -> 88.05 / 69.46 / 10.8. Seed 42 DS-A: 8 -> 13 engines below 80%. Implied pooled level: 93% -> 90.3-92.1%.
@@ -32,13 +32,7 @@ Everything here is computed from saved calibration and test predictions; no mode
 7. **Influence of single calibration engines (seed 42).** Dropping one calibration engine moves the Balanced correction 11.5-13.2 (IID),
    6.1-7.6 (DS-A), 14.3-19.9 cycles (DS-B), and the count below 80% to 4-5, 13-14 and 7-12. DS-B depends on a few calibration engines.
 8. **Original vs rerun.** Coverage within 1.4 points (published rank); RMSE within 0.9 cycles; but the persistent set differs:
-   9 engines originally, 5 in the rerun (6 with the exact rank). Reviewer 3 is right that this belongs in the paper.
-
-## Still to do
-- Run notebook 16 on Colab, then compare shifted vs unshifted on the same engines (by life stage).
-- Run notebook 17 on Colab (dev-fit 150 / dev-val 37 engines = the 200 IID training engines minus the 13 DS test engines; split checked locally).
-  Caveat to state: the saved tensors' sensor scaling was fitted on all 200 training engines (unsupervised, no labels).
-- Regenerate every table, figure and number of the merged paper with the exact rank; verify the two hierarchical-conformal references before citing.
+   9 engines originally, 5 in the rerun (6 with the exact rank).
 
 ## Unshifted control (notebook 16, run 2026-11-30; `compare_unshifted.py`, `out_fd004/shifted_vs_unshifted_by_seed.csv`)
 Same five models per protocol, same 38 test engines, same calibration (exact rank); only the test endpoints differ. Five-seed means:
@@ -55,7 +49,7 @@ the calibration engines even without shift), and engine-level failures are prope
 ## Clean encoding selection (notebook 17, run 2026-11-30; `FD004_Encoding_Selection_Clean/`)
 187 training engines (150 fit / 37 validation), none of them an IID validation or DS-A/DS-B test engine. Development-validation RMSE, five seeds:
 one-hot 17.93 ± 0.35, embedding 18.91 ± 0.32, scalar 19.28 ± 0.42; one-hot lowest in all 5 seeds (margin 0.82-1.15 cycles).
-**Conclusion:** the frozen one-hot choice does not depend on the test engines (reviewer 2, comment 3). Table 1 should report this clean comparison.
+**Conclusion:** the frozen one-hot choice does not depend on the test engines.
 
 ## Part II at the exact rank, and notebook 16b (2026-12-01)
 
@@ -113,11 +107,18 @@ published-rank corrections against the saved files. Afterwards: `python exact_ro
 `matched_factorial_sweep.py` and `matched_compare_fd002.py` on `exact_root`.
 
 ## Maintenance cost of width and fault-mode proxy (2026-12-01; `maintenance_and_faultmode.py`, `out_maintenance/`)
-Reviewer 2.5 and 3.2. Rule: maintain at the first cycle where the unclipped lower bound (q10 minus the lower-tail correction, exact rank)
+Rule: maintain at the first cycle where the unclipped lower bound (q10 minus the lower-tail correction, exact rank)
 is <= h, h = 0/10/20, tuned on nothing. DS-A/DS-B monitor every cycle of the test engines (shifted + unshifted endpoints, notebook 16).
 Replaces the oracle-threshold Paper 3 pilot for the paper. Five-seed means at h = 0 (failures; wasted cycles per engine):
 IID Asym 0.4; 20.0, Balanced 0.0; 43.7. DS-A Asym 17.6 (7-33); 9.7, Balanced 0.2; 31.2. DS-B Asym 10.8 (1-26); 8.8, Balanced 0.0; 30.2.
 Asym with h = 10: IID 0.0; 38.0, DS-A 0.2; 30.2, DS-B 0.2; 25.2. The engine-level width costs 21-24 cycles per engine, about a 10-cycle lead.
 Fault-mode proxy (from `FD004_Paper3_Pilot/engine_table.csv`): 7 of 8 persistent engines are >= 1.1 SD from their cluster's mean life;
 all but unit 184 short-lived and over-predicted in mid-life by 54-69 cycles; 184 long-lived, under-predicted by 45-54. Spearman(z, mid bias)
--0.76 / -0.84 / -0.79. Merged draft v2: `merged/FD004_merged_draft_v2.md` (Section 5.6 new, 5.5 fault-mode paragraph, Section 6 condensed).
+-0.76 / -0.84 / -0.79.
+
+## Threshold chosen on calibration engines, and FD002 cost (2026-12-02; `cost_selection.py`, `out_cost/`)
+Rule fixed in the script's docstring before the first run: per condition, seed and failure cost R, take the q10 threshold with the
+lowest cost on the calibration engines and apply it to the test engines. It beats both Asymmetric h=10 and Balanced h=0 below
+R of about 550 (IID), 320 (DS-A), 1,200 (DS-B) and 2,800 (FD002 IID). It stops changing beyond R of about 100-200 (no
+calibration engine fails any more), so for costlier failures it falls behind (FD004 IID, R=1000: 52.8 vs 38.0). FD002 is IID
+only (no unshifted predictions for its DS runs). `cost_ratio.py` now also evaluates R = 50, 250, 1000 exactly; earlier values are unchanged.

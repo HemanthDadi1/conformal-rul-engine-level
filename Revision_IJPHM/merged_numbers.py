@@ -1,4 +1,4 @@
-"""Every table and figure number of the merged IJPHM paper, at the exact conformal rank, from saved outputs only.
+"""Every table and figure number of the paper, at the exact conformal rank, from saved outputs only.
 python merged_numbers.py ROOT OUT   (ROOT = FD004_Research, OUT = merged/)  -> OUT/numbers.md, OUT/fig*.png"""
 import sys
 from pathlib import Path
