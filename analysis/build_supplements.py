@@ -6,9 +6,8 @@ from pathlib import Path
 import numpy as np, pandas as pd
 
 ROOT, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
-R, P2 = ROOT / "Revision_IJPHM", ROOT / "Revision_IJPHM/p2_exact"
-TITLE = ("Which prediction interval should a maintenance planner use? Engine-level reliability and failure cost of "
-         "conformal remaining useful life intervals")
+R, P2 = ROOT / "analysis", ROOT / "analysis/p2_exact"
+TITLE = "Engine-level reliability of conformal RUL intervals on C-MAPSS"
 old1, old2 = pd.ExcelFile(ROOT / "Part1_Supplementary_Data_S1.xlsx"), pd.ExcelFile(ROOT / "Part2_Supplementary_Data_S2.xlsx")
 csv = lambda p: pd.read_csv(p)
 
@@ -17,7 +16,7 @@ def write(path, sheets, readme):
     names = [n for n, _ in sheets]
     assert len(names) == len(set(names)) and all(len(n) <= 31 for n in names), names
     assert set(readme) == set(names), set(names) ^ set(readme)
-    rd = pd.DataFrame([("Paper", TITLE)] + [(n, readme[n]) for n in names], columns=["sheet", "description"])
+    rd = pd.DataFrame([("Study", TITLE)] + [(n, readme[n]) for n in names], columns=["sheet", "description"])
     with pd.ExcelWriter(path, engine="openpyxl") as xw:
         rd.to_excel(xw, sheet_name="README", index=False)
         for n, df in sheets:

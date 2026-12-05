@@ -7,7 +7,7 @@ import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from scipy.stats import pearsonr
 
 ROOT, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
-R = ROOT / "Revision_IJPHM"; md = []
+R = ROOT / "analysis"; md = []
 C = ["IID", "DS-A", "DS-B"]
 ms = lambda x, d=2: f"{x.mean():.{d}f} ± {x.std():.{d}f}"
 def table(df, title):
